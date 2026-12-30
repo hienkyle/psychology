@@ -2321,6 +2321,7 @@ ol.u9-chips{counter-reset:none}
 .u9-life-band{display:flex;height:1.9rem;border-radius:6px;overflow:hidden;margin-bottom:.8rem;font-size:.68rem;font-weight:600}
 .u9-life-band span{display:grid;place-items:center;min-width:0;overflow:hidden;white-space:nowrap;color:var(--fg);background:color-mix(in srgb, var(--accent) var(--mix), var(--surface));border-right:1px solid var(--surface);transition:outline .2s}
 .u9-life-band span.on{outline:2.5px solid var(--fg);outline-offset:-2.5px}
+.u9-life-band span{white-space:normal;line-height:1.05;text-align:center;padding:0 3px}
 .u9-life-in{width:100%;accent-color:var(--accent);margin:.2rem 0 .8rem}
 .u9-life-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
 .u9-lc{border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:.6rem .75rem}

@@ -214,7 +214,40 @@ var PSY_I18N = {
     "u8.p5": "48 giờ", "u8.p6": "6 ngày", "u8.p7": "31 ngày",
     "u8.ptLabel": "{t}: còn giữ khoảng {p}%",
     "u8.pt0": "<b>{t}</b>: còn giữ khoảng {p}%.",
-    "u8.pt": "<b>{t}</b>: còn giữ khoảng {p}%, tức là đã quên khoảng {f}%."
+    "u8.pt": "<b>{t}</b>: còn giữ khoảng {p}%, tức là đã quên khoảng {f}%.",
+    /* Unit 9 */
+    "u9.birth": "Lúc sinh", "u9.age1": "1 tuổi", "u9.age": "{a} tuổi",
+    "u9.postformal": "{g} (giai đoạn hậu hình thức được đề xuất)",
+    "u9.life.names": ["Tuổi sơ sinh", "Tuổi chập chững", "Đầu thời thơ ấu (mẫu giáo)", "Giữa và cuối thời thơ ấu", "Tuổi vị thành niên", "Giai đoạn chớm trưởng thành", "Đầu tuổi trưởng thành", "Trung niên", "Tuổi già"],
+    "u9.life.notes": [
+      "Trẻ sơ sinh nặng khoảng 7,5 pound (khoảng 3,4 kg); các phản xạ mất dần vào 4–5 tháng; cân nặng tăng gấp đôi lúc 6 tháng và gấp ba lúc 1 tuổi; có tính thường tồn của đối tượng vào khoảng 8 tháng; từ đầu tiên vào khoảng 12 tháng. Sự gắn bó là mốc xã hội quan trọng nhất.",
+      "Ghép từ vào khoảng 18 tháng; nhận ra mình trong gương lúc 18 tháng; dùng 50–200 từ lúc 2 tuổi. Đến 2 tuổi, cân nặng đã gấp bốn lúc sinh và não bằng 55% kích thước não người trưởng thành.",
+      "Thuyết tâm trí hình thành từ 3 đến 5 tuổi; vốn từ lên đến 1.000 từ lúc 3 tuổi. Thùy trán phát triển nhanh, và đến 6 tuổi não bằng khoảng 90% kích thước não người trưởng thành.",
+      "Tư duy logic với thông tin cụ thể; hiểu quá khứ, hiện tại và tương lai; tuân theo luật chơi. Đợt tăng trưởng của bé gái bắt đầu lúc 8–9 tuổi. Khả năng tập trung chú ý còn hạn chế đến khoảng 11 tuổi.",
+      "Dậy thì: hành kinh lần đầu vào khoảng 12–13 tuổi, xuất tinh lần đầu vào khoảng 13–14 tuổi. Tư duy thao tác hình thức; sự đồng cảm nhận thức tăng lên (nữ ≈13, nam ≈15 tuổi). Thùy trán vẫn đang trưởng thành.",
+      "Từ 18 tuổi đến giữa độ tuổi 20: một khoảng lưng chừng để khám phá bản sắc, tập trung vào công việc và tình yêu. Giai đoạn này chồng lên đầu tuổi trưởng thành, mà chương tính từ khoảng 20 tuổi.",
+      "Khả năng thể chất đạt đỉnh (sức mạnh, thời gian phản ứng, giác quan, tim mạch). Khả năng nhận thức giữ ổn định suốt đầu và giữa tuổi trưởng thành.",
+      "Suy giảm thể chất dần dần: độ đàn hồi của da, thị lực và khả năng sinh sản giảm; mãn kinh vào khoảng 50 tuổi. Trí tuệ kết tinh giữ ổn định hoặc tăng.",
+      "Thời gian phản ứng, sức mạnh và các giác quan suy giảm; trí tuệ linh hoạt chậm lại. Ít bạn bè hơn nhưng vẫn thân như trước hoặc thân hơn (thuyết chọn lọc cảm xúc xã hội)."
+    ],
+    "u9.erik": ["Tin tưởng và nghi ngờ", "Tự chủ và xấu hổ/hoài nghi", "Chủ động và tội lỗi", "Cần cù và tự ti", "Bản sắc và mơ hồ vai trò", "Gắn bó thân mật và cô lập", "Cống hiến và trì trệ", "Toàn vẹn và tuyệt vọng"],
+    "u9.piag": ["Cảm giác – vận động", "Tiền thao tác", "Thao tác cụ thể", "Thao tác hình thức"],
+    "u9.wk1": " · tuần 1–2", "u9.wk2": " · tuần 3–8", "u9.wk3": " · tuần 9–40",
+    "u9.pre": [
+      ["Giai đoạn mầm", "Thụ thai: một tinh trùng thụ tinh cho một trứng, tạo thành hợp tử đơn bào. Cấu trúc di truyền và giới tính được xác định. Hợp tử phân chia bằng nguyên phân: khoảng 100 tế bào sau 5 ngày."],
+      ["Giai đoạn mầm", "Các tế bào tiếp tục phân chia và biệt hóa. Chưa đến một nửa số hợp tử sống sót qua hai tuần đầu. Sau khoảng 7–10 ngày (≈150 tế bào), khối tế bào di chuyển xuống ống dẫn trứng về phía tử cung."],
+      ["Giai đoạn phôi", "Đã bám vào niêm mạc tử cung, cơ thể lúc này là phôi. Nhau thai hình thành; đầu, ngực và bụng thành hình; tim bắt đầu đập; ống thần kinh tạo thành não và tủy sống."],
+      ["Giai đoạn thai", "Vào khoảng 9 tuần, phôi trở thành thai nhi, to cỡ hạt đậu tây, và “cái đuôi” biến mất. Từ tuần 9 đến 12, các cơ quan sinh dục bắt đầu biệt hóa."],
+      ["Giai đoạn thai", "Tuần 12: các cơ quan sinh dục biệt hóa (nhãn trong Hình 9.8)."],
+      ["Giai đoạn thai", "Tuần 16: dài khoảng 4,5 inch (khoảng 11,4 cm); ngón tay, ngón chân phát triển đầy đủ; có thể thấy vân tay. Não gần như tăng gấp đôi kích thước từ tuần 16 đến tuần 28."],
+      ["Giai đoạn thai", "Tuần 20: thính giác bắt đầu hoạt động (nhãn trong Hình 9.8)."],
+      ["Giai đoạn thai", "Tuần 24 (tháng thứ sáu): nặng đến 1,4 pound (khoảng 0,64 kg); phản ứng với âm thanh; phổi bắt đầu phát triển. Các cơ quan đã hình thành đủ để một em bé sinh non có cơ hội sống sót."],
+      ["Giai đoạn thai", "Tuần 28: não phát triển nhanh (nhãn trong Hình 9.8)."],
+      ["Giai đoạn thai", "Tuần 32: xương phát triển đầy đủ (nhãn trong Hình 9.8)."],
+      ["Giai đoạn thai", "Tuần 36: gần sẵn sàng chào đời, nặng khoảng 6 pound (khoảng 2,7 kg) và dài 18,5 inch (khoảng 47 cm); cơ bắp phát triển đầy đủ."],
+      ["Giai đoạn thai", "Tuần 37: mọi hệ cơ quan đã phát triển đủ để sống ngoài tử cung mà không gặp nhiều rủi ro của sinh non. Thai nhi tiếp tục tăng cân và chiều dài."],
+      ["Giai đoạn thai", "Tuần 40: phát triển đủ tháng. Gần như không còn chỗ để cử động, và sắp chào đời."]
+    ]
   }
 };
 function psyT(key, en, vars) {
@@ -1982,6 +2015,11 @@ function psyT(key, en, vars) {
     ];
     var E = [[0, 1, 'Trust vs. mistrust'], [1, 3, 'Autonomy vs. shame/doubt'], [3, 7, 'Initiative vs. guilt'], [7, 12, 'Industry vs. inferiority'], [12, 19, 'Identity vs. role confusion'], [19, 30, 'Intimacy vs. isolation'], [30, 65, 'Generativity vs. stagnation'], [65, 200, 'Integrity vs. despair']];
     var G = [[0, 2, 'Sensorimotor'], [2, 7, 'Preoperational'], [7, 11, 'Concrete operational'], [11, 200, 'Formal operational']];
+    (function (pn, pt, en, gn) {          /* translated names and notes, if the page's language has them */
+      if (pn) P.forEach(function (p, i) { p[2] = pn[i]; p[3] = pt[i]; });
+      if (en) E.forEach(function (x, i) { x[2] = en[i]; });
+      if (gn) G.forEach(function (x, i) { x[2] = gn[i]; });
+    })(psyT('u9.life.names', null), psyT('u9.life.notes', null), psyT('u9.erik', null), psyT('u9.piag', null));
     var mixes = ['42%', '34%', '27%', '21%', '16%', '12%', '9%', '13%', '20%'];
     var band = $('.u9-life-band', box), input = $('input', box), out = $('output', box);
     var segs = P.map(function (p, i) {
@@ -1999,12 +2037,12 @@ function psyT(key, en, vars) {
     function find(list, a) { for (var i = 0; i < list.length; i++) if (a >= list[i][0] && a < list[i][1]) return i; return list.length - 1; }
     function run() {
       var a = +input.value, pi = find(P, a);
-      out.textContent = a === 0 ? 'Birth' : a + (a === 1 ? ' year' : ' years') + (a === 85 ? '+' : '');
+      out.textContent = a === 0 ? psyT('u9.birth', 'Birth') : (a === 1 ? psyT('u9.age1', '1 year') : psyT('u9.age', '{a} years', { a: a })) + (a === 85 ? '+' : '');
       segs.forEach(function (s, i) { s.classList.toggle('on', i === pi); });
       $('.u9-lc-period', box).textContent = P[pi][2];
       $('.u9-lc-erik', box).textContent = E[find(E, a)][2];
       var g = G[find(G, a)][2];
-      $('.u9-lc-piag', box).textContent = a >= 20 ? g + ' (postformal stage proposed)' : g;
+      $('.u9-lc-piag', box).textContent = a >= 20 ? psyT('u9.postformal', '{g} (postformal stage proposed)', { g: g }) : g;
       $('.u9-lc-note', box).innerHTML = '<b>' + P[pi][2] + ':</b> ' + P[pi][3];
     }
     input.addEventListener('input', run);
@@ -2028,6 +2066,7 @@ function psyT(key, en, vars) {
       [37, 39, 'Fetal stage', 'Week 37: all organ systems are developed enough to survive outside the uterus without many of the risks of premature birth. The fetus keeps gaining weight and length.'],
       [40, 40, 'Fetal stage', 'Week 40: full-term development. Very little room to move, and birth is imminent.']
     ];
+    (function (mt) { if (mt) M.forEach(function (r, i) { r[2] = mt[i][0]; r[3] = mt[i][1]; }); })(psyT('u9.pre', null));
     var input = $('input', box), out = $('output', box), mark = $('.u9-pre-mark', box);
     var spans = $$('.u9-pre-band span', box);
     function run() {
@@ -2035,7 +2074,7 @@ function psyT(key, en, vars) {
       out.textContent = w;
       mark.style.left = ((w - .5) / 40 * 100) + '%';
       spans.forEach(function (s, i) { s.classList.toggle('on', (i === 0 && w <= 2) || (i === 1 && w > 2 && w <= 8) || (i === 2 && w > 8)); });
-      $('.u9-pre-stage', box).textContent = m[2] + (w <= 2 ? ' · weeks 1–2' : w <= 8 ? ' · weeks 3–8' : ' · weeks 9–40');
+      $('.u9-pre-stage', box).textContent = m[2] + (w <= 2 ? psyT('u9.wk1', ' · weeks 1–2') : w <= 8 ? psyT('u9.wk2', ' · weeks 3–8') : psyT('u9.wk3', ' · weeks 9–40'));
       $('.u9-pre-text', box).textContent = m[3];
     }
     input.addEventListener('input', run);
