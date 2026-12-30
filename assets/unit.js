@@ -247,7 +247,17 @@ var PSY_I18N = {
       ["Giai đoạn thai", "Tuần 36: gần sẵn sàng chào đời, nặng khoảng 6 pound (khoảng 2,7 kg) và dài 18,5 inch (khoảng 47 cm); cơ bắp phát triển đầy đủ."],
       ["Giai đoạn thai", "Tuần 37: mọi hệ cơ quan đã phát triển đủ để sống ngoài tử cung mà không gặp nhiều rủi ro của sinh non. Thai nhi tiếp tục tăng cân và chiều dài."],
       ["Giai đoạn thai", "Tuần 40: phát triển đủ tháng. Gần như không còn chỗ để cử động, và sắp chào đời."]
-    ]
+    ],
+    /* Unit 10 */
+    "u10.locale": "vi-VN",
+    "u10.ar.low": "<b>Kích hoạt quá thấp:</b> chán nản hoặc thờ ơ, nên kết quả thực hiện thấp. Ta đi tìm sự kích thích.",
+    "u10.ar.opt": "<b>Gần mức tối ưu:</b> kích hoạt vừa phải, kết quả thực hiện tốt nhất.",
+    "u10.ar.high": "<b>Kích hoạt quá cao:</b> lo âu cao, nên kết quả thực hiện giảm. Ta tìm cách giảm bớt mức kích hoạt.",
+    "u10.yd.cross": "<b>Tại đây hai đường cắt nhau:</b> cả hai nhiệm vụ được thực hiện tốt gần như nhau.",
+    "u10.yd.easy": "<b>Mức kích hoạt cao hơn:</b> lúc này nhiệm vụ dễ được thực hiện tốt hơn nhiệm vụ khó.",
+    "u10.yd.hard": "<b>Mức kích hoạt thấp hơn:</b> ở mức này nhiệm vụ khó được thực hiện tốt hơn so với khi mức kích hoạt cao.",
+    "u10.bmi.u": "Thiếu cân", "u10.bmi.n": "Cân nặng khỏe mạnh", "u10.bmi.o": "Thừa cân",
+    "u10.bmi.ob": "Béo phì", "u10.bmi.so": "Béo phì nặng"
   }
 };
 function psyT(key, en, vars) {
@@ -2145,14 +2155,14 @@ function psyT(key, en, vars) {
       dot('opt', a); dot('easy', a); dot('hard', a);
       var t;
       if (mode === 'opt') {
-        t = a <= 30 ? '<b>Underaroused:</b> boredom or apathy, so performance is low. We look for stimulation.'
-          : a < 70 ? '<b>Near the optimal level:</b> moderate arousal, the best performance.'
-          : '<b>Overaroused:</b> high anxiety, so performance drops. We try to reduce arousal.';
+        t = a <= 30 ? psyT('u10.ar.low', '<b>Underaroused:</b> boredom or apathy, so performance is low. We look for stimulation.')
+          : a < 70 ? psyT('u10.ar.opt', '<b>Near the optimal level:</b> moderate arousal, the best performance.')
+          : psyT('u10.ar.high', '<b>Overaroused:</b> high anxiety, so performance drops. We try to reduce arousal.');
       } else {
         var e = perf(a, MU.easy), h = perf(a, MU.hard);
-        t = Math.abs(e - h) < 0.12 ? '<b>Here the two curves cross:</b> both tasks are performed about equally well.'
-          : e > h ? '<b>Higher arousal:</b> the easy task is now performed better than the difficult one.'
-          : '<b>Lower arousal:</b> the difficult task is performed better here than at high arousal.';
+        t = Math.abs(e - h) < 0.12 ? psyT('u10.yd.cross', '<b>Here the two curves cross:</b> both tasks are performed about equally well.')
+          : e > h ? psyT('u10.yd.easy', '<b>Higher arousal:</b> the easy task is now performed better than the difficult one.')
+          : psyT('u10.yd.hard', '<b>Lower arousal:</b> the difficult task is performed better here than at high arousal.');
       }
       read.innerHTML = t;
     }
@@ -2171,8 +2181,8 @@ function psyT(key, en, vars) {
       ho.textContent = cm + ' cm (' + ft + '′' + (inch - ft * 12) + '″)';
       wo.textContent = kg + ' kg (' + Math.round(kg * 2.20462) + ' lb)';
       var r = Math.round(bmi * 10) / 10;
-      v.textContent = r.toFixed(1);
-      c.textContent = r < 18.5 ? 'Underweight' : r < 25 ? 'Healthy weight' : r < 30 ? 'Overweight' : r < 40 ? 'Obese' : 'Severe obesity';
+      v.textContent = r.toLocaleString(psyT('u10.locale', 'en-US'), { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+      c.textContent = r < 18.5 ? psyT('u10.bmi.u', 'Underweight') : r < 25 ? psyT('u10.bmi.n', 'Healthy weight') : r < 30 ? psyT('u10.bmi.o', 'Overweight') : r < 40 ? psyT('u10.bmi.ob', 'Obese') : psyT('u10.bmi.so', 'Severe obesity');
       mark.style.left = (Math.max(15, Math.min(45, bmi)) - 15) / 30 * 100 + '%';
     }
     h.addEventListener('input', run); w.addEventListener('input', run);
