@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="vi" data-palette="u6">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tâm lý học Chương 6</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&amp;display=swap">
+<link rel="stylesheet" href="assets/unit.css">
+<link rel="alternate" hreflang="en" href="unit6.html">
+<script>try{var t=localStorage.getItem('psych2e-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+<header class="site-head"><div class="wrap head-row">
+<a class="brand" href="index.html">Psychology 2e <span>Tài liệu ôn tập</span></a>
+<nav class="crumbs" aria-label="Đường dẫn"><span>Chương 6 · Học tập</span></nav>
+<a class="icon-btn home-btn" href="index.html" title="Quay lại danh sách chương" aria-label="Quay lại danh sách chương"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg><span class="lbl">Tất cả các chương</span></a>
+<a class="icon-btn lang-btn" href="unit6.html" hreflang="en" lang="en" title="View in English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="lbl">English</span><span class="code" aria-hidden="true">EN</span></a>
+<button id="themeToggle" class="icon-btn" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" class="theme-light-only"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" class="theme-dark-only"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span class="lbl">Chế độ tối</span></button>
+</div></header>
+<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+<symbol id="i-bell" viewBox="0 0 48 48"><path d="M24 8a3 3 0 0 1 3 3v1.2c6 1.4 10 6.6 10 12.8v7l4 5H7l4-5v-7c0-6.2 4-11.4 10-12.8V11a3 3 0 0 1 3-3z"/><path d="M19 40a5 5 0 0 0 10 0"/></symbol>
+<symbol id="i-bowl" viewBox="0 0 48 48"><path d="M5 24h38c0 9-8.5 15-19 15S5 33 5 24z"/><path d="M12 24c1-4 4-6 7-6s4 2 6 2 4-3 8-3 6 3 6 7"/><path d="M15 39h18"/></symbol>
+<symbol id="i-dog" viewBox="0 0 48 48"><path d="M14 13c-4 0-8 3-8 9 0 3 2 5 4 5l2-8"/><path d="M34 13c4 0 8 3 8 9 0 3-2 5-4 5l-2-8"/><path d="M14 13c3-3 7-4 10-4s7 1 10 4c2 3 3 8 3 13 0 8-6 12-13 12S11 34 11 26c0-5 1-10 3-13z"/><circle cx="19" cy="22" r="1.6" class="fillc"/><circle cx="29" cy="22" r="1.6" class="fillc"/><path d="M21 29h6l-3 3z" class="fillc"/><path d="M24 32v2.5c-1.5 1.5-4 1.5-5 0M24 34.5c1.5 1.5 4 1.5 5 0"/></symbol>
+<symbol id="i-drool" viewBox="0 0 48 48"><path d="M30 38c0 3 1.2 5 2.4 5s2.4-2 2.4-5c0-2-2.4-5-2.4-5s-2.4 3-2.4 5z" class="fillc"/></symbol>
+<symbol id="i-cat" viewBox="0 0 48 48"><path d="M10 8l6 9h16l6-9 1 15c0 9-7 16-15 16S9 32 9 23z"/><circle cx="19" cy="24" r="1.6" class="fillc"/><circle cx="29" cy="24" r="1.6" class="fillc"/><path d="M22 29h4l-2 2z" class="fillc"/><path d="M8 27l8 1M8 32l8-2M40 27l-8 1M40 32l-8-2"/></symbol>
+<symbol id="i-sound" viewBox="0 0 48 48"><path d="M8 19h7l9-7v24l-9-7H8z"/><path d="M30 18q4 6 0 12M35 13q8 11 0 22"/></symbol>
+<symbol id="i-can" viewBox="0 0 48 48"><rect x="12" y="20" width="22" height="20" rx="3"/><path d="M12 25h22"/><rect x="18" y="8" width="18" height="10" rx="2"/><path d="M27 18v4"/><path d="M38 12q3 3 0 6M41 9q5 6 0 12"/></symbol>
+<symbol id="i-cabinet" viewBox="0 0 48 48"><rect x="8" y="8" width="32" height="32" rx="2"/><path d="M24 8v32"/><path d="M20 22v4M28 22v4"/><path d="M42 14l3-2M42 20h4M42 26l3 2"/></symbol>
+<symbol id="i-sick" viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><path d="M17 20l4 2-4 2M31 20l-4 2 4 2"/><path d="M17 33q7-5 14 0"/><path d="M36 8q2 3 0 5"/></symbol>
+<symbol id="i-cup" viewBox="0 0 48 48"><path d="M13 14h22l-3 26H16z"/><path d="M11 14h26"/><path d="M27 14l4-9"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 48 48"><path d="M24 7a11 11 0 0 0-6 20v5h12v-5a11 11 0 0 0-6-20z"/><path d="M19 37h10M21 41h6"/><path d="M6 18h4M38 18h4M10 7l3 3M38 7l-3 3"/></symbol>
+<symbol id="i-rat" viewBox="0 0 48 48"><path d="M8 30c0-7 6-12 14-12 6 0 10 3 13 7l6 2-5 3c-2 3-7 5-14 5-8 0-14-2-14-5z"/><circle cx="33" cy="26" r="1.4" class="fillc"/><circle cx="27" cy="18" r="3"/><path d="M8 32c-3 1-4 4-2 7"/></symbol>
+<symbol id="i-hammer" viewBox="0 0 48 48"><path d="M10 12h16v8H10z"/><path d="M18 20l12 20"/><path d="M33 6v20M38 9q4 7 0 14"/></symbol>
+<symbol id="i-baby" viewBox="0 0 48 48"><circle cx="24" cy="18" r="10"/><path d="M20 17h.1M28 17h.1"/><path d="M20 22q4 3 8 0"/><path d="M12 42c1-7 6-12 12-12s11 5 12 12"/><path d="M24 8q2-3 5-2"/></symbol>
+<symbol id="i-scared" viewBox="0 0 48 48"><circle cx="24" cy="18" r="10"/><circle cx="20" cy="17" r="1.6" class="fillc"/><circle cx="28" cy="17" r="1.6" class="fillc"/><ellipse cx="24" cy="23.5" rx="2.4" ry="3"/><path d="M12 42c1-7 6-12 12-12s11 5 12 12"/><path d="M15 9l-3-3M33 9l3-3M10 15H6M38 15h4"/></symbol>
+<symbol id="i-person" viewBox="0 0 48 48"><circle cx="24" cy="13" r="6"/><path d="M12 42c0-9 5-16 12-16s12 7 12 16"/></symbol>
+<symbol id="i-eye" viewBox="0 0 48 48"><path d="M4 24s7-12 20-12 20 12 20 12-7 12-20 12S4 24 4 24z"/><circle cx="24" cy="24" r="5"/></symbol>
+<symbol id="i-brain" viewBox="0 0 48 48"><path d="M17 10a6 6 0 0 0-6 6 6 6 0 0 0-3 11 6 6 0 0 0 6 9 6 6 0 0 0 10 2V12a6 6 0 0 0-7-2z"/><path d="M31 10a6 6 0 0 1 6 6 6 6 0 0 1 3 11 6 6 0 0 1-6 9 6 6 0 0 1-10 2"/><path d="M24 12a6 6 0 0 1 7-2"/></symbol>
+<symbol id="i-hands" viewBox="0 0 48 48"><path d="M10 30l8-12 4 3-5 9"/><path d="M38 30l-8-12-4 3 5 9"/><path d="M8 32h12v8H8zM28 32h12v8H28z"/></symbol>
+<symbol id="i-flame" viewBox="0 0 48 48"><path d="M24 6c2 7 10 10 10 20a10 10 0 0 1-20 0c0-5 3-8 5-11 1 4 3 5 4 5 1-5 0-9 1-14z"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 48 48"><path d="M27 4L11 27h11l-3 17 18-24H25z"/></symbol>
+<symbol id="i-treat" viewBox="0 0 48 48"><path d="M13 19a5 5 0 1 1 6-5h10a5 5 0 1 1 6 5v10a5 5 0 1 1-6 5H19a5 5 0 1 1-6-5z"/></symbol>
+<symbol id="i-wave" viewBox="0 0 48 48"><path d="M3 33q6-9 12 0t12 0 12 0 9 0"/><path d="M14 26l6-14 6 3"/><path d="M16 20h10"/></symbol>
+<symbol id="i-check" viewBox="0 0 48 48"><path d="M12 25l8 8 16-17"/></symbol>
+<symbol id="i-cross" viewBox="0 0 48 48"><path d="M14 14l20 20M34 14L14 34"/></symbol>
+<symbol id="i-speech" viewBox="0 0 48 48"><path d="M8 10h32v20H22l-9 8v-8H8z"/><path d="M15 18h18M15 23h12"/></symbol>
+<symbol id="i-screen" viewBox="0 0 48 48"><rect x="6" y="9" width="36" height="24" rx="2"/><path d="M18 40h12M24 33v7"/><path d="M21 16l8 5-8 5z"/></symbol>
+</svg>
+
+<div class="wrap layout">
+<nav class="toc" aria-label="Nội dung">
+<p class="toc-title">Nội dung</p>
+<ol><li class="toc-part"><a href="#overview">Tổng quan</a><ol class="toc-sub"><li><a href="#overview-question">Ý mở đầu</a></li><li><a href="#overview-map">Trong chương này</a></li></ol></li><li class="toc-part"><a href="#s61">6.1 Học tập là gì?</a><ol class="toc-sub"><li><a href="#s61-innate">Phản xạ &amp; bản năng</a></li><li><a href="#s61-define">Định nghĩa học tập</a></li><li><a href="#s61-forms">Ba hình thức học tập</a></li></ol></li><li class="toc-part"><a href="#s62">6.2 Điều kiện hóa cổ điển</a><ol class="toc-sub"><li><a href="#s62-pavlov">Phát hiện tình cờ của Pavlov</a></li><li><a href="#s62-terms">UCS, UCR, NS, CS, CR</a></li><li><a href="#s62-examples">Ví dụ trong đời sống</a></li><li><a href="#s62-higher">Điều kiện hóa bậc cao</a></li><li><a href="#s62-acquisition">Thu nhận &amp; ác cảm vị giác</a></li><li><a href="#s62-extinction">Dập tắt &amp; phục hồi tự phát</a></li><li><a href="#s62-generalization">Khái quát hóa &amp; phân biệt</a></li><li><a href="#s62-behaviorism">Chủ nghĩa hành vi &amp; bé Albert</a></li></ol></li><li class="toc-part"><a href="#s63">6.3 Điều kiện hóa thao tác</a><ol class="toc-sub"><li><a href="#s63-law">Quy luật hiệu ứng &amp; hộp Skinner</a></li><li><a href="#s63-terms">Tích cực, tiêu cực, củng cố, trừng phạt</a></li><li><a href="#s63-reinforcement">Củng cố</a></li><li><a href="#s63-punishment">Trừng phạt</a></li><li><a href="#s63-shaping">Định hình hành vi</a></li><li><a href="#s63-reinforcers">Tác nhân củng cố sơ cấp &amp; thứ cấp</a></li><li><a href="#s63-schedules">Lịch củng cố</a></li><li><a href="#s63-latent">Nhận thức &amp; học tập tiềm ẩn</a></li></ol></li><li class="toc-part"><a href="#s64">6.4 Học tập qua quan sát</a><ol class="toc-sub"><li><a href="#s64-watch">Học bằng cách quan sát</a></li><li><a href="#s64-bandura">Bandura &amp; ba loại hình mẫu</a></li><li><a href="#s64-steps">Bốn bước của sự bắt chước hình mẫu</a></li><li><a href="#s64-bobo">Nghiên cứu búp bê Bobo</a></li><li><a href="#s64-effects">Tác động hướng xã hội &amp; phản xã hội</a></li></ol></li><li class="toc-part"><a href="#review">Bài ôn tập</a><ol class="toc-sub"><li><a href="#review-quiz">Câu hỏi</a></li></ol></li><li class="toc-part"><a href="#key-terms">Thuật ngữ chính</a></li><li class="toc-part"><a href="#resources">Tài liệu tham khảo</a></li></ol>
+</nav>
+<main class="content" id="top">
+<section class="part" id="overview" aria-label="Tổng quan">
+<header class="part-head">
+<p class="eyebrow">Chương 6 · Tổng quan</p>
+<h1>Học tập</h1>
+<p class="lede">Hành vi thay đổi theo trải nghiệm như thế nào: bằng cách liên kết hai sự kiện (điều kiện hóa cổ điển), liên kết một hành vi với hệ quả của nó (điều kiện hóa thao tác), và bằng cách quan sát những gì người khác làm (học tập qua quan sát).</p>
+<a class="src-link" href="https://openstax.org/books/psychology-2e/pages/6-introduction">Đọc phần mở đầu chương trên OpenStax (tiếng Anh) ↗</a>
+</header>
+
+<section id="overview-question" data-toc="Ý mở đầu">
+<h3>Ý mở đầu</h3>
+<p>Chương sách mở đầu trên một bãi biển. Những <strong>con rùa biển quản đồng mới nở</strong> vừa được vài phút đã đào lên khỏi cát và bò về phía đại dương. Mòng biển và cua ma bắt đi một số con, nhưng số còn lại vẫn tiếp tục, bị thôi thúc rời tổ để tìm ra biển. Không ai chỉ đường cho chúng (Hình 6.1 của OpenStax).</p>
+<p>Xa hơn trên bãi biển, Ben và con trai <strong>Julian</strong> chèo ván lướt sóng ra khơi. Julian lướt một con sóng được vài giây thì ngã, và ngoi lên kịp lúc để nhìn bố lướt trên mặt sóng. Khác với những con rùa, chúng ta không sinh ra đã biết bơi hay lướt sóng. Chúng ta phải <strong>học</strong>, và con người thậm chí đã xây dựng cả những thiết chế dành riêng cho việc học. Chương này đặt câu hỏi: việc học thực sự diễn ra như thế nào?</p>
+</section>
+
+<section id="overview-map" data-toc="Trong chương này">
+<h3>Trong chương này</h3>
+<div class="grid">
+<a class="card" href="#s61"><span class="tag">Mục 6.1</span><h4>Học tập là gì?</h4><p>Phản xạ và bản năng so với hành vi học được, và ba hình thức học tập cơ bản.</p></a>
+<a class="card" href="#s62"><span class="tag">Mục 6.2</span><h4>Điều kiện hóa cổ điển</h4><p>Những chú chó của Pavlov, năm thuật ngữ chính, thu nhận, dập tắt, phục hồi, khái quát hóa và bé Albert.</p></a>
+<a class="card" href="#s63"><span class="tag">Mục 6.3</span><h4>Điều kiện hóa thao tác</h4><p>Củng cố và trừng phạt, định hình hành vi, tác nhân củng cố, lịch củng cố và học tập tiềm ẩn.</p></a>
+<a class="card" href="#s64"><span class="tag">Mục 6.4</span><h4>Học tập qua quan sát (bắt chước hình mẫu)</h4><p>Các hình mẫu của Bandura, bốn bước của sự bắt chước hình mẫu, nghiên cứu búp bê Bobo, và các tác động hướng xã hội và phản xã hội.</p></a>
+<a class="card" href="#review"><span class="tag">Luyện tập</span><h4>Bài ôn tập</h4><p>16 câu hỏi ôn tập của chương, có phản hồi ngay.</p></a>
+</div>
+</section>
+
+</section>
+<section class="part" id="s61" aria-label="6.1 Học tập là gì?">
+<header class="part-head">
+<p class="eyebrow">Chương 6 · Mục 6.1</p>
+<h2>Học tập là gì?</h2>
+<p class="lede">Một số hành vi có sẵn từ khi sinh ra. Học tập là điều làm thay đổi hành vi qua trải nghiệm, và phần lớn bắt đầu từ việc tâm trí liên kết những sự kiện xảy ra cùng nhau.</p>
+<div class="objectives"><h3>Mục tiêu học tập</h3><ul>
+<li>Giải thích hành vi học được khác với bản năng và phản xạ như thế nào</li>
+<li>Định nghĩa học tập</li>
+<li>Nhận biết và định nghĩa ba hình thức học tập cơ bản: điều kiện hóa cổ điển, điều kiện hóa thao tác và học tập qua quan sát</li>
+</ul></div>
+</header>
+
+<section id="s61-innate" data-toc="Phản xạ &amp; bản năng">
+<h3>Hành vi không do học: phản xạ và bản năng</h3>
+<p>Chim làm tổ và di cư, trẻ sơ sinh bú, chó lắc cho nước văng khỏi bộ lông ướt, cá hồi bơi ngược dòng để đẻ trứng và nhện giăng tơ. Tất cả đều là những hành vi <em>không do học</em>. Cả phản xạ lẫn bản năng đều là <strong>bẩm sinh</strong>: sinh vật sinh ra đã có chúng, và chúng giúp sinh vật thích nghi với môi trường mà không cần học.</p>
+<ul>
+<li><span class="term">Phản xạ</span> <span class="term-en" lang="en">(reflex)</span> là một phản ứng vận động hoặc thần kinh trước một <strong>kích thích cụ thể</strong> trong môi trường, như phản xạ đầu gối hay đồng tử co lại khi gặp ánh sáng mạnh. Mọi em bé khỏe mạnh đều có <strong>phản xạ bú</strong> ngay khi sinh ra; không ai dạy điều đó.</li>
+<li><span class="term">Bản năng</span> <span class="term-en" lang="en">(instinct)</span> là một hành vi bẩm sinh được khởi phát bởi <strong>một phạm vi sự kiện rộng hơn</strong>, như sự trưởng thành hay sự thay đổi mùa. Di cư là một ví dụ, và con rùa con bò về phía biển cũng vậy.</li>
+</ul>
+<div class="table-wrap">
+<table>
+<caption><span class="fig-no">Bảng 6.1</span>So sánh phản xạ, bản năng và học tập, từ Mục 6.1</caption>
+<thead><tr><th scope="col"></th><th scope="col">Phản xạ</th><th scope="col">Bản năng</th><th scope="col">Học tập</th></tr></thead>
+<tbody>
+<tr><th scope="row">Bẩm sinh?</th><td>Có</td><td>Có</td><td>Không: đến từ trải nghiệm</td></tr>
+<tr><th scope="row">Khởi phát bởi</th><td>Một kích thích cụ thể</td><td>Một phạm vi sự kiện rộng (sự trưởng thành, mùa)</td><td>Trải nghiệm</td></tr>
+<tr><th scope="row">Độ phức tạp</th><td>Đơn giản hơn; các bộ phận và hệ cơ quan cụ thể</td><td>Những khuôn mẫu phức tạp làm toàn bộ cơ thể chuyển động</td><td>Từ những liên tưởng đơn giản đến kỹ năng phức tạp</td></tr>
+<tr><th scope="row">Liên quan đến</th><td>Các trung khu nguyên thủy hơn của hệ thần kinh (tủy sống, hành não)</td><td>Các trung khu cao hơn của não</td><td>Sự kết hợp giữa quá trình có ý thức và vô thức</td></tr>
+<tr><th scope="row">Ví dụ</th><td>Phản xạ đầu gối; đồng tử co lại</td><td>Di cư; rùa con tìm ra biển</td><td>Julian học lướt sóng</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="s61-define" data-toc="Định nghĩa học tập">
+<h3>Định nghĩa học tập</h3>
+<p>Giống phản xạ và bản năng, học tập giúp sinh vật thích nghi. Nhưng khác với chúng, học tập bao hàm <strong>sự thay đổi và trải nghiệm</strong>: <span class="term">học tập</span> <span class="term-en" lang="en">(learning)</span> là một sự thay đổi tương đối lâu dài trong hành vi hoặc kiến thức, là kết quả của trải nghiệm. Julian sẽ cần nhiều thời gian hơn nữa trên tấm ván trước khi lướt sóng được như bố.</p>
+<p>Việc học phức tạp, như lướt sóng hay chính việc học tâm lý học, kết hợp cả quá trình có ý thức lẫn vô thức. Theo truyền thống, học tập được nghiên cứu qua những thành phần đơn giản nhất của nó: những liên tưởng mà tâm trí tự động tạo ra giữa các sự kiện xảy ra gần nhau hoặc nối tiếp nhau. <span class="term">Học tập liên tưởng</span> <span class="term-en" lang="en">(associative learning)</span> xảy ra khi sinh vật kết nối các kích thích hoặc sự kiện xảy ra cùng nhau trong môi trường. Nó là cốt lõi của cả ba hình thức học tập trong chương này.</p>
+</section>
+
+<section id="s61-forms" data-toc="Ba hình thức học tập">
+<h3>Ba hình thức học tập</h3>
+<ul>
+<li><strong>Điều kiện hóa cổ điển</strong> (còn gọi là <strong>điều kiện hóa kiểu Pavlov</strong>): sinh vật học cách liên tưởng các sự kiện, hay kích thích, thường xuyên xảy ra cùng nhau. Các nhà nghiên cứu đặt câu hỏi: nếu một kích thích khởi phát một phản xạ, liệu có thể huấn luyện để một kích thích khác cũng khởi phát chính phản xạ đó không? Thường liên quan đến các quá trình <strong>vô thức</strong>.</li>
+<li><strong>Điều kiện hóa thao tác</strong>: sinh vật học cách liên tưởng một <strong>hành vi với hệ quả của nó</strong> (củng cố hoặc trừng phạt). Một hệ quả dễ chịu khuyến khích hành vi lặp lại nhiều hơn; một hình phạt ngăn cản nó. Thường liên quan đến các quá trình <strong>có ý thức</strong>.</li>
+<li><strong>Học tập qua quan sát</strong>: quan sát người khác rồi bắt chước những gì họ làm. Nó mở rộng phạm vi tác dụng của cả hai kiểu điều kiện hóa, vốn chỉ diễn ra qua trải nghiệm trực tiếp, và thêm <strong>các tầng xã hội và nhận thức</strong> lên trên chúng.</li>
+</ul>
+<figure class="fig">
+<div class="picker">
+<div class="pill-row" role="group" aria-label="Hình thức học tập">
+<button type="button" data-k="cc" aria-pressed="true">Điều kiện hóa cổ điển</button>
+<button type="button" data-k="oc" aria-pressed="false">Điều kiện hóa thao tác</button>
+<button type="button" data-k="ol" aria-pressed="false">Học tập qua quan sát</button>
+</div>
+<div aria-live="polite">
+<div data-for="cc" class="assoc-wrap">
+<ol class="assoc">
+<li><span class="disc"><svg class="ico"><use href="#i-bolt"/></svg></span><b>Tia chớp</b><small>một kích thích</small></li>
+<li class="plus" aria-hidden="true">rồi</li>
+<li><span class="disc"><svg class="ico"><use href="#i-sound"/></svg></span><b>Sấm</b><small>tiếng động lớn: bạn giật mình theo phản xạ</small></li>
+<li class="arrow" aria-hidden="true">nên</li>
+<li class="out"><span class="disc"><svg class="ico"><use href="#i-scared"/></svg></span><b>Giật mình khi thấy chớp</b><small>kích thích thứ nhất giờ khởi phát phản xạ</small></li>
+</ol>
+<p class="assoc-say"><b>Liên kết hai kích thích.</b> Tia chớp luôn báo trước tiếng sấm rền, nên sau một thời gian bạn có thể giật mình khi nhìn thấy chớp.</p>
+</div>
+<div data-for="oc" class="assoc-wrap" hidden>
+<ol class="assoc">
+<li><span class="disc"><svg class="ico"><use href="#i-dog"/></svg></span><b>Hodor ngồi</b><small>một hành vi</small></li>
+<li class="plus" aria-hidden="true">rồi</li>
+<li><span class="disc"><svg class="ico"><use href="#i-treat"/></svg></span><b>Bánh thưởng</b><small>một hệ quả dễ chịu</small></li>
+<li class="arrow" aria-hidden="true">nên</li>
+<li class="out"><span class="disc"><svg class="ico"><use href="#i-check"/></svg></span><b>Ngồi thường xuyên hơn</b><small>hành vi được củng cố</small></li>
+</ol>
+<p class="assoc-say"><b>Liên kết một hành vi với hệ quả của nó.</b> Sau nhiều lần được thưởng, chú chó Hodor liên kết việc ngồi với một chiếc bánh quy (Hình 6.2 của OpenStax). Một cú giật điện nhẹ ở rìa hàng rào vô hình tác động theo chiều ngược lại: con chó học cách tránh vượt qua.</p>
+</div>
+<div data-for="ol" class="assoc-wrap" hidden>
+<ol class="assoc">
+<li><span class="disc"><svg class="ico"><use href="#i-wave"/></svg></span><b>Ben lướt sóng</b><small>một hình mẫu</small></li>
+<li class="plus" aria-hidden="true">được quan sát bởi</li>
+<li><span class="disc"><svg class="ico"><use href="#i-eye"/></svg></span><b>Julian</b><small>người quan sát</small></li>
+<li class="arrow" aria-hidden="true">nên</li>
+<li class="out"><span class="disc"><svg class="ico"><use href="#i-person"/></svg></span><b>Bắt chước</b><small>làm theo điều hiệu quả, tránh điều thất bại</small></li>
+</ol>
+<p class="assoc-say"><b>Học từ trải nghiệm của người khác.</b> Nhờ quan sát bố, Julian có thể làm theo những động tác mang lại thành công và bỏ qua những động tác dẫn đến thất bại, thay vì chỉ dựa vào thử và sai.</p>
+</div>
+</div>
+</div>
+<figcaption><span class="fig-no">Hình 6.1</span>Ba hình thức học tập cơ bản, vẽ cho tài liệu này dựa trên chính các ví dụ của mục. Chọn một hình thức để xem điều gì được liên kết với điều gì.</figcaption>
+</figure>
+<p>Cả ba cách tiếp cận đều thuộc một truyền thống gọi là <strong>chủ nghĩa hành vi</strong> (Mục 6.2). Chúng không phải toàn bộ nghiên cứu về học tập: trí nhớ và nhận thức, được bàn ở các chương khác, có truyền thống riêng, và theo thời gian các truyền thống có xu hướng hội tụ. Trong chương này, nhận thức dần giữ vai trò lớn hơn trong chủ nghĩa hành vi, trường phái mà những người theo đuổi cực đoan nhất từng khẳng định rằng môi trường khởi phát hành vi mà không có suy nghĩ nào xen vào.</p>
+</section>
+
+</section>
+<section class="part" id="s62" aria-label="6.2 Điều kiện hóa cổ điển">
+<header class="part-head">
+<p class="eyebrow">Chương 6 · Mục 6.2</p>
+<h2>Điều kiện hóa cổ điển</h2>
+<p class="lede">Một tín hiệu trung tính, được ghép đi ghép lại với một thứ khởi phát phản xạ, dần tự mình khởi phát một phản ứng. Năm thuật ngữ mô tả toàn bộ quá trình này.</p>
+<div class="objectives"><h3>Mục tiêu học tập</h3><ul>
+<li>Giải thích điều kiện hóa cổ điển diễn ra như thế nào</li>
+<li>Tóm tắt các quá trình thu nhận, dập tắt, phục hồi tự phát, khái quát hóa và phân biệt</li>
+</ul></div>
+</header>
+
+<section id="s62-pavlov" data-toc="Phát hiện tình cờ của Pavlov">
+<h3>Phát hiện tình cờ của Pavlov</h3>
+<p>Ivan <strong>Pavlov</strong> (1849–1936) là một <strong>nhà sinh lý học</strong> người Nga, không phải nhà tâm lý học: các nhà sinh lý học nghiên cứu những quá trình sống của sinh vật, từ cấp độ phân tử đến toàn bộ cơ thể. Ông quan tâm đến hệ tiêu hóa, và đo lượng nước bọt chó tiết ra khi gặp các loại thức ăn khác nhau (Hunt, 2007). <span class="term">Điều kiện hóa cổ điển</span> <span class="term-en" lang="en">(classical conditioning)</span> là quá trình qua đó ta học cách liên tưởng các kích thích và, do đó, dự đoán trước các sự kiện.</p>
+<p>Theo thời gian, Pavlov (1927) thấy những con chó tiết nước bọt không chỉ khi nếm thức ăn mà cả khi <strong>nhìn thấy thức ăn</strong>, <strong>nhìn thấy chiếc bát rỗng</strong> và thậm chí khi <strong>nghe tiếng bước chân của các trợ lý phòng thí nghiệm</strong>. Tiết nước bọt khi có thức ăn trong miệng là một phản xạ, không cần học, nhưng chó không tự nhiên tiết nước bọt khi nghe tiếng bước chân. Pavlov gọi những phản ứng này là <strong>“tiết dịch tâm lý”</strong> và thiết kế các thí nghiệm được kiểm soát chặt chẽ để nghiên cứu chúng một cách khách quan. Ông huấn luyện chó tiết nước bọt trước những kích thích chẳng liên quan gì đến thức ăn: tiếng chuông, ánh đèn, một cái chạm vào chân.</p>
+<p>Ông kết luận rằng sinh vật có hai loại phản ứng với môi trường: (1) phản ứng <strong>không điều kiện</strong> (không do học), tức phản xạ, và (2) phản ứng <strong>có điều kiện</strong> (học được).</p>
+</section>
+
+<section id="s62-terms" data-toc="UCS, UCR, NS, CS, CR">
+<h3>Năm thuật ngữ: UCS, UCR, NS, CS và CR</h3>
+<ul>
+<li><span class="term term-long">Kích thích không điều kiện (UCS)</span> <span class="term-en" lang="en">(unconditioned stimulus)</span> gợi ra một phản ứng phản xạ. Với những con chó của Pavlov: <strong>bột thịt</strong>.</li>
+<li><span class="term term-long">Phản ứng không điều kiện (UCR)</span> <span class="term-en" lang="en">(unconditioned response)</span> là phản ứng tự nhiên, không do học, trước kích thích đó: <strong>tiết nước bọt</strong> khi có bột thịt.</li>
+<li><span class="term term-long">Kích thích trung tính (NS)</span> <span class="term-en" lang="en">(neutral stimulus)</span> không tự nhiên gợi ra phản ứng nào. Trước khi điều kiện hóa, chó không tiết nước bọt khi nghe một <strong>âm thanh</strong>.</li>
+<li>Trong điều kiện hóa cổ điển, kích thích trung tính được đưa ra <strong>ngay trước</strong> kích thích không điều kiện. Sau nhiều lần ghép “âm thanh rồi thức ăn”, âm thanh trở thành <span class="term term-long">kích thích có điều kiện (CS)</span> <span class="term-en" lang="en">(conditioned stimulus)</span>: một kích thích gợi ra phản ứng sau khi nhiều lần được ghép với UCS.</li>
+<li>Hành vi do CS gây ra là <span class="term term-long">phản ứng có điều kiện (CR)</span> <span class="term-en" lang="en">(conditioned response)</span>: những con chó tiết nước bọt chỉ với âm thanh, vì chờ đợi thức ăn.</li>
+</ul>
+<figure class="fig">
+<div class="picker stage">
+<div class="pill-row" role="group" aria-label="Giai đoạn">
+<button type="button" data-k="before" aria-pressed="true">1 · Trước khi điều kiện hóa</button>
+<button type="button" data-k="during" aria-pressed="false">2 · Trong khi điều kiện hóa</button>
+<button type="button" data-k="after" aria-pressed="false">3 · Sau khi điều kiện hóa</button>
+</div>
+<div aria-live="polite">
+<div data-for="before">
+<div class="eqn"><span class="tok ucs"><svg class="ico"><use href="#i-bowl"/></svg><b>Thức ăn</b><i>UCS</i></span><span class="op">→</span><span class="tok ucr drool"><svg class="ico"><use href="#i-dog"/></svg><svg class="ico drop"><use href="#i-drool"/></svg><b>Tiết nước bọt</b><i>UCR</i></span></div>
+<div class="eqn"><span class="tok ns"><svg class="ico"><use href="#i-bell"/></svg><b>Chuông</b><i>NS</i></span><span class="op">→</span><span class="tok none"><svg class="ico"><use href="#i-dog"/></svg><b>Không tiết nước bọt</b><i>không phản ứng</i></span></div>
+<p class="fig-read">Thức ăn khiến chó tiết nước bọt theo phản xạ. Riêng tiếng chuông thì chưa có ý nghĩa gì với con chó.</p>
+</div>
+<div data-for="during" hidden>
+<div class="eqn"><span class="tok ns"><svg class="ico"><use href="#i-bell"/></svg><b>Chuông</b><i>NS</i></span><span class="op">+</span><span class="tok ucs"><svg class="ico"><use href="#i-bowl"/></svg><b>Thức ăn</b><i>UCS</i></span><span class="op">→</span><span class="tok ucr drool"><svg class="ico"><use href="#i-dog"/></svg><svg class="ico drop"><use href="#i-drool"/></svg><b>Tiết nước bọt</b><i>UCR</i></span></div>
+<p class="fig-read">Chuông reo <b>ngay trước</b> khi có thức ăn, lặp đi lặp lại. Con chó vẫn tiết nước bọt khi có thức ăn như thường lệ.</p>
+</div>
+<div data-for="after" hidden>
+<div class="eqn"><span class="tok cs"><svg class="ico"><use href="#i-bell"/></svg><b>Chuông</b><i>CS</i></span><span class="op">→</span><span class="tok cr drool"><svg class="ico"><use href="#i-dog"/></svg><svg class="ico drop"><use href="#i-drool"/></svg><b>Tiết nước bọt</b><i>CR</i></span></div>
+<p class="fig-read">Giờ chỉ riêng tiếng chuông cũng khiến chó tiết nước bọt. Kích thích trung tính đã trở thành <b>kích thích có điều kiện</b>, và việc tiết nước bọt do nó gây ra là <b>phản ứng có điều kiện</b>.</p>
+</div>
+</div>
+</div>
+<figcaption><span class="fig-no">Hình 6.2</span>Quy trình của Pavlov qua ba giai đoạn, theo Hình 6.4 của OpenStax. Cùng một phản ứng, tiết nước bọt, là UCR khi do thức ăn gây ra và là CR khi do tiếng chuông gây ra.</figcaption>
+</figure>
+</section>
+
+<section id="s62-examples" data-toc="Ví dụ trong đời sống">
+<h3>Ví dụ trong đời sống</h3>
+<p><strong>Moisha</strong> nôn sau mỗi lần tiêm hóa trị. Bệnh ung thư của cô đã thuyên giảm, nhưng trong những lần tái khám 6 tháng một lần, <strong>phòng khám của bác sĩ ung bướu</strong> giờ khiến cô buồn nôn. Thuốc là UCS, nôn là UCR, phòng khám là CS và cảm giác buồn nôn là CR.</p>
+<p><strong>Tiger</strong>, một cô mèo được nuông chiều, có một chiếc máy mở hộp chạy điện đặc biệt chỉ dùng để mở thức ăn cho mèo. Bữa nào cô cũng nghe tiếng “zzhzhz” đặc trưng của nó <strong>rồi</strong> mới được ăn, và cô nhanh chóng học được rằng âm thanh đó nghĩa là sắp được cho ăn. Thức ăn là thứ cô phản ứng một cách tự nhiên: sơ đồ của sách về ví dụ này cho thấy cô <strong>tiết nước bọt</strong> trước bát ăn (Hình 6.5 của OpenStax). Giờ đây, khi nghe tiếng máy mở hộp, cô <strong>phấn khích và chạy</strong> đến chỗ thức ăn đang được chuẩn bị.</p>
+<div class="callout">
+<h4>Kết nối với đời sống: điều kiện hóa cổ điển ở Stingray City</h4>
+<p>Khoảng 40 năm trước, người ta bắt đầu làm sạch cá và ốc xà cừ (UCS) tại một bãi cát ở quần đảo Cayman, và cá đuối bơi đến ăn (UCR). Đến cuối những năm 1980, các thợ lặn đã cho chúng ăn bằng tay. Giờ đây, loài cá đuối phương nam vốn sống đơn độc phản ứng với <strong>tiếng động cơ thuyền</strong> (từng là trung tính, nay là CS) như một tín hiệu báo thức ăn sắp đến, và bơi tụ quanh các thuyền du lịch (Hình 6.6 của OpenStax).</p>
+</div>
+<p>Con người, kể cả em bé, cũng bị điều kiện hóa. Elan mua sữa công thức cho bé <strong>Angelina</strong> sáu tháng tuổi trong những <strong>hộp màu xanh</strong>. Chiếc hộp không phải là thức ăn, nhưng nó luôn được lấy ra ngay trước khi bé được cho ăn. Giờ đây, mỗi khi Elan lấy ra một chiếc hộp, Angelina <strong>phấn khích, với tay về phía thức ăn và rất có thể tiết nước bọt</strong>. Và điều kiện hóa không chỉ liên quan đến thức ăn: với một <strong>hàng rào điện vô hình cho chó</strong>, một cú giật điện nhẹ (UCS) gây khó chịu (UCR); khi được ghép với rìa sân (CS), chính rìa sân dần gây ra <strong>sợ hãi và lo âu</strong> (CR), nên con chó ở yên bên trong.</p>
+<div class="callout decode">
+<h4>Cách phân tích một ví dụ</h4>
+<p>Sách để lại hai trong số các ví dụ này cho bạn tự giải. Hãy dùng các định nghĩa ở phần trước của mục này, theo thứ tự sau:</p>
+<ol>
+<li><strong>UCS:</strong> điều gì khởi phát một phản ứng mà hoàn toàn không cần học? (Trong mục này: thức ăn, thuốc hóa trị, cú giật điện hoặc tiếng động lớn.)</li>
+<li><strong>UCR:</strong> phản ứng tự nhiên đó là gì?</li>
+<li><strong>CS:</strong> điều gì ban đầu không có ý nghĩa gì, nhưng cứ xuất hiện ngay <em>trước</em> UCS?</li>
+<li><strong>CR:</strong> giờ đây tín hiệu đó <em>tự nó</em> khởi phát phản ứng nào?</li>
+</ol>
+<p><strong>Kiểm tra đáp án:</strong> UCR và CR thường là cùng một hành vi. Với những con chó của Pavlov, cả hai đều là tiết nước bọt (Hình 6.2). Điều thay đổi là thứ khởi phát nó.</p>
+</div>
+<div class="table-wrap decoder" id="decoder">
+<table>
+<caption><span class="fig-no">Bảng 6.2</span>Các ví dụ của mục được phân tách thành từng phần. Những hàng đánh dấu <span class="try">Tự làm</span> là câu hỏi sách để lại cho bạn; đáp án là cách tài liệu này hiểu văn bản và Hình 6.5 của OpenStax. <button type="button" class="btn dec-toggle" aria-pressed="false">Hiện đáp án</button></caption>
+<thead><tr><th scope="col">Ví dụ</th><th scope="col">UCS</th><th scope="col">UCR</th><th scope="col">CS (từng trung tính)</th><th scope="col">CR</th></tr></thead>
+<tbody>
+<tr><th scope="row">Những con chó của Pavlov</th><td>Bột thịt</td><td>Tiết nước bọt</td><td>Âm thanh hoặc tiếng chuông</td><td>Tiết nước bọt</td></tr>
+<tr><th scope="row">Moisha</th><td>Thuốc hóa trị</td><td>Nôn</td><td>Phòng khám bác sĩ ung bướu</td><td>Buồn nôn</td></tr>
+<tr><th scope="row">Stingray City</th><td>Cá và ốc xà cừ được thả xuống</td><td>Bơi đến ăn</td><td>Tiếng động cơ thuyền</td><td>Bơi đến để ăn</td></tr>
+<tr><th scope="row">Hàng rào vô hình</th><td>Cú giật điện nhẹ</td><td>Khó chịu</td><td>Rìa sân</td><td>Sợ hãi và lo âu</td></tr>
+<tr><th scope="row">Cô mèo Tiger <span class="try">Tự làm</span></th><td><span class="rv">Thức ăn của cô</span></td><td><span class="rv">Tiết nước bọt khi có thức ăn</span></td><td><span class="rv">Tiếng “zzhzhz” của máy mở hộp</span></td><td><span class="rv">Tiết nước bọt và phấn khích khi nghe âm thanh; chạy vào bếp</span></td></tr>
+<tr><th scope="row">Angelina <span class="try">Tự làm</span></th><td><span class="rv">Sữa công thức (thức ăn)</span></td><td><span class="rv">Tiết nước bọt khi có thức ăn</span></td><td><span class="rv">Hộp sữa công thức màu xanh</span></td><td><span class="rv">Phấn khích, với tay và tiết nước bọt khi thấy chiếc hộp</span></td></tr>
+</tbody>
+</table>
+</div>
+<div class="callout">
+<h4>Link to Learning</h4>
+<p>Xem <a href="https://openstax.org/l/pavlov2">video về Pavlov và những chú chó của ông</a>, và một đoạn phim <em>The Office</em> trong đó <a href="https://openstax.org/l/theoffice">Jim điều kiện hóa Dwight chờ được mời kẹo bạc hà</a> mỗi khi máy tính của anh phát ra một âm thanh nhất định (video tiếng Anh).</p>
+</div>
+</section>
+
+<section id="s62-higher" data-toc="Điều kiện hóa bậc cao">
+<h3>Điều kiện hóa bậc cao</h3>
+<p>Giả sử tủ đựng thức ăn của Tiger bắt đầu <strong>kêu cót két</strong>. Giờ cô nghe “cót két” (cái tủ), rồi “zzhzhz” (máy mở hộp), rồi được ăn, và chẳng bao lâu chỉ tiếng cót két thôi cũng khiến cô phấn khích. Ghép một kích thích trung tính mới với một kích thích <em>có điều kiện</em> sẵn có gọi là <span class="term">điều kiện hóa bậc cao</span> <span class="term-en" lang="en">(higher-order conditioning)</span>, hay <strong>điều kiện hóa bậc hai</strong>. Moisha cũng cho thấy điều này: cô nhìn thấy một ống tiêm trong phòng khám trước mỗi lần tiêm, nên ống tiêm dần khiến cô buồn nôn.</p>
+<figure class="fig">
+<div class="fig-body">
+<div class="eqn-stack">
+<div class="eqn"><span class="rowlab">Bước 1</span><span class="tok cs"><svg class="ico"><use href="#i-can"/></svg><b>“Zzhzhz”</b><i>CS</i></span><span class="op">+</span><span class="tok ucs"><svg class="ico"><use href="#i-bowl"/></svg><b>Thức ăn</b><i>UCS</i></span><span class="op">→</span><span class="tok ucr"><svg class="ico"><use href="#i-cat"/></svg><b>Mèo tiết nước bọt</b><i>UCR</i></span></div>
+<div class="eqn"><span class="rowlab">Bước 2</span><span class="tok ns2"><svg class="ico"><use href="#i-cabinet"/></svg><b>“Cót két”</b><i>kích thích bậc hai</i></span><span class="op">+</span><span class="tok cs"><svg class="ico"><use href="#i-can"/></svg><b>“Zzhzhz”</b><i>CS</i></span><span class="op">→</span><span class="tok cr"><svg class="ico"><use href="#i-cat"/></svg><b>Mèo tiết nước bọt</b><i>CR</i></span></div>
+<div class="eqn"><span class="rowlab">Bước 3</span><span class="tok ns2"><svg class="ico"><use href="#i-cabinet"/></svg><b>“Cót két”</b><i>kích thích bậc hai</i></span><span class="op">→</span><span class="tok cr"><svg class="ico"><use href="#i-cat"/></svg><b>Mèo tiết nước bọt</b><i>CR</i></span></div>
+<div class="eqn faint"><span class="rowlab">Bậc ba?</span><span class="tok none"><svg class="ico"><use href="#i-bell"/></svg><b>Chuông</b><i>trước tiếng cót két</i></span><span class="op">→</span><span class="tok none"><svg class="ico"><use href="#i-cat"/></svg><b>Có lẽ không gì</b><i>quá xa</i></span></div>
+</div>
+</div>
+<figcaption><span class="fig-no">Hình 6.3</span>Điều kiện hóa bậc cao với cô mèo Tiger, theo Hình 6.5 của OpenStax. Một CS đã được thiết lập (máy mở hộp) điều kiện hóa một kích thích mới (tiếng cót két). Rất khó đạt được bất kỳ bậc nào cao hơn bậc hai, nên một tiếng chuông reo trước tiếng cót két có lẽ sẽ không bao giờ khiến cô phấn khích.</figcaption>
+</figure>
+</section>
+
+<section id="s62-acquisition" data-toc="Thu nhận &amp; ác cảm vị giác">
+<h3>Thu nhận, thời điểm và ác cảm vị giác</h3>
+<p><span class="term">Thu nhận</span> <span class="term-en" lang="en">(acquisition)</span> là giai đoạn học tập ban đầu, khi sinh vật kết nối một kích thích trung tính với một kích thích không điều kiện. NS bắt đầu gợi ra phản ứng có điều kiện và cuối cùng trở thành một CS có thể tự mình gợi ra phản ứng đó. <strong>Thời điểm rất quan trọng</strong>: thường chỉ nên có một khoảng ngắn giữa CS và UCS, đôi khi chỉ <strong>năm giây</strong> (Chance, 2009), dù với các kiểu điều kiện hóa khác, khoảng này có thể <strong>lên đến vài giờ</strong>.</p>
+<p><strong>Ác cảm vị giác</strong> là kiểu điều kiện hóa trong đó có thể có vài giờ trôi qua giữa CS (thứ đã ăn) và UCS. Harry ăn rất nhiều kẹo bông ở hội chợ và nôn vào đêm đó. Hôm sau, một viên kẹo cũng khiến cậu thấy khó chịu. UCS: ăn quá nhiều kẹo bông. UCR: bị ốm. CS: vị ngọt. CR: buồn nôn khi nếm vị đường. Điều này có thể xảy ra chỉ sau <strong>một lần</strong> ghép với <strong>độ trễ dài</strong>, cho thấy đây là một <strong>sự thích nghi tiến hóa</strong> giúp tránh thức ăn có hại (Garcia &amp; Rusiniak, 1980; Garcia &amp; Koelling, 1966). Nó cũng có thể giúp thiết kế chiến lược cho những bệnh nhân bị buồn nôn do điều trị ung thư.</p>
+<figure class="fig">
+<div class="fig-body">
+<div class="eqn-stack">
+<div class="eqn"><span class="rowlab">Nhóm A</span><span class="tok ns"><svg class="ico"><use href="#i-cup"/></svg><b>Một hương vị</b><i>ghép với</i></span><span class="op">+</span><span class="tok ucs"><svg class="ico"><use href="#i-sick"/></svg><b>Bệnh</b><i>UCS</i></span><span class="op">→</span><span class="tok yes"><svg class="ico"><use href="#i-check"/></svg><b>Tránh hương vị đó</b><i>tất cả chuột</i></span></div>
+<div class="eqn"><span class="rowlab">Nhóm B</span><span class="tok ns"><svg class="ico"><use href="#i-bulb"/></svg><b>Ánh sáng và âm thanh</b><i>ghép với</i></span><span class="op">+</span><span class="tok ucs"><svg class="ico"><use href="#i-sick"/></svg><b>Bệnh</b><i>UCS</i></span><span class="op">→</span><span class="tok no"><svg class="ico"><use href="#i-cross"/></svg><b>Không né tránh</b><i>không con chuột nào</i></span></div>
+</div>
+</div>
+<figcaption><span class="fig-no">Hình 6.4</span>Nghiên cứu của Garcia và Koelling (1966) như mục mô tả, vẽ cho tài liệu này. Ác cảm vị giác có thể được điều kiện hóa, nhưng có <strong>những giới hạn sinh học</strong>: chuột dễ dàng liên kết bệnh với một hương vị nhưng không liên kết với ánh sáng và âm thanh, phù hợp với kiểu điều kiện hóa giúp một loài tránh những mối nguy thật sự.</figcaption>
+</figure>
+<p><strong>Robert Rescorla</strong> cho thấy sinh vật học cách <strong>dự đoán</strong> UCS từ CS tốt đến mức nào. Bố của Ari dọn bữa tối lúc 6:00 hằng ngày, nên Ari bắt đầu thấy đói ngay trước 6:00, kể cả khi vừa ăn vặt muộn. Mẹ của Soraya dọn bữa tối lúc 5:00, 6:00 hoặc 7:00, nên 6:00 dự báo bữa tối kém hơn và Soraya ít có khả năng liên kết hai điều này. Rescorla và Allan Wagner ở Đại học Yale đã xây dựng một công thức toán học cho xác suất một liên tưởng được học, dựa trên mức độ CS dự báo UCS và các yếu tố khác: <strong>mô hình Rescorla-Wagner</strong> (Rescorla &amp; Wagner, 1972).</p>
+</section>
+
+<section id="s62-extinction" data-toc="Dập tắt &amp; phục hồi tự phát">
+<h3>Dập tắt và phục hồi tự phát</h3>
+<p>Để phá vỡ mối liên kết, hãy đưa ra CS <strong>mà không có</strong> UCS. Pavlov phát âm thanh mà không có bột thịt, và chẳng bao lâu những con chó ngừng phản ứng. <span class="term">Dập tắt</span> <span class="term-en" lang="en">(extinction)</span> là sự suy giảm phản ứng có điều kiện khi kích thích không điều kiện không còn được đưa ra cùng kích thích có điều kiện: phản ứng yếu dần cho đến khi biến mất.</p>
+<p>Việc học đã bị dập tắt không bị xóa đi. Sau vài giờ nghỉ khỏi quá trình huấn luyện dập tắt, những con chó của Pavlov lại tiết nước bọt khi nghe chuông. Pavlov gọi đây là <span class="term">phục hồi tự phát</span> <span class="term-en" lang="en">(spontaneous recovery)</span>: sự quay trở lại của một phản ứng có điều kiện đã bị dập tắt sau một thời gian nghỉ. Tiger cũng sẽ như vậy nếu máy mở hộp hỏng nhiều tháng rồi được sửa.</p>
+<figure class="fig">
+<div class="clab" id="clab">
+<div class="fig-body">
+<svg class="wide clab-svg" viewBox="0 0 600 270" role="img" aria-labelledby="f65t">
+<title id="f65t">Độ mạnh của phản ứng có điều kiện qua từng lượt thử. Các cột tăng lên khi ghép cặp, giảm xuống khi chỉ phát âm thanh, và phục hồi một phần sau thời gian nghỉ.</title>
+<g class="clab-grid"></g>
+<g class="clab-bands"></g>
+<g class="clab-bars"></g>
+<g class="clab-axes"></g>
+</svg>
+</div>
+<div class="clab-ctl">
+<button type="button" class="btn" data-act="pair">Âm thanh + thức ăn</button>
+<button type="button" class="btn" data-act="alone">Chỉ âm thanh</button>
+<button type="button" class="btn" data-act="rest">Nghỉ</button>
+<button type="button" class="btn" data-act="demo">Xem lại đường cong kinh điển</button>
+<button type="button" class="btn" data-act="clear">Xóa</button>
+</div>
+<p class="fig-read" aria-live="polite"></p>
+</div>
+<figcaption><span class="fig-no">Hình 6.5</span>Phòng thí nghiệm điều kiện hóa: thu nhận, dập tắt và phục hồi tự phát, theo Hình 6.7 của OpenStax, làm thành tương tác cho tài liệu này. Hình mở ra với chuỗi kinh điển; hãy xóa đi và tự chạy các lượt thử. Mỗi cột là một lượt thử. Chiều cao chỉ mang tính minh họa, không phải dữ liệu.</figcaption>
+</figure>
+<p>Điều tương tự xảy ra trên đường bạn đến trường. Tiếng nhạc của xe kem (NS) đến trước vị của thanh sô-cô-la (UCS), và bạn chảy nước miếng (UCR). Chỉ trong vài ngày, riêng tiếng nhạc cũng khiến bạn chảy nước miếng (<strong>thu nhận</strong>). Xe kem hết hàng và bạn thôi mua, và đến cuối tuần tiếng nhạc không còn tác dụng nữa (<strong>dập tắt</strong>). Sau một kỳ nghỉ cuối tuần, tiếng nhạc sáng thứ Hai lại khiến bạn chảy nước miếng (<strong>phục hồi tự phát</strong>).</p>
+</section>
+
+<section id="s62-generalization" data-toc="Khái quát hóa &amp; phân biệt">
+<h3>Khái quát hóa và phân biệt kích thích</h3>
+<p>Thu nhận và dập tắt làm mạnh lên và làm yếu đi một liên tưởng. Hai quá trình nữa quyết định <em>những</em> kích thích nào khởi phát phản ứng đã học:</p>
+<ul>
+<li><span class="term">Phân biệt kích thích</span> <span class="term-en" lang="en">(stimulus discrimination)</span>: học cách phản ứng khác nhau với những kích thích tương tự, chỉ cho CR trước CS. Những con chó của Pavlov bỏ qua các âm thanh khác như chuông cửa; Tiger bỏ qua máy đánh trứng; Moisha thôi thấy khó chịu ở những cuộc hẹn với bác sĩ khác, như lần khám sức khỏe định kỳ hằng năm.</li>
+<li><span class="term">Khái quát hóa kích thích</span> <span class="term-en" lang="en">(stimulus generalization)</span>, điều ngược lại: cho CR trước những kích thích tương tự CS. <strong>Một kích thích càng giống CS thì càng dễ gợi ra CR.</strong> Moisha thấy khó chịu khi đến gặp các bác sĩ ung bướu khác, hoặc các bác sĩ khác trong tòa nhà của bác sĩ ung bướu của cô.</li>
+</ul>
+<figure class="fig">
+<div class="gengrad" data-mode="gen">
+<div class="pill-row" role="group" aria-label="Giai đoạn huấn luyện">
+<button type="button" data-g="gen" aria-pressed="true">Khái quát hóa</button>
+<button type="button" data-g="disc" aria-pressed="false">Sau khi huấn luyện phân biệt</button>
+</div>
+<div class="fig-body">
+<svg class="wide gg-svg" viewBox="0 0 600 250" role="img" aria-labelledby="f66t">
+<title id="f66t">Khả năng Tiger phản ứng phấn khích theo mức độ một âm thanh giống tiếng máy mở hộp. Một đồi rộng khi khái quát hóa; một đỉnh hẹp tại máy mở hộp sau khi huấn luyện phân biệt.</title>
+<g class="gg-axes"></g>
+<path class="gg-area" d=""/>
+<path class="gg-line" d=""/>
+<g class="gg-marks"></g>
+<g class="gg-probe"><line class="gg-probe-l" x1="0" y1="0" x2="0" y2="0"/><circle class="gg-probe-c" r="7" cx="0" cy="0"/></g>
+</svg>
+</div>
+<div class="ctl-row">
+<label class="ctl" for="ggSim">Âm thanh giống tiếng máy mở hộp đến mức nào? <output id="ggOut">Rất giống</output><input id="ggSim" type="range" min="0" max="100" value="78"></label>
+</div>
+<p class="fig-read" aria-live="polite"></p>
+</div>
+<figcaption><span class="fig-no">Hình 6.6</span>Khái quát hóa và phân biệt với cô mèo Tiger, vẽ cho tài liệu này dựa trên nội dung của mục. Nếu máy đánh trứng nghe giống máy mở hộp, Tiger có thể chạy đến. Chỉ cho cô ăn sau tiếng máy mở hộp, cô sẽ học cách phân biệt hai âm thanh (miễn là cô nghe ra sự khác biệt). Các đường cong chỉ mang tính minh họa.</figcaption>
+</figure>
+</section>
+
+<section id="s62-behaviorism" data-toc="Chủ nghĩa hành vi &amp; bé Albert">
+<h3>Chủ nghĩa hành vi và bé Albert</h3>
+<p>John B. <strong>Watson</strong> được xem là <strong>người sáng lập chủ nghĩa hành vi</strong>, một trường phái tư tưởng đầu thế kỷ 20 phát triển dựa trên điều kiện hóa cổ điển của Pavlov (Hunt, 2007). Trái ngược hẳn với Freud, người đặt nguyên nhân của hành vi vào vô thức, Watson cho rằng mọi hành vi đều có thể được nghiên cứu như một phản ứng <strong>kích thích – phản ứng</strong> đơn giản. Để tâm lý học trở thành một khoa học chính danh, nó phải từ bỏ các quá trình tâm trí bên trong, vốn không thể nhìn thấy hay đo lường, và nghiên cứu <strong>hành vi quan sát được</strong> bên ngoài. Pavlov đã điều kiện hóa phản xạ; Watson tin rằng những nguyên lý tương tự có thể điều kiện hóa <strong>cảm xúc</strong> của con người (Watson, 1919).</p>
+<p>Năm 1920, Watson, khi đó là trưởng khoa tâm lý học tại Đại học Johns Hopkins, cùng nghiên cứu sinh của ông là <strong>Rosalie Rayner</strong>, đã chứng minh rằng <strong>nỗi sợ có thể được điều kiện hóa cổ điển</strong> ở một em bé có biệt danh <strong>bé Albert</strong> (Little Albert).</p>
+<figure class="fig chain-fig">
+<ol class="chain">
+<li data-say="Albert được cho xem một con thỏ, một con chó, một con khỉ, mặt nạ, bông gòn và một con chuột bạch. Bé không sợ thứ nào, và thích chơi với con chuột. Con chuột là một kích thích trung tính (NS)."><span class="st"><small>Trước</small><b>Chuột: không sợ</b></span></li>
+<li data-say="Mỗi lần Albert chạm vào con chuột, Watson lại gõ búa vào một thanh kim loại phía sau đầu bé. Tiếng động lớn (UCS) làm bé hoảng sợ và khóc: nỗi sợ theo phản xạ trước tiếng động lớn đột ngột (UCR)."><span class="st"><small>Ghép cặp</small><b>Chuột + tiếng động lớn</b></span></li>
+<li data-say="Sau nhiều lần ghép, chỉ riêng con chuột bạch cũng khiến Albert sợ hãi. Con chuột giờ là kích thích có điều kiện (CS) và nỗi sợ của bé là phản ứng có điều kiện (CR)."><span class="st"><small>Sau</small><b>Chỉ chuột: sợ hãi</b></span></li>
+<li data-say="Vài ngày sau, Albert cũng sợ những thứ có lông khác: một con thỏ, một chiếc áo khoác lông và cả mặt nạ ông già Noel (Hình 6.9 của OpenStax). Đây là khái quát hóa kích thích."><span class="st"><small>Khái quát hóa</small><b>Đồ có lông: sợ hãi</b></span></li>
+</ol>
+<p class="chain-say" aria-live="polite"></p>
+<div class="chain-bar"><button type="button" class="btn ch-prev">Lùi lại</button><button type="button" class="btn ch-play">Phát</button><button type="button" class="btn ch-next">Tiếp</button></div>
+<figcaption><span class="fig-no">Hình 6.7</span>Nghiên cứu bé Albert của Watson và Rayner (1920), từng bước một, vẽ cho tài liệu này dựa trên nội dung của mục. Sách yêu cầu bạn gọi tên UCS, CS, UCR và CR; mỗi bước đều ghi rõ các thành phần này.</figcaption>
+</figure>
+<p>Watson muốn tạo ra một <strong>chứng ám ảnh sợ</strong> (nỗi sợ dai dẳng, quá mức đối với một đối tượng hay tình huống cụ thể) chỉ bằng điều kiện hóa, để phản bác quan điểm của Freud rằng ám ảnh sợ bắt nguồn từ những xung đột sâu kín. <strong>Không có bằng chứng</strong> nào cho thấy bé Albert mắc chứng ám ảnh sợ về sau, và theo tiêu chuẩn ngày nay nghiên cứu này bị xem là <strong>trái đạo đức</strong>.</p>
+<div class="callout">
+<h4>Kết nối với đời sống: quảng cáo và học tập liên tưởng</h4>
+<p>Quảng cáo xe hơi thường ghép chiếc xe với một người mẫu hấp dẫn, để người xem dần thấy chiếc xe đáng mơ ước (Cialdini, 2008). Theo mô tả của Cialdini, những người đàn ông xem quảng cáo <em>có</em> người mẫu sau đó đánh giá cùng chiếc xe đó là nhanh hơn, hấp dẫn hơn và thiết kế đẹp hơn so với những người xem quảng cáo không có người mẫu. Điều này cũng giải thích vì sao các nhà quảng cáo rời bỏ vận động viên sau một vụ bê bối: một vận động viên không còn gắn với cảm xúc tích cực thì không thể đóng vai UCS gắn những cảm xúc đó (UCR) vào sản phẩm (CS).</p>
+</div>
+</section>
+
+</section>
+<section class="part" id="s63" aria-label="6.3 Điều kiện hóa thao tác">
+<header class="part-head">
+<p class="eyebrow">Chương 6 · Mục 6.3</p>
+<h2>Điều kiện hóa thao tác</h2>
+<p class="lede">Hành vi được định hình bởi điều xảy ra sau nó. Củng cố làm hành vi dễ xảy ra hơn, trừng phạt làm nó ít xảy ra hơn, và thời điểm thưởng quyết định hành vi trở nên đều đặn và bền bỉ đến mức nào.</p>
+<div class="objectives"><h3>Mục tiêu học tập</h3><ul>
+<li>Định nghĩa điều kiện hóa thao tác</li>
+<li>Giải thích sự khác biệt giữa củng cố và trừng phạt</li>
+<li>Phân biệt các lịch củng cố</li>
+</ul></div>
+</header>
+
+<section id="s63-law" data-toc="Quy luật hiệu ứng &amp; hộp Skinner">
+<h3>Quy luật hiệu ứng và hộp Skinner</h3>
+<p>Trong <span class="term">điều kiện hóa thao tác</span> <span class="term-en" lang="en">(operant conditioning)</span>, sinh vật học cách liên tưởng một <strong>hành vi với hệ quả của nó</strong>; một hệ quả dễ chịu làm hành vi dễ được lặp lại hơn. Spirit, một con cá heo ở Thủy cung Quốc gia tại Baltimore, nhào lộn khi người huấn luyện thổi còi, và được thưởng một con cá.</p>
+<div class="table-wrap">
+<table>
+<caption><span class="fig-no">Bảng 6.3</span>So sánh điều kiện hóa cổ điển và điều kiện hóa thao tác, theo Bảng 6.1 của OpenStax, thêm hai hàng từ Mục 6.1</caption>
+<thead><tr><th scope="col"></th><th scope="col">Điều kiện hóa cổ điển</th><th scope="col">Điều kiện hóa thao tác</th></tr></thead>
+<tbody>
+<tr><th scope="row">Cách điều kiện hóa</th><td>Một UCS (như thức ăn) được ghép với một kích thích trung tính (như tiếng chuông). NS trở thành CS gây ra CR (tiết nước bọt).</td><td>Hành vi mục tiêu được theo sau bởi củng cố hoặc trừng phạt để làm nó mạnh lên hoặc yếu đi, nhờ đó người học dễ thể hiện hành vi mong muốn hơn trong tương lai.</td></tr>
+<tr><th scope="row">Thời điểm của kích thích</th><td>Kích thích xuất hiện ngay <strong>trước</strong> phản ứng.</td><td>Kích thích (củng cố hoặc trừng phạt) xuất hiện ngay <strong>sau</strong> phản ứng.</td></tr>
+<tr><th scope="row">Điều được liên kết</th><td>Hai kích thích</td><td>Một hành vi và hệ quả của nó</td></tr>
+<tr><th scope="row">Thường liên quan đến</th><td>Quá trình vô thức</td><td>Quá trình có ý thức</td></tr>
+</tbody>
+</table>
+</div>
+<p>B. F. <strong>Skinner</strong> nhận thấy điều kiện hóa cổ điển chỉ áp dụng cho những hành vi có sẵn, được gợi ra theo phản xạ, và không giải thích được <strong>hành vi mới</strong> như đi xe đạp. Ông đề xuất rằng hành vi được thúc đẩy bởi hệ quả của nó, dựa trên <span class="term">quy luật hiệu ứng</span> <span class="term-en" lang="en">(law of effect)</span> của Edward <strong>Thorndike</strong>: những hành vi được theo sau bởi hệ quả thỏa mãn sẽ dễ lặp lại hơn, còn những hành vi được theo sau bởi hệ quả khó chịu sẽ ít lặp lại hơn (Thorndike, 1911). Chúng ta đi làm phần lớn vì được trả lương; ngừng trả lương thì có lẽ ta sẽ thôi đi làm, dù có yêu công việc đến đâu.</p>
+<p>Skinner kiểm chứng điều này trên động vật, chủ yếu là chuột và bồ câu (Skinner, 1938), bên trong một <strong>buồng điều kiện hóa thao tác</strong>, nay được gọi là <strong>“hộp Skinner”</strong>.</p>
+<figure class="fig">
+<div class="brainmap anat sbx">
+<div class="fig-body">
+<svg class="wide" viewBox="0 0 520 300" role="img" aria-labelledby="f68t">
+<title id="f68t">Một con chuột bên trong buồng điều kiện hóa thao tác, với một cần gạt trên tường, một máy nhả thức ăn đổ xuống khay nhỏ, một loa và đèn phía trên, và một máy ghi bên ngoài đếm số lần nhấn.</title>
+<rect class="sbx-wall" x="20" y="30" width="360" height="240" rx="6"/>
+<rect class="sbx-floor" x="20" y="250" width="360" height="20"/>
+<g class="sbx-grid"><path d="M40 250v20M60 250v20M80 250v20M100 250v20M120 250v20M140 250v20M160 250v20M180 250v20M200 250v20M220 250v20M240 250v20M260 250v20M280 250v20M300 250v20M320 250v20M340 250v20M360 250v20"/></g>
+<g class="bm-hit sbx-lights" data-k="lights" tabindex="0" role="button" aria-label="Đèn"><circle cx="100" cy="64" r="11"/><circle cx="140" cy="64" r="11"/></g>
+<g class="bm-hit sbx-speaker" data-k="speaker" tabindex="0" role="button" aria-label="Loa"><rect x="214" y="50" width="34" height="30" rx="4"/><path d="M256 56q6 9 0 18M263 51q11 14 0 28" class="sbx-sw"/></g>
+<g class="bm-hit sbx-lever" data-k="lever" tabindex="0" role="button" aria-label="Cần gạt"><rect x="320" y="150" width="16" height="40" rx="3"/><path d="M320 166h-38l-4 8h42z"/></g>
+<g class="bm-hit sbx-disp" data-k="dispenser" tabindex="0" role="button" aria-label="Máy nhả thức ăn"><path d="M402 52h48l-10 50h-28z"/><path d="M426 102v36H356"/><rect x="300" y="226" width="56" height="16" rx="3"/><path d="M356 138v88" /></g>
+<g class="sbx-rat" aria-hidden="true"><path d="M150 248c0-26 26-42 58-42 22 0 40 10 50 24l20 6-16 10c-8 6-22 10-50 10-38 0-62-4-62-8z"/><circle cx="240" cy="210" r="9"/><circle cx="262" cy="226" r="2.6" class="sbx-eye"/><path d="M150 244c-24 4-40 0-52-16"/></g>
+<g class="sbx-pellet" aria-hidden="true"><circle cx="316" cy="232" r="4"/><circle cx="330" cy="234" r="4"/></g>
+<g class="bm-hit sbx-rec" data-k="recorder" tabindex="0" role="button" aria-label="Máy ghi"><rect x="400" y="180" width="104" height="74" rx="5"/><path d="M412 238l14-6 12-10 14-4 12-12 14-6 14-10" class="sbx-trace"/><path d="M380 196h20"/></g>
+<g class="bm-small" font-size="11.5">
+<text x="120" y="96" text-anchor="middle">Đèn</text>
+<text x="231" y="96" text-anchor="middle">Loa</text>
+<text x="300" y="142" text-anchor="end">Cần gạt</text>
+<text x="426" y="44" text-anchor="middle">Máy nhả thức ăn</text>
+<text x="452" y="272" text-anchor="middle">Máy ghi</text>
+</g>
+</svg>
+</div>
+<div class="fig-panel">
+<div class="pill-row" role="group" aria-label="Bộ phận của hộp">
+<button type="button" data-k="lever" aria-pressed="true">Cần gạt</button>
+<button type="button" data-k="dispenser" aria-pressed="false">Máy nhả thức ăn</button>
+<button type="button" data-k="speaker" aria-pressed="false">Loa</button>
+<button type="button" data-k="lights" aria-pressed="false">Đèn</button>
+<button type="button" data-k="recorder" aria-pressed="false">Máy ghi</button>
+</div>
+<div aria-live="polite">
+<div class="bm-info" data-for="lever"><span class="kicker">Hành vi</span><h4>Cần gạt (hoặc đĩa)</h4><p>Chuột nhấn cần gạt, hoặc bồ câu mổ vào đĩa. Đây là hành vi được điều kiện hóa.</p></div>
+<div class="bm-info" data-for="dispenser" hidden><span class="kicker">Hệ quả</span><h4>Máy nhả thức ăn</h4><p>Nhả phần thưởng thức ăn sau mỗi lần nhấn hay mổ, qua đó củng cố hành vi.</p></div>
+<div class="bm-info" data-for="speaker" hidden><span class="kicker">Tín hiệu</span><h4>Loa</h4><p>Âm thanh có thể được liên kết với những hành vi nhất định.</p></div>
+<div class="bm-info" data-for="lights" hidden><span class="kicker">Tín hiệu</span><h4>Đèn</h4><p>Giống như loa, ánh đèn có thể được liên kết với những hành vi nhất định.</p></div>
+<div class="bm-info" data-for="recorder" hidden><span class="kicker">Đo lường</span><h4>Máy ghi</h4><p>Đếm số phản ứng con vật thực hiện, để việc học có thể được đo lường một cách khách quan.</p></div>
+</div>
+</div>
+</div>
+<figcaption><span class="fig-no">Hình 6.8</span>Bên trong hộp Skinner, theo Hình 6.10b của OpenStax, vẽ cho tài liệu này. Chọn một bộ phận, hoặc bấm vào nó trên hình vẽ.</figcaption>
+</figure>
+</section>
+
+<section id="s63-terms" data-toc="Tích cực, tiêu cực, củng cố, trừng phạt">
+<h3>Bốn từ mang nghĩa đặc biệt</h3>
+<p>Trong điều kiện hóa thao tác, <strong>tích cực</strong> và <strong>tiêu cực</strong> không có nghĩa là tốt và xấu: <em>tích cực</em> nghĩa là có thứ gì đó được <strong>thêm vào</strong>, <em>tiêu cực</em> nghĩa là có thứ gì đó bị <strong>lấy đi</strong>. <em>Củng cố</em> <strong>làm tăng</strong> một hành vi; <em>trừng phạt</em> <strong>làm giảm</strong> nó. Mọi tác nhân củng cố, dù tích cực hay tiêu cực, đều làm tăng khả năng xảy ra phản ứng; mọi tác nhân trừng phạt đều làm giảm nó.</p>
+<div class="table-wrap">
+<table class="quad">
+<caption><span class="fig-no">Bảng 6.4</span>Củng cố và trừng phạt tích cực và tiêu cực, theo Bảng 6.2 của OpenStax, kèm ví dụ của mục</caption>
+<thead><tr><th scope="col"></th><th scope="col">Củng cố (hành vi ↑)</th><th scope="col">Trừng phạt (hành vi ↓)</th></tr></thead>
+<tbody>
+<tr><th scope="row">Tích cực (thêm vào)</th><td><strong>Thêm một thứ gì đó</strong> để làm tăng hành vi.<br><span class="eg">Jerome được tặng đồ chơi vì dọn phòng.</span></td><td><strong>Thêm một thứ gì đó</strong> để làm giảm hành vi.<br><span class="eg">Một học sinh bị la mắng vì nhắn tin trong lớp.</span></td></tr>
+<tr><th scope="row">Tiêu cực (lấy đi)</th><td><strong>Lấy đi một thứ gì đó</strong> để làm tăng hành vi.<br><span class="eg">Tiếng bíp nhắc thắt dây an toàn ngừng lại khi bạn thắt dây.</span></td><td><strong>Lấy đi một thứ gì đó</strong> để làm giảm hành vi.<br><span class="eg">Một món đồ chơi yêu thích bị lấy đi sau khi trẻ cư xử không ngoan.</span></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="s63-reinforcement" data-toc="Củng cố">
+<h3>Củng cố</h3>
+<p><span class="term">Củng cố</span> <span class="term-en" lang="en">(reinforcement)</span> là áp dụng một hệ quả để làm tăng một hành vi. Cách hiệu quả nhất để dạy một hành vi mới là <span class="term">củng cố tích cực</span> <span class="term-en" lang="en">(positive reinforcement)</span>: thêm một kích thích đáng mong muốn để làm tăng hành vi. Cậu bé Jerome năm tuổi dọn phòng thật nhanh vì được hứa tặng một bộ đồ vẽ mới. Tiền lương, điểm cao, lời khen và việc thi đỗ bằng lái xe đều là những phần thưởng ta nhận được liên tục.</p>
+<ul>
+<li><strong>Trả tiền cho trẻ đọc sách:</strong> học sinh lớp hai ở Dallas được 2 đô-la cho mỗi cuốn sách đọc xong và vượt qua một bài kiểm tra ngắn về nó, và khả năng đọc hiểu tăng lên đáng kể (Fryer, 2010).</li>
+<li><strong>Máy dạy học của Skinner:</strong> chiếc máy thưởng cho từng bước nhỏ trong việc học (Skinner, 1961), tiền thân sơ khai của học tập có máy tính hỗ trợ. Trả lời đúng mang lại củng cố tích cực ngay lập tức và cho học sinh đi tiếp; trả lời sai thì không được gì, nên học sinh sẽ học thêm để được củng cố vào lần sau.</li>
+</ul>
+<p>Trong <span class="term">củng cố tiêu cực</span> <span class="term-en" lang="en">(negative reinforcement)</span>, một kích thích <strong>không mong muốn</strong> bị <strong>lấy đi</strong> để làm tăng một hành vi. Tiếng “bíp, bíp, bíp” của xe hơi ngừng lại khi bạn thắt dây an toàn, nên về sau bạn dễ thắt dây hơn. Người cưỡi ngựa kéo dây cương hoặc ép chân, rồi thả lỏng khi ngựa rẽ hoặc tăng tốc.</p>
+</section>
+
+<section id="s63-punishment" data-toc="Trừng phạt">
+<h3>Trừng phạt</h3>
+<p>Nhiều người nhầm lẫn củng cố tiêu cực với trừng phạt, nhưng củng cố, kể cả củng cố tiêu cực, <strong>luôn làm tăng</strong> hành vi, còn <span class="term">trừng phạt</span> <span class="term-en" lang="en">(punishment)</span> <strong>luôn làm giảm</strong> hành vi.</p>
+<ul>
+<li><span class="term">Trừng phạt tích cực</span> <span class="term-en" lang="en">(positive punishment)</span>: <strong>thêm</strong> một kích thích không mong muốn để làm giảm hành vi, như la mắng một học sinh vì nhắn tin trong lớp.</li>
+<li><span class="term">Trừng phạt tiêu cực</span> <span class="term-en" lang="en">(negative punishment)</span>: <strong>lấy đi</strong> một kích thích dễ chịu để làm giảm hành vi, như lấy đi món đồ chơi yêu thích khi trẻ cư xử không ngoan.</li>
+</ul>
+<p>Trừng phạt, nhất là khi diễn ra ngay lập tức, có thể làm giảm hành vi không mong muốn: nếu Brandon chạy ra đường đuổi theo quả bóng và phải viết “Con sẽ không chạy ra đường” 100 lần, có lẽ cậu sẽ không làm vậy nữa. Trừng phạt thể xác như đánh đòn có những nhược điểm:</p>
+<ol>
+<li><strong>Nó có thể dạy trẻ sự sợ hãi</strong>, không chỉ sợ đường phố mà còn sợ cả người trừng phạt. Trẻ bị giáo viên trừng phạt có thể sợ giáo viên và né tránh trường học (Gershoff và cộng sự, 2010), và phần lớn các trường học ở Mỹ đã cấm trừng phạt thân thể.</li>
+<li><strong>Nó có thể làm tăng sự hung hăng</strong>, hành vi phản xã hội và phạm pháp (Gershoff, 2002). Một đứa trẻ bị cha mẹ đánh trong lúc giận dữ có thể đánh những người bạn không chịu chia sẻ đồ chơi.</li>
+</ol>
+<p>Skinner đề nghị cân nhắc trừng phạt với những tác hại có thể có của nó. Các nhà tâm lý học và chuyên gia nuôi dạy con ngày nay <strong>ưu tiên củng cố</strong>: bắt gặp trẻ làm điều tốt và khen thưởng điều đó.</p>
+<figure class="fig">
+<div class="quiz sorter">
+<div class="quiz-bar"><span class="score" aria-live="polite"></span><button type="button" class="btn quiz-reset">Làm lại từ đầu</button></div>
+<div class="q" data-answer="b"><p class="q-stem"><span class="q-no">1.</span>Xe hơi kêu bíp cho đến khi bạn thắt dây an toàn, nên bạn thắt dây thường xuyên hơn.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>củng cố tích cực</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>củng cố tiêu cực</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>trừng phạt tích cực</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>trừng phạt tiêu cực</span></button></li></ol><p class="q-why" data-why="Tiếng bíp khó chịu bị &lt;b&gt;lấy đi&lt;/b&gt; và việc thắt dây &lt;b&gt;tăng lên&lt;/b&gt;." hidden></p></div><div class="q" data-answer="a"><p class="q-stem"><span class="q-no">2.</span>Jerome được hứa tặng bộ đồ vẽ mới nếu dọn phòng, và cậu dọn thật nhanh.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>củng cố tích cực</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>củng cố tiêu cực</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>trừng phạt tích cực</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>trừng phạt tiêu cực</span></button></li></ol><p class="q-why" data-why="Một món đồ chơi được &lt;b&gt;thêm vào&lt;/b&gt; và việc dọn phòng &lt;b&gt;tăng lên&lt;/b&gt;." hidden></p></div><div class="q" data-answer="c"><p class="q-stem"><span class="q-no">3.</span>Giáo viên la mắng một học sinh vì nhắn tin trong lớp.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>củng cố tích cực</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>củng cố tiêu cực</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>trừng phạt tích cực</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>trừng phạt tiêu cực</span></button></li></ol><p class="q-why" data-why="Một lời quở trách được &lt;b&gt;thêm vào&lt;/b&gt; để &lt;b&gt;giảm&lt;/b&gt; việc nhắn tin." hidden></p></div><div class="q" data-answer="b"><p class="q-stem"><span class="q-no">4.</span>Người cưỡi ngựa thả lỏng dây cương khi ngựa rẽ.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>củng cố tích cực</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>củng cố tiêu cực</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>trừng phạt tích cực</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>trừng phạt tiêu cực</span></button></li></ol><p class="q-why" data-why="Sức ép mà con ngựa muốn thoát khỏi bị &lt;b&gt;lấy đi&lt;/b&gt;, nên việc rẽ &lt;b&gt;tăng lên&lt;/b&gt;." hidden></p></div><div class="q" data-answer="d"><p class="q-stem"><span class="q-no">5.</span>Sophia bị phạt ngồi riêng (time-out), xa những khối đồ chơi, vì đã ném chúng.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>củng cố tích cực</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>củng cố tiêu cực</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>trừng phạt tích cực</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>trừng phạt tiêu cực</span></button></li></ol><p class="q-why" data-why="Một hoạt động dễ chịu bị &lt;b&gt;lấy đi&lt;/b&gt; để &lt;b&gt;giảm&lt;/b&gt; việc ném đồ. Phạt ngồi riêng là trừng phạt tiêu cực." hidden></p></div><div class="q" data-answer="a"><p class="q-stem"><span class="q-no">6.</span>Học sinh lớp hai được trả 2 đô-la cho mỗi cuốn sách đọc xong và vượt qua bài kiểm tra về nó.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>củng cố tích cực</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>củng cố tiêu cực</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>trừng phạt tích cực</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>trừng phạt tiêu cực</span></button></li></ol><p class="q-why" data-why="Tiền được &lt;b&gt;thêm vào&lt;/b&gt; và việc đọc sách &lt;b&gt;tăng lên&lt;/b&gt;." hidden></p></div><div class="q" data-answer="c"><p class="q-stem"><span class="q-no">7.</span>Brandon phải viết “Con sẽ không chạy ra đường” 100 lần.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>củng cố tích cực</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>củng cố tiêu cực</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>trừng phạt tích cực</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>trừng phạt tiêu cực</span></button></li></ol><p class="q-why" data-why="Một việc khó chịu được &lt;b&gt;thêm vào&lt;/b&gt; để &lt;b&gt;giảm&lt;/b&gt; việc chạy ra đường." hidden></p></div><div class="q" data-answer="c"><p class="q-stem"><span class="q-no">8.</span>Một con chó bị giật điện nhẹ khi vượt qua rìa hàng rào vô hình, và thôi không vượt qua nữa.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>củng cố tích cực</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>củng cố tiêu cực</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>trừng phạt tích cực</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>trừng phạt tiêu cực</span></button></li></ol><p class="q-why" data-why="Một cú giật điện được &lt;b&gt;thêm vào&lt;/b&gt; để &lt;b&gt;giảm&lt;/b&gt; việc vượt rào." hidden></p></div>
+</div>
+<figcaption><span class="fig-no">Hình 6.9</span>Bộ phân loại hệ quả, làm cho tài liệu này dựa trên các ví dụ của mục. Hãy đặt hai câu hỏi: có thứ gì được <em>thêm vào</em> hay bị <em>lấy đi</em>, và hành vi <em>tăng</em> hay <em>giảm</em>?</figcaption>
+</figure>
+</section>
+
+<section id="s63-shaping" data-toc="Định hình hành vi">
+<h3>Định hình hành vi</h3>
+<p>Củng cố chỉ có tác dụng khi hành vi đã xuất hiện, mà sinh vật khó tự tạo ra được gì ngoài những hành vi đơn giản nhất. Trong <span class="term">định hình hành vi</span> <span class="term-en" lang="en">(shaping)</span>, ta thưởng cho <strong>những bước tiệm cận liên tiếp</strong> tới hành vi mục tiêu, chia nó thành những bước nhỏ, dễ đạt. Skinner dùng phương pháp định hình để dạy bồ câu mổ vào đĩa, xoay vòng, đi theo hình số tám và thậm chí chơi bóng bàn, và những người huấn luyện động vật ngày nay vẫn dùng nó. <strong>Phân biệt kích thích</strong> là một phần quan trọng của định hình, giống như với những con chó của Pavlov.</p>
+<figure class="fig chain-fig">
+<ol class="chain">
+<li data-say="Củng cố bất kỳ phản ứng nào giống với hành vi mong muốn. Ví dụ dọn phòng: cậu bé dọn một món đồ chơi."><span class="st"><small>Bước 1 · một món đồ chơi</small><b>Bất cứ gì gần giống</b></span></li>
+<li data-say="Sau đó củng cố phản ứng giống hành vi mong muốn hơn, và ngừng củng cố phản ứng trước. Ví dụ dọn phòng: cậu bé dọn năm món đồ chơi."><span class="st"><small>Bước 2 · năm món đồ chơi</small><b>Gần hơn</b></span></li>
+<li data-say="Tiếp theo, củng cố phản ứng còn giống hành vi mong muốn hơn nữa. Ví dụ dọn phòng: cậu bé chọn nhặt mười món đồ chơi hoặc cất sách và quần áo."><span class="st"><small>Bước 3 · mười món đồ chơi, hoặc sách và quần áo</small><b>Gần hơn nữa</b></span></li>
+<li data-say="Tiếp tục củng cố những bước tiệm cận ngày càng gần hơn. Ví dụ dọn phòng: cậu bé dọn mọi thứ trừ hai món đồ chơi."><span class="st"><small>Bước 4 · tất cả trừ hai món đồ chơi</small><b>Gần đạt rồi</b></span></li>
+<li data-say="Cuối cùng, chỉ củng cố hành vi mong muốn. Ví dụ dọn phòng: cậu bé dọn sạch cả căn phòng."><span class="st"><small>Bước 5 · cả căn phòng</small><b>Chỉ hành vi mục tiêu</b></span></li>
+</ol>
+<p class="chain-say" aria-live="polite"></p>
+<div class="chain-bar"><button type="button" class="btn ch-prev">Lùi lại</button><button type="button" class="btn ch-play">Phát</button><button type="button" class="btn ch-next">Tiếp</button></div>
+<figcaption><span class="fig-no">Hình 6.10</span>Năm bước của định hình hành vi, ghép với ví dụ của mục về việc cha mẹ dạy con dọn phòng. Vẽ cho tài liệu này dựa trên nội dung của mục.</figcaption>
+</figure>
+<div class="callout">
+<h4>Link to Learning</h4>
+<p>Xem <a href="https://openstax.org/l/pingpong">những chú bồ câu chơi bóng bàn của Skinner</a>, <a href="https://openstax.org/l/skinner1">cuộc phỏng vấn Skinner và màn trình diễn với bồ câu</a>, và bác sĩ thú y Sophia Yin <a href="https://openstax.org/l/sueyin">định hình hành vi của một chú chó</a> (video tiếng Anh).</p>
+</div>
+</section>
+
+<section id="s63-reinforcers" data-toc="Tác nhân củng cố sơ cấp &amp; thứ cấp">
+<h3>Tác nhân củng cố sơ cấp và thứ cấp</h3>
+<div class="table-wrap">
+<table>
+<caption><span class="fig-no">Bảng 6.5</span>Tác nhân củng cố sơ cấp và thứ cấp, từ Mục 6.3</caption>
+<thead><tr><th scope="col"></th><th scope="col">Tác nhân củng cố sơ cấp</th><th scope="col">Tác nhân củng cố thứ cấp</th></tr></thead>
+<tbody>
+<tr><th scope="row">Giá trị</th><td>Có tính củng cố bẩm sinh; không do học</td><td>Không có giá trị tự thân; chỉ có tác dụng củng cố khi gắn với một tác nhân củng cố sơ cấp</td></tr>
+<tr><th scope="row">Ví dụ</th><td>Nước, thức ăn, giấc ngủ, chỗ ở, tình dục, sự đụng chạm, khoái cảm</td><td>Lời khen (gắn với tình cảm), tiền, nhãn dán, thẻ thưởng</td></tr>
+<tr><th scope="row">Trong sách</th><td>Kẹo mỗi lần Sydney ghi bàn; nhảy xuống hồ mát vào ngày nóng</td><td>Hô “Sút đẹp lắm!” khi Sydney ghi bàn; tiền vô dụng trên một hòn đảo hoang không có gì để mua</td></tr>
+</tbody>
+</table>
+</div>
+<p><span class="term">Tác nhân củng cố sơ cấp</span> <span class="term-en" lang="en">(primary reinforcer)</span> có tính củng cố bẩm sinh, và sinh vật không mất đi nhu cầu đối với những thứ này. <span class="term">Tác nhân củng cố thứ cấp</span> <span class="term-en" lang="en">(secondary reinforcer)</span> không có giá trị tự thân và chỉ có tác dụng củng cố khi gắn với một tác nhân củng cố sơ cấp. <strong>Thẻ thưởng</strong> là tác nhân củng cố thứ cấp có thể đổi lấy phần thưởng và quà; cả hệ thống quản lý hành vi dựa trên chúng được gọi là <strong>hệ thống thẻ thưởng</strong> (token economy), và chúng hiệu quả ở trường học, nhà tù và bệnh viện tâm thần. Adibsereshki và Abkenar (2014) thấy rằng một hệ thống thẻ thưởng làm tăng hành vi xã hội phù hợp và giảm hành vi không phù hợp ở học sinh lớp tám. Trong các nghiên cứu với trẻ nhỏ hơn, không đánh hay véo bạn được nhận một thẻ “bàn tay ngoan”, đánh hay véo thì bị mất một thẻ, và thẻ được đổi lấy số phút được chơi.</p>
+<div class="callout">
+<h4>Kết nối với đời sống: điều chỉnh hành vi ở trẻ</h4>
+<p><strong>Điều chỉnh hành vi</strong> dùng điều kiện hóa thao tác để thay thế những hành vi không mong muốn bằng những hành vi dễ chấp nhận hơn. <strong>Bảng dán nhãn</strong> là một hệ thống thẻ thưởng: mỗi hành vi trong danh sách được thưởng một nhãn dán, và đủ nhãn dán thì được một món quà (Hình 6.11 của OpenStax). Để hiệu quả, phần thưởng phải <strong>gắn với</strong> hành vi, phải <strong>có ý nghĩa</strong> với trẻ, và phải được trao <strong>nhất quán</strong>.</p>
+<p><strong>Phạt ngồi riêng</strong> (time-out) hoạt động theo cơ chế <strong>trừng phạt tiêu cực</strong>: trẻ bị tách khỏi một hoạt động đáng mong muốn. Khi Sophia ném đồ chơi xếp hình vào em trai Mario sau khi đã bị nhắc, cô bé phải rời phòng vài phút. Các hướng dẫn trong sách:</p>
+<ul>
+<li>Đưa trẻ <strong>từ một hoạt động đáng mong muốn sang một nơi kém hấp dẫn hơn</strong>; nếu không, phạt ngồi riêng thành ra phần thưởng và phản tác dụng.</li>
+<li>Quy tắc chung: <strong>một phút cho mỗi năm tuổi</strong>. Sophia năm tuổi, vậy là năm phút; một chiếc đồng hồ hẹn giờ sẽ giúp ích.</li>
+<li>Giữ bình tĩnh, <strong>phớt lờ</strong> trẻ trong lúc phạt (sự chú ý có thể củng cố hành vi sai), và ôm trẻ hoặc nói một lời tử tế khi hết giờ.</li>
+</ul>
+</div>
+</section>
+
+<section id="s63-schedules" data-toc="Lịch củng cố">
+<h3>Lịch củng cố</h3>
+<p>Với <span class="term">củng cố liên tục</span> <span class="term-en" lang="en">(continuous reinforcement)</span>, mỗi lần hành vi xảy ra đều được thưởng, như mỗi lần nhấn cần gạt lại có một viên thức ăn rơi xuống. Đây là <strong>cách nhanh nhất để dạy</strong> một hành vi mới, và hiệu quả nhất khi phần thưởng đến <strong>ngay lập tức</strong> để người học liên kết hành vi với hệ quả.</p>
+<p>Khi hành vi đã được học, người huấn luyện thường chuyển sang <span class="term">củng cố từng phần</span> <span class="term-en" lang="en">(partial reinforcement)</span> (còn gọi là củng cố <strong>gián đoạn</strong>), trong đó hành vi không phải lần nào cũng được thưởng. Các lịch củng cố từng phần được mô tả theo hai chiều:</p>
+<ul>
+<li>Số phản ứng hoặc khoảng thời gian giữa các lần củng cố là <strong>cố định</strong> (đặt sẵn, không đổi) hay <strong>biến đổi</strong> (thay đổi).</li>
+<li><strong>Khoảng</strong> (dựa trên <em>thời gian</em>) hay <strong>tỉ lệ</strong> (dựa trên <em>số phản ứng</em>).</li>
+</ul>
+<div class="table-wrap">
+<table>
+<caption><span class="fig-no">Bảng 6.6</span>Các lịch củng cố, theo Bảng 6.3 của OpenStax, thêm các câu chuyện của mục</caption>
+<thead><tr><th scope="col">Lịch</th><th scope="col">Củng cố được đưa ra…</th><th scope="col">Kết quả</th><th scope="col">Ví dụ</th></tr></thead>
+<tbody>
+<tr><th scope="row">Khoảng cố định</th><td>vào những thời điểm đoán trước được (sau 5, 10, 15, 20 phút)</td><td>Tốc độ phản ứng vừa phải, có những quãng dừng đáng kể sau mỗi lần củng cố</td><td>Thuốc giảm đau do June tự điều khiển, giới hạn một liều mỗi giờ</td></tr>
+<tr><th scope="row">Khoảng biến đổi</th><td>vào những thời điểm không đoán trước được (sau 5, 7, 10, 20 phút)</td><td>Tốc độ phản ứng vừa phải nhưng đều đặn</td><td>Kiểm tra mạng xã hội; tiền thưởng của nhóm Manuel từ những đợt kiểm tra chất lượng bất ngờ</td></tr>
+<tr><th scope="row">Tỉ lệ cố định</th><td>sau một số phản ứng đoán trước được (sau 2, 4, 6, 8)</td><td>Tốc độ phản ứng cao, có quãng dừng sau mỗi lần củng cố</td><td>Làm khoán theo sản phẩm; hoa hồng của Carla cho mỗi cặp kính bán được</td></tr>
+<tr><th scope="row">Tỉ lệ biến đổi</th><td>sau một số phản ứng không đoán trước được (sau 1, 4, 5, 9)</td><td>Tốc độ phản ứng cao và đều đặn</td><td>Cờ bạc: Sarah bên máy đánh bạc</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li><span class="term term-long">Lịch củng cố khoảng cố định</span> <span class="term-en" lang="en">(fixed interval reinforcement schedule)</span>: được thưởng sau một khoảng thời gian định sẵn. June nhấn nút để nhận thuốc giảm đau, nhưng bác sĩ chỉ cho phép một liều mỗi giờ, nên nhấn sớm cũng vô ích.</li>
+<li><span class="term term-long">Lịch củng cố khoảng biến đổi</span> <span class="term-en" lang="en">(variable interval reinforcement schedule)</span>: được thưởng sau những khoảng thời gian không đoán trước được. Manuel không bao giờ biết khi nào bộ phận kiểm tra chất lượng sẽ đến, nên anh luôn giữ nhà hàng sạch sẽ và phục vụ nhanh.</li>
+<li><span class="term term-long">Lịch củng cố tỉ lệ cố định</span> <span class="term-en" lang="en">(fixed ratio reinforcement schedule)</span>: cần một số phản ứng định sẵn trước khi được thưởng. Carla được trả theo từng cặp kính bán ra, nên cô mời mua thêm dù khách có cần hay không. Tỉ lệ cố định khuyến khích <strong>số lượng</strong> sản phẩm; khoảng cố định, vốn không dựa trên số lượng, có thể dẫn đến <strong>chất lượng</strong> cao hơn.</li>
+<li><span class="term term-long">Lịch củng cố tỉ lệ biến đổi</span> <span class="term-en" lang="en">(variable ratio reinforcement schedule)</span>: số phản ứng cần có thay đổi từ lần này sang lần khác. Đây là lịch củng cố từng phần <strong>mạnh nhất</strong>. Sarah, vốn không phải người mê cờ bạc, cứ tiếp tục bỏ đồng xu vào máy đánh bạc sau một lần thắng, kể cả khi đã thua 10 đô-la, vì đồng xu tiếp theo có thể trúng. Đây là một lý do khiến cờ bạc dễ gây nghiện đến vậy.</li>
+</ul>
+<p>Trong điều kiện hóa thao tác, <strong>dập tắt</strong> xảy ra vào một lúc nào đó sau khi ngừng củng cố, và nhanh hay chậm tùy vào lịch củng cố. <strong>Tỉ lệ biến đổi</strong> cho năng suất cao nhất và <strong>khó dập tắt nhất</strong>; <strong>khoảng cố định</strong> cho năng suất thấp nhất và <strong>dễ dập tắt nhất</strong>. Nếu nút bấm của June ngừng nhả thuốc vào thời điểm dự kiến, cô sẽ nhanh chóng thôi nhấn.</p>
+<figure class="fig">
+<div class="sched" data-s="vr">
+<div class="sched-pick" role="group" aria-label="Chọn một lịch củng cố">
+<span class="sp-h"></span><span class="sp-h">Khoảng (thời gian)</span><span class="sp-h">Tỉ lệ (phản ứng)</span>
+<span class="sp-r">Cố định</span><button type="button" data-s="fi" aria-pressed="false">Khoảng cố định</button><button type="button" data-s="fr" aria-pressed="false">Tỉ lệ cố định</button>
+<span class="sp-r">Biến đổi</span><button type="button" data-s="vi" aria-pressed="false">Khoảng biến đổi</button><button type="button" data-s="vr" aria-pressed="true">Tỉ lệ biến đổi</button>
+</div>
+<div class="fig-body">
+<svg class="wide sched-svg" viewBox="0 0 600 352" role="img" aria-labelledby="f611t">
+<title id="f611t">Tổng số phản ứng tích lũy theo thời gian ở lịch củng cố đã chọn. Mỗi lần củng cố được đánh dấu và chiếu lên trục mà lịch đó đếm: thời gian với lịch khoảng, số phản ứng với lịch tỉ lệ. Các quãng đều nhau trên trục đó nghĩa là lịch cố định; quãng không đều nghĩa là lịch biến đổi.</title>
+<g class="sched-plot"></g>
+</svg>
+</div>
+<p class="sched-read" aria-live="polite"></p>
+<div class="sched-info"></div>
+</div>
+<figcaption><span class="fig-no">Hình 6.11</span>Bốn lịch củng cố, theo Hình 6.13 của OpenStax, làm thành tương tác cho tài liệu này. Các chấm là những lần củng cố; đường nét đứt chiếu chúng lên trục mà lịch đó đếm (<strong>thời gian</strong> với lịch khoảng, <strong>số phản ứng</strong> với lịch tỉ lệ). Quãng đều nhau ở đó nghĩa là <strong>cố định</strong>, quãng không đều nghĩa là <strong>biến đổi</strong>. Cả bốn lịch dùng chung một thang đo, nên khi chuyển qua lại bạn cũng so sánh được độ dốc (tốc độ) phản ứng. Các mốc thời gian của lịch khoảng là ví dụ trong sách (Bảng 6.6); tốc độ phản ứng và số phản ứng ở lịch tỉ lệ chỉ mang tính minh họa.</figcaption>
+</figure>
+<div class="callout">
+<h4>Kết nối các khái niệm: cờ bạc và bộ não</h4>
+<p>Skinner (1953) lập luận rằng một sòng bạc có thể giữ chân khách tiếp tục chi tiền bằng cách trả lại một phần tiền của họ theo lịch tỉ lệ biến đổi, và thậm chí khẳng định ông có thể biến một con bồ câu thành con bạc bệnh lý. Lịch tỉ lệ biến đổi quả thật khiến hành vi dai dẳng: chỉ cần chiều theo cơn ăn vạ của trẻ một lần, phần thưởng thỉnh thoảng đó sẽ khiến những cơn ăn vạ rất khó chấm dứt.</p>
+<ul>
+<li>Nghiên cứu gần đây trên chuột <strong>không ủng hộ</strong> ý cho rằng <em>chỉ riêng</em> việc huấn luyện theo tỉ lệ biến đổi gây ra cờ bạc bệnh lý (Laskowski và cộng sự, 2019).</li>
+<li>Cờ bạc kích hoạt các trung khu phần thưởng <strong>dopamine</strong> của não (Murch &amp; Clark, 2016). Ngay cả <strong>những lần suýt trúng</strong> cũng làm tăng hoạt động ở <strong>thể vân bụng</strong> và các vùng phần thưởng khác (Chase &amp; Clark, 2010), những tác động gần như giống hệt tác động của các loại ma túy như cocaine và heroin. Dựa trên bằng chứng đó, <strong>DSM-5</strong> hiện xếp cờ bạc vào nhóm <strong>nghiện</strong>; các ấn bản trước gọi nó là một rối loạn kiểm soát xung động.</li>
+<li><strong>Norepinephrine</strong> (được tiết ra khi căng thẳng, hưng phấn hoặc kích thích mạnh) và <strong>serotonin</strong> cũng có liên quan; người chơi cờ bạc bệnh lý có thể chơi để làm tăng norepinephrine, và thiếu hụt serotonin có thể góp phần vào hành vi cưỡng chế (Potenza, 2013).</li>
+<li>Quan hệ nhân quả chưa rõ. Một thí nghiệm thật sự sẽ trái đạo đức, nên có thể chính cờ bạc làm thay đổi hóa học não chứ không phải ngược lại, hoặc một <strong>biến gây nhiễu</strong> có thể chi phối cả hai.</li>
+</ul>
+</div>
+</section>
+
+<section id="s63-latent" data-toc="Nhận thức &amp; học tập tiềm ẩn">
+<h3>Nhận thức và học tập tiềm ẩn</h3>
+<p>Những nhà hành vi học nghiêm ngặt như Watson và Skinner nghiên cứu hành vi, không nghiên cứu nhận thức (suy nghĩ và kỳ vọng). Quan điểm của Skinner mạnh đến mức được gọi là <span class="term">chủ nghĩa hành vi cấp tiến</span> <span class="term-en" lang="en">(radical behaviorism)</span>; ông xem tâm trí như một <strong>“hộp đen”</strong>, không thể biết được và không đáng nghiên cứu. Một nhà hành vi học khác, <strong>Edward C. Tolman</strong>, không đồng ý. Các thí nghiệm trên chuột của ông cho thấy sinh vật có thể học <strong>mà không cần củng cố ngay lập tức</strong> (Tolman &amp; Honzik, 1930; Tolman, Ritchie, &amp; Kalish, 1946), trái với quan niệm phổ biến lúc bấy giờ rằng củng cố phải diễn ra ngay. Điều đó chỉ ra một khía cạnh <strong>nhận thức</strong> của học tập.</p>
+<p>Tolman thả những con chuột đói vào mê cung mà không có phần thưởng, và so sánh chúng với một nhóm được thưởng thức ăn ở cuối mê cung. Những con chuột không được thưởng đã xây dựng một <span class="term">bản đồ nhận thức</span> <span class="term-en" lang="en">(cognitive map)</span>, một hình ảnh trong tâm trí về bố cục của mê cung. Sau <strong>10 buổi</strong> không có phần thưởng, thức ăn được đặt vào hộp đích. Ngay khi biết có thức ăn, chúng chạy qua mê cung nhanh như nhóm được thưởng từ đầu. Đây là <span class="term">học tập tiềm ẩn</span> <span class="term-en" lang="en">(latent learning)</span>: việc học có diễn ra nhưng không thể hiện ra hành vi cho đến khi có lý do để thể hiện.</p>
+<figure class="fig">
+<div class="tolman" data-food="on">
+<div class="pill-row" role="group" aria-label="Hộp đích">
+<button type="button" data-food="off" aria-pressed="false">Chỉ buổi 1–10</button>
+<button type="button" data-food="on" aria-pressed="true">Thêm thức ăn sau buổi 10</button>
+</div>
+<div class="fig-body">
+<svg class="wide tol-svg" viewBox="0 0 600 270" role="img" aria-labelledby="f612t">
+<title id="f612t">Thời gian để đến hộp đích qua các buổi. Nhóm được thưởng từ đầu tiến bộ đều đặn. Nhóm không được thưởng tiến bộ rất ít cho đến khi thức ăn được thêm vào sau buổi 10, rồi lập tức bắt kịp nhóm được thưởng.</title>
+<g class="tol-axes"></g>
+<g class="tol-lines"></g>
+</svg>
+</div>
+<p class="fig-read" aria-live="polite"></p>
+</div>
+<figcaption><span class="fig-no">Hình 6.12</span>Thiết kế nghiên cứu học tập tiềm ẩn của Tolman như mục mô tả, vẽ cho tài liệu này. Các giá trị chỉ mang tính minh họa: chúng cho thấy hình dạng của kết quả, không phải dữ liệu của Tolman.</figcaption>
+</figure>
+<p>Học tập tiềm ẩn cũng xảy ra ở con người. Bố của Ravi chở cậu đi học mỗi ngày, nên Ravi biết đường đi nhưng chưa bao giờ phải thể hiện điều đó. Một hôm bố cậu đi sớm, và Ravi đạp xe theo đúng con đường ấy, bộc lộ những gì cậu đã học được.</p>
+<div class="callout">
+<h4>Kết nối với đời sống: nơi này như một mê cung</h4>
+<p>Mỗi khi bước vào một nơi mới, ta xây dựng một bản đồ nhận thức về nó. Những tòa nhà có nhiều khu vực trông giống nhau hoặc tầm nhìn ngắn khiến ta khó đoán được điều gì ở sau góc rẽ. Nhà tâm lý học <strong>Laura Carlson</strong> (2010) gợi ý ghi nhớ <strong>những đặc điểm cụ thể</strong> khi bước vào, như một bức tranh trên tường, một đài phun nước, một bức tượng hay một thang cuốn, để thêm các mốc vào bản đồ giúp bạn tìm đường ra sau này. <a href="https://openstax.org/l/carlsonmaps">Xem video về các nghiên cứu của Carlson</a> (tiếng Anh).</p>
+</div>
+</section>
+
+</section>
+<section class="part" id="s64" aria-label="6.4 Học tập qua quan sát (bắt chước hình mẫu)">
+<header class="part-head">
+<p class="eyebrow">Chương 6 · Mục 6.4</p>
+<h2>Học tập qua quan sát (bắt chước hình mẫu)</h2>
+<p class="lede">Chúng ta học bằng cách quan sát và bắt chước người khác, nhưng chỉ khi ta chú ý, ghi nhớ, tự làm được và muốn làm. Điều xảy ra với hình mẫu quyết định phần lớn yếu tố cuối cùng.</p>
+<div class="objectives"><h3>Mục tiêu học tập</h3><ul>
+<li>Định nghĩa học tập qua quan sát</li>
+<li>Trình bày các bước của quá trình bắt chước hình mẫu</li>
+<li>Giải thích các tác động hướng xã hội và phản xã hội của học tập qua quan sát</li>
+</ul></div>
+</header>
+
+<section id="s64-watch" data-toc="Học bằng cách quan sát">
+<h3>Học bằng cách quan sát</h3>
+<p>Điều kiện hóa cổ điển và thao tác là các hình thức học tập liên tưởng. Trong <span class="term">học tập qua quan sát</span> <span class="term-en" lang="en">(observational learning)</span>, ta học bằng cách quan sát người khác rồi bắt chước, hay làm theo, điều họ làm hoặc nói, như khi bạn tìm một video hướng dẫn. Những người thực hiện hành vi được gọi là <span class="term">hình mẫu</span> <span class="term-en" lang="en">(models)</span>. Nghiên cứu cho thấy kiểu học bắt chước này liên quan đến một loại nơ-ron đặc biệt, <strong>nơ-ron gương</strong> (Hickock, 2010; Rizzolatti và cộng sự, 2002, 2006).</p>
+<p>Các loài vật khác cũng học theo cách này. Các nhà nghiên cứu đưa hộp nước trái cây kèm ống hút cho hai nhóm <strong>tinh tinh</strong> nuôi nhốt. Một nhóm, “nhóm nhúng”, nhúng ống hút vào hộp rồi mút chút nước dính ở đầu ống; nhóm kia, “nhóm hút”, uống thẳng qua ống hút và được nhiều hơn hẳn. Sau khi quan sát nhóm hút, <strong>tất cả tinh tinh nhóm nhúng đã đổi cách</strong> (Yamamoto, Humle, &amp; Tanaka, 2013). Một con khỉ nhện thậm chí đã học cách uống từ chai nhựa nhờ quan sát một người (Hình 6.16 của OpenStax).</p>
+<p><strong>Sự bắt chước</strong> cũng có thể sao chép những điều ta không mong muốn. Claire, hết cách với cậu con trai chín tuổi Jay bướng bỉnh, đã đánh con bằng thắt lưng. Tối hôm đó cô thấy cô con gái bốn tuổi Anna dùng thắt lưng quất con gấu bông. Nhận ra Anna đang bắt chước mình, Claire quyết định dạy con theo cách khác.</p>
+</section>
+
+<section id="s64-bandura" data-toc="Bandura &amp; ba loại hình mẫu">
+<h3>Thuyết học tập xã hội của Bandura</h3>
+<p>Giống Tolman, <strong>Albert Bandura</strong> đã rời xa chủ nghĩa hành vi nghiêm ngặt. Ông và những người khác đề xuất <strong>thuyết học tập xã hội</strong>, một nhánh của chủ nghĩa hành vi có tính đến các quá trình nhận thức. Chủ nghĩa hành vi thuần túy không giải thích được việc học <strong>không có củng cố từ bên ngoài</strong>, nên các trạng thái tâm trí bên trong hẳn phải đóng vai trò nào đó, và học tập qua quan sát còn nhiều hơn sự bắt chước. Khi bắt chước, bạn chỉ đơn giản làm theo hình mẫu; theo Lefrançois (2012), học tập qua quan sát còn có thể có nghĩa là:</p>
+<ul>
+<li><strong>Bạn học một phản ứng mới.</strong> Sau khi thấy một đồng nghiệp bị khiển trách vì đi muộn, bạn ra khỏi nhà sớm hơn 10 phút.</li>
+<li><strong>Bạn chọn có bắt chước hay không</strong> tùy vào điều đã xảy ra với hình mẫu. Julian làm theo cú bật đứng thành công của bố trên ván lướt sóng, nhưng học được rằng không nên chạm vào bếp nóng sau khi thấy bố bị bỏng.</li>
+<li><strong>Bạn học một quy tắc chung</strong> áp dụng được cho những tình huống khác.</li>
+</ul>
+<figure class="fig">
+<div class="grid models">
+<div class="card"><span class="m-ico"><svg class="ico"><use href="#i-person"/></svg></span><span class="tag">Hình mẫu trực tiếp</span><h4>Làm mẫu tận mắt</h4><p>Ben đứng dậy trên ván lướt sóng để Julian thấy cách làm; một giáo viên yoga làm mẫu một tư thế cho cả lớp.</p></div>
+<div class="card"><span class="m-ico"><svg class="ico"><use href="#i-speech"/></svg></span><span class="tag">Hình mẫu hướng dẫn bằng lời</span><h4>Giải thích bằng lời</h4><p>Không thực hiện hành vi mà mô tả nó: một huấn luyện viên bóng đá dặn cầu thủ sút bằng má trong bàn chân, không dùng mũi chân.</p></div>
+<div class="card"><span class="m-ico"><svg class="ico"><use href="#i-screen"/></svg></span><span class="tag">Hình mẫu biểu tượng</span><h4>Thể hiện qua phương tiện truyền thông</h4><p>Nhân vật hư cấu hoặc người thật trong sách, phim, truyền hình, trò chơi điện tử hay trên mạng; một đứa trẻ học từ một màn trình diễn trên truyền hình.</p></div>
+</div>
+<figcaption><span class="fig-no">Hình 6.13</span>Ba loại hình mẫu của Bandura, kèm ví dụ của mục (xem Hình 6.17 của OpenStax). Vẽ cho tài liệu này.</figcaption>
+</figure>
+<div class="callout">
+<h4>Link to Learning</h4>
+<p>So sánh <a href="https://openstax.org/l/chimpchildren">tinh tinh và trẻ em thực hiện cùng những nhiệm vụ</a>, và suy nghĩ về cách các nhà quảng cáo tận dụng sự bắt chước hình mẫu trong <a href="https://openstax.org/l/jeter">quảng cáo Ford có cầu thủ bóng chày Derek Jeter</a>, được phát ở khu vực nơi anh nổi tiếng nhất (video tiếng Anh).</p>
+</div>
+</section>
+
+<section id="s64-steps" data-toc="Bốn bước của sự bắt chước hình mẫu">
+<h3>Bốn bước của sự bắt chước hình mẫu</h3>
+<p>Chỉ quan sát hình mẫu thôi là chưa đủ. Bandura mô tả bốn bước phải diễn ra để học tập qua quan sát thành công: <strong>chú ý, ghi nhớ, tái hiện và động cơ</strong>. Động cơ phụ thuộc vào điều đã xảy ra với hình mẫu. Thấy hình mẫu được thưởng là <span class="term">củng cố gián tiếp</span> <span class="term-en" lang="en">(vicarious reinforcement)</span> và khiến bạn dễ bắt chước hơn; thấy hình mẫu bị phạt là <span class="term">trừng phạt gián tiếp</span> <span class="term-en" lang="en">(vicarious punishment)</span> và khiến bạn ít bắt chước hơn. Khi bạn thực sự thực hiện hành vi, sự củng cố mà <em>chính bạn</em> nhận được sẽ góp phần quyết định bạn có lặp lại nó hay không.</p>
+<figure class="fig">
+<div class="chain-fig">
+<ol class="chain">
+<li data-say="Chú ý: bạn phải tập trung vào điều hình mẫu đang làm. Allison, bốn tuổi, quan sát chị gái Kaitlyn nghịch đồ trang điểm của mẹ."><span class="st"><small>Bước 1</small><b>Chú ý</b></span></li>
+<li data-say="Ghi nhớ: bạn phải nhớ được những gì đã quan sát."><span class="st"><small>Bước 2</small><b>Ghi nhớ</b></span></li>
+<li data-say="Tái hiện: bạn phải có khả năng thực hiện hành vi đã quan sát và ghi nhớ."><span class="st"><small>Bước 3</small><b>Tái hiện</b></span></li>
+<li data-say="Động cơ: bạn phải muốn bắt chước hành vi đó. Bạn có làm hay không tùy vào điều đã xảy ra với hình mẫu. Hãy chọn một kết quả bên dưới."><span class="st"><small>Bước 4</small><b>Động cơ</b></span></li>
+</ol>
+<p class="chain-say" aria-live="polite"></p>
+<div class="chain-bar"><button type="button" class="btn ch-prev">Lùi lại</button><button type="button" class="btn ch-play">Phát</button><button type="button" class="btn ch-next">Tiếp</button></div>
+</div>
+<div class="vic" data-modes data-mode="pun">
+<div class="pill-row" role="group" aria-label="Điều đã xảy ra với hình mẫu">
+<button type="button" data-mode="rein" aria-pressed="false" data-state="&lt;b&gt;Củng cố gián tiếp:&lt;/b&gt; người quan sát thấy hình mẫu được thưởng, nên &lt;b&gt;dễ bắt chước hơn&lt;/b&gt;.">Hình mẫu được thưởng</button>
+<button type="button" data-mode="pun" aria-pressed="true" data-state="&lt;b&gt;Trừng phạt gián tiếp:&lt;/b&gt; Allison thấy Kaitlyn bị phạt ngồi riêng khi mẹ bước vào. Dù bị đồ trang điểm cám dỗ, Allison không muốn chính mình bị phạt, nên cô bé &lt;b&gt;ít bắt chước hơn&lt;/b&gt;.">Hình mẫu bị phạt</button>
+</div>
+<div class="vic-row" aria-hidden="true">
+<span class="vic-tok"><svg class="ico"><use href="#i-person"/></svg><b>Hình mẫu</b><i class="v-r">được thưởng</i><i class="v-p">bị phạt</i></span>
+<span class="op">→</span>
+<span class="vic-tok"><svg class="ico"><use href="#i-eye"/></svg><b>Người quan sát</b><i>quan sát</i></span>
+<span class="op">→</span>
+<span class="vic-tok vic-out"><svg class="ico v-r"><use href="#i-check"/></svg><svg class="ico v-p"><use href="#i-cross"/></svg><b class="v-r">Bắt chước</b><b class="v-p">Kiềm chế</b><i>khả năng bắt chước</i></span>
+</div>
+<p class="mode-state" aria-live="polite"></p>
+</div>
+<figcaption><span class="fig-no">Hình 6.14</span>Bốn bước của sự bắt chước hình mẫu theo Bandura, và cách kết quả mà hình mẫu nhận được quyết định động cơ của người quan sát. Vẽ cho tài liệu này dựa trên nội dung của mục.</figcaption>
+</figure>
+</section>
+
+<section id="s64-bobo" data-toc="Nghiên cứu búp bê Bobo">
+<h3>Nghiên cứu búp bê Bobo</h3>
+<p>Bandura nghiên cứu cách trẻ em bắt chước hành vi hung hăng và bạo lực của người lớn (Bandura, Ross, &amp; Ross, 1961). Một đứa trẻ xem một cô giáo hành xử hung hăng với một <strong>“búp bê Bobo” bơm hơi cao năm feet</strong> (khoảng 1,5 m): đánh, ném và thậm chí đấm nó. Điều bọn trẻ làm sau đó phụ thuộc vào <strong>điều đã xảy ra với cô giáo</strong>.</p>
+<figure class="fig">
+<div class="bobo" data-modes data-mode="ok">
+<div class="pill-row" role="group" aria-label="Điều đã xảy ra với cô giáo">
+<button type="button" data-mode="ok" aria-pressed="true" data-state="&lt;b&gt;Cô giáo được khen hoặc bị phớt lờ:&lt;/b&gt; bọn trẻ bắt chước những gì cô làm, và cả những gì cô nói. Chúng &lt;b&gt;đấm, đá và la hét vào&lt;/b&gt; con búp bê.">Cô giáo được khen hoặc bị phớt lờ</button>
+<button type="button" data-mode="pun" aria-pressed="false" data-state="&lt;b&gt;Cô giáo bị phạt:&lt;/b&gt; bọn trẻ &lt;b&gt;giảm xu hướng&lt;/b&gt; hành xử như cô.">Cô giáo bị phạt</button>
+</div>
+<div class="fig-body">
+<svg class="bobo-svg" viewBox="0 0 520 220" role="img" aria-labelledby="f615t">
+<title id="f615t">Một đứa trẻ đứng cạnh con búp bê bơm hơi cao lớn. Khi cô giáo được khen hoặc bị phớt lờ, con búp bê lắc lư vì những cú đánh của đứa trẻ; khi cô giáo bị phạt, đứa trẻ đứng lùi lại và con búp bê đứng yên.</title>
+<rect class="bb-floor" x="0" y="196" width="520" height="24"/>
+<g class="bb-doll"><ellipse cx="320" cy="176" rx="46" ry="22"/><path d="M280 172c-6-40 6-100 40-118 34 18 46 78 40 118z"/><circle cx="320" cy="52" r="26"/><circle cx="311" cy="48" r="3" class="bb-ink"/><circle cx="329" cy="48" r="3" class="bb-ink"/><circle cx="320" cy="58" r="5" class="bb-nose"/><path d="M308 66q12 8 24 0" class="bb-mouth"/></g>
+<g class="bb-hits"><path d="M262 92l-14-6M260 108l-16 2M264 124l-14 8"/></g>
+<g class="bb-child"><circle cx="0" cy="0" r="14"/><path d="M-16 66c0-30 6-50 16-50s16 20 16 50"/><path class="bb-arm" d="M10 24l26-10"/><path d="M-6 66v22M6 66v22"/></g>
+<text x="20" y="28" class="bb-lbl bb-l-ok">Bắt chước: đấm, đá, la hét</text>
+<text x="20" y="28" class="bb-lbl bb-l-pun">Kiềm chế</text>
+</svg>
+</div>
+<p class="mode-state" aria-live="polite"></p>
+</div>
+<figcaption><span class="fig-no">Hình 6.15</span>Hai kết quả của nghiên cứu búp bê Bobo như mục mô tả, vẽ cho tài liệu này.</figcaption>
+</figure>
+<div class="callout">
+<h4>Link to Learning</h4>
+<p>Xem <a href="https://openstax.org/l/bobodoll">đoạn phim về thí nghiệm búp bê Bobo và cuộc phỏng vấn Albert Bandura</a> (tiếng Anh).</p>
+</div>
+</section>
+
+<section id="s64-effects" data-toc="Tác động hướng xã hội &amp; phản xã hội">
+<h3>Tác động hướng xã hội và phản xã hội</h3>
+<p>Bandura kết luận rằng chúng ta quan sát và học hỏi, và việc học này có thể có cả tác động <span class="term">hướng xã hội</span> <span class="term-en" lang="en">(prosocial)</span> (tích cực) lẫn <span class="term">phản xã hội</span> <span class="term-en" lang="en">(antisocial)</span>.</p>
+<div class="table-wrap">
+<table>
+<caption><span class="fig-no">Bảng 6.7</span>Tác động hướng xã hội và phản xã hội của học tập qua quan sát, từ Mục 6.4</caption>
+<thead><tr><th scope="col"></th><th scope="col">Hình mẫu hướng xã hội</th><th scope="col">Hình mẫu phản xã hội</th></tr></thead>
+<tbody>
+<tr><th scope="row">Tác dụng</th><td>Khuyến khích hành vi được xã hội chấp nhận</td><td>Truyền lại hành vi hung hăng hoặc có hại</td></tr>
+<tr><th scope="row">Ở nhà</th><td>Muốn con đọc sách? Hãy đọc cho con nghe, để con thấy bạn đọc, và để sẵn sách trong nhà. Muốn con khỏe mạnh? Hãy cùng ăn uống lành mạnh và tập thể dục. Điều tương tự cũng đúng với lòng tốt, phép lịch sự và sự trung thực.</td><td>Con gái của Claire bắt chước việc cô dùng thắt lưng đánh con. Trẻ thấy cha mẹ đáp lại cơn giận bằng bạo lực thường học cách làm y như vậy; khoảng <strong>30%</strong> nạn nhân bạo hành trẻ em trở thành cha mẹ bạo hành con (Bộ Y tế và Dịch vụ Nhân sinh Hoa Kỳ, 2013).</td></tr>
+<tr><th scope="row">Ngoài gia đình</th><td>Những nhân vật của công chúng như Martin Luther King, Jr. và Mahatma Gandhi đã truyền cảm hứng cho những thay đổi xã hội trên toàn thế giới.</td><td>Truyền hình, phim và trò chơi điện tử bạo lực có thể có tác động phản xã hội; nghiên cứu vẫn đang phân định giữa tương quan và nhân quả.</td></tr>
+<tr><th scope="row">Bài học</th><td colspan="2">Trẻ bắt chước điều bạn làm nhiều hơn điều bạn nói, nên hãy bỏ câu “Hãy làm theo lời tôi nói, đừng làm theo việc tôi làm.”</td></tr>
+</tbody>
+</table>
+</div>
+<p>Một số nghiên cứu liên kết việc xem cảnh bạo lực với sự hung hăng ở trẻ em (Anderson &amp; Gentile, 2008; Kirsch, 2010; Miller và cộng sự, 2012). Đến khi tốt nghiệp trung học, một đứa trẻ đã tiếp xúc với khoảng <strong>200.000 hành vi bạo lực</strong> qua các phương tiện truyền thông (Huston và cộng sự, 1992). Bạo lực trên truyền thông có thể trực tiếp dạy hành vi hung hăng, và việc tiếp xúc lặp đi lặp lại còn có thể làm con người <strong>chai sạn</strong> trước bạo lực.</p>
+<div class="callout">
+<h4>Bạn nghĩ sao? Truyền thông bạo lực và sự hung hăng</h4>
+<p>Những nghiên cứu ban đầu của Bandura cho thấy bạo lực trên truyền hình làm tăng sự hung hăng ở trẻ em. <strong>Craig Anderson</strong> và cộng sự tìm thấy nhiều bằng chứng cho một <strong>mối liên hệ nhân quả</strong> giữa số giờ tiếp xúc với truyền thông bạo lực và suy nghĩ, hành vi hung hăng (Anderson và cộng sự, 2010, 2015; Bushman và cộng sự, 2016). <strong>Christopher Ferguson</strong> và những người khác cho rằng dù có thể có mối liên hệ, các nghiên cứu đến nay chưa tính đến những yếu tố nguy cơ khác như sức khỏe tâm thần và đời sống gia đình (Ferguson, 2011; Gentile, 2016). Bạn đứng về phía nào? <a href="https://openstax.org/l/videogamevio">Xem video về trò chơi điện tử bạo lực và hành vi</a> (tiếng Anh).</p>
+</div>
+</section>
+
+</section>
+<section class="part" id="review" aria-label="Bài ôn tập">
+<header class="part-head">
+<p class="eyebrow">Chương 6 · Luyện tập</p>
+<h2>Bài ôn tập</h2>
+<p class="lede">16 câu hỏi ôn tập cuối Chương 6. Chọn một đáp án để xem đúng hay sai và nên ôn lại phần nào.</p>
+</header>
+
+<section id="review-quiz" data-toc="Câu hỏi">
+<h3>Câu hỏi ôn tập Chương 6</h3>
+<div class="quiz">
+<div class="quiz-bar"><span class="score" aria-live="polite"></span><button type="button" class="btn quiz-reset">Làm lại bài</button></div>
+<div class="q" data-answer="c"><p class="q-stem"><span class="q-no">1.</span>Điều nào sau đây là ví dụ về một phản xạ xảy ra ở một thời điểm nào đó trong quá trình phát triển của con người?</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>trẻ đi xe đạp</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>thiếu niên giao lưu với bạn bè</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>trẻ sơ sinh bú núm vú</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>trẻ mới biết đi bước đi</span></button></li></ol><p class="q-why" data-why="Mọi em bé khỏe mạnh đều có phản xạ bú ngay khi sinh ra; không ai dạy điều đó. Đi xe đạp, giao lưu và đi bộ đều là những điều học được. &lt;a href=&quot;#s61-innate&quot;&gt;Ôn lại phần này&lt;/a&gt;." hidden></p></div><div class="q" data-answer="b"><p class="q-stem"><span class="q-no">2.</span>Học tập được định nghĩa đúng nhất là một sự thay đổi tương đối lâu dài trong hành vi mà ________.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>là bẩm sinh</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>xảy ra do trải nghiệm</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>chỉ có ở con người</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>xảy ra nhờ quan sát người khác</span></button></li></ol><p class="q-why" data-why="Học tập là một sự thay đổi tương đối lâu dài trong hành vi hoặc kiến thức, là kết quả của trải nghiệm. Quan sát người khác chỉ là một con đường. &lt;a href=&quot;#s61-define&quot;&gt;Ôn lại phần này&lt;/a&gt;." hidden></p></div><div class="q" data-answer="a"><p class="q-stem"><span class="q-no">3.</span>Hai hình thức học tập liên tưởng là ________ và ________.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>điều kiện hóa cổ điển; điều kiện hóa thao tác</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>điều kiện hóa cổ điển; điều kiện hóa kiểu Pavlov</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>điều kiện hóa thao tác; học tập qua quan sát</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>điều kiện hóa thao tác; điều kiện hóa học tập</span></button></li></ol><p class="q-why" data-why="Điều kiện hóa cổ điển và điều kiện hóa thao tác đều liên kết những sự kiện xảy ra cùng nhau. Điều kiện hóa kiểu Pavlov chỉ là một tên gọi khác của điều kiện hóa cổ điển. &lt;a href=&quot;#s61-forms&quot;&gt;Ôn lại phần này&lt;/a&gt;." hidden></p></div><div class="q" data-answer="d"><p class="q-stem"><span class="q-no">4.</span>Trong ________, kích thích hoặc trải nghiệm xảy ra trước hành vi rồi được ghép với hành vi đó.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>học tập liên tưởng</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>học tập qua quan sát</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>điều kiện hóa thao tác</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>điều kiện hóa cổ điển</span></button></li></ol><p class="q-why" data-why="Trong điều kiện hóa cổ điển, kích thích đến trước; trong điều kiện hóa thao tác, hệ quả đến sau hành vi. &lt;a href=&quot;#s62-terms&quot;&gt;Ôn lại phần này&lt;/a&gt;." hidden></p></div><div class="q" data-answer="b"><p class="q-stem"><span class="q-no">5.</span>Một kích thích ban đầu không gợi ra phản ứng nào ở sinh vật được gọi là ________.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>kích thích không điều kiện</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>kích thích trung tính</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>kích thích có điều kiện</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>phản ứng không điều kiện</span></button></li></ol><p class="q-why" data-why="Kích thích trung tính (như âm thanh của Pavlov trước khi huấn luyện) chưa có liên tưởng nào. &lt;a href=&quot;#s62-terms&quot;&gt;Ôn lại phần này&lt;/a&gt;." hidden></p></div><div class="q" data-answer="d"><p class="q-stem"><span class="q-no">6.</span>Trong các thí nghiệm của Watson và Rayner, bé Albert bị điều kiện hóa để sợ một con chuột bạch, rồi bắt đầu sợ cả những đồ vật màu trắng có lông khác. Điều này minh họa ________.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>điều kiện hóa bậc cao</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>thu nhận</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>phân biệt kích thích</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>khái quát hóa kích thích</span></button></li></ol><p class="q-why" data-why="Cho phản ứng có điều kiện trước những kích thích tương tự CS là khái quát hóa kích thích. &lt;a href=&quot;#s62-behaviorism&quot;&gt;Ôn lại phần này&lt;/a&gt;." hidden></p></div><div class="q" data-answer="a"><p class="q-stem"><span class="q-no">7.</span>Sự dập tắt xảy ra khi ________.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>kích thích có điều kiện được đưa ra lặp lại mà không được ghép với kích thích không điều kiện</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>kích thích không điều kiện được đưa ra lặp lại mà không được ghép với kích thích có điều kiện</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>kích thích trung tính được đưa ra lặp lại mà không được ghép với kích thích không điều kiện</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>kích thích trung tính được đưa ra lặp lại mà không được ghép với kích thích có điều kiện</span></button></li></ol><p class="q-why" data-why="Pavlov phát âm thanh (CS) mà không có bột thịt (UCS), và những con chó dần ngừng tiết nước bọt. &lt;a href=&quot;#s62-extinction&quot;&gt;Ôn lại phần này&lt;/a&gt;." hidden></p></div><div class="q" data-answer="b"><p class="q-stem"><span class="q-no">8.</span>Trong nghiên cứu của Pavlov trên chó, “tiết dịch tâm lý” là ________.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>các phản ứng không điều kiện</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>các phản ứng có điều kiện</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>các kích thích không điều kiện</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>các kích thích có điều kiện</span></button></li></ol><p class="q-why" data-why="Tiết nước bọt khi thấy bát rỗng hay nghe tiếng bước chân là điều học được, không phải phản xạ: một phản ứng có điều kiện. &lt;a href=&quot;#s62-pavlov&quot;&gt;Ôn lại phần này&lt;/a&gt;." hidden></p></div><div class="q" data-answer="d"><p class="q-stem"><span class="q-no">9.</span>________ là khi bạn lấy đi một kích thích dễ chịu để chấm dứt một hành vi.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>củng cố tích cực</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>củng cố tiêu cực</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>trừng phạt tích cực</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>trừng phạt tiêu cực</span></button></li></ol><p class="q-why" data-why="Tiêu cực nghĩa là có thứ bị lấy đi; trừng phạt nghĩa là hành vi giảm đi. Lấy đi món đồ chơi yêu thích là ví dụ trong sách. &lt;a href=&quot;#s63-punishment&quot;&gt;Ôn lại phần này&lt;/a&gt;." hidden></p></div><div class="q" data-answer="b"><p class="q-stem"><span class="q-no">10.</span>Điều nào sau đây <em>không phải</em> là ví dụ về tác nhân củng cố sơ cấp?</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>thức ăn</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>tiền</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>nước</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>tình dục</span></button></li></ol><p class="q-why" data-why="Tiền không có giá trị tự thân; nó chỉ có tác dụng củng cố vì mua được những thứ khác, nên nó là tác nhân củng cố thứ cấp. &lt;a href=&quot;#s63-reinforcers&quot;&gt;Ôn lại phần này&lt;/a&gt;." hidden></p></div><div class="q" data-answer="a"><p class="q-stem"><span class="q-no">11.</span>Thưởng cho những bước tiệm cận liên tiếp tới một hành vi mục tiêu là ________.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>định hình hành vi</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>dập tắt</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>củng cố tích cực</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>củng cố tiêu cực</span></button></li></ol><p class="q-why" data-why="Định hình hành vi chia một hành vi thành những bước nhỏ và củng cố những bước tiệm cận ngày càng gần hơn. &lt;a href=&quot;#s63-shaping&quot;&gt;Ôn lại phần này&lt;/a&gt;." hidden></p></div><div class="q" data-answer="b"><p class="q-stem"><span class="q-no">12.</span>Máy đánh bạc thưởng tiền cho người chơi theo lịch củng cố nào?</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>tỉ lệ cố định</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>tỉ lệ biến đổi</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>khoảng cố định</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>khoảng biến đổi</span></button></li></ol><p class="q-why" data-why="Số lượt chơi trước một lần trúng thưởng là không đoán trước được: một lịch tỉ lệ biến đổi, loại khó dập tắt nhất. &lt;a href=&quot;#s63-schedules&quot;&gt;Ôn lại phần này&lt;/a&gt;." hidden></p></div><div class="q" data-answer="b"><p class="q-stem"><span class="q-no">13.</span>Người thực hiện một hành vi đóng vai trò làm gương được gọi là ________.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>giáo viên</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>hình mẫu</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>người hướng dẫn</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>huấn luyện viên</span></button></li></ol><p class="q-why" data-why="Trong học tập qua quan sát, những người thực hiện hành vi được bắt chước gọi là hình mẫu. &lt;a href=&quot;#s64-watch&quot;&gt;Ôn lại phần này&lt;/a&gt;." hidden></p></div><div class="q" data-answer="d"><p class="q-stem"><span class="q-no">14.</span>Trong nghiên cứu búp bê Bobo của Bandura, khi những đứa trẻ đã xem hình mẫu hung hăng được đưa vào một phòng có con búp bê và các đồ chơi khác, chúng ________.</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>phớt lờ con búp bê</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>chơi nhẹ nhàng với con búp bê</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>chơi đồ chơi lắp ráp</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>đá và ném con búp bê</span></button></li></ol><p class="q-why" data-why="Khi hình mẫu không bị phạt, bọn trẻ bắt chước cô: chúng đấm, đá và la hét vào con búp bê. &lt;a href=&quot;#s64-bobo&quot;&gt;Ôn lại phần này&lt;/a&gt;." hidden></p></div><div class="q" data-answer="a"><p class="q-stem"><span class="q-no">15.</span>Thứ tự đúng của các bước trong quá trình bắt chước hình mẫu là gì?</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>chú ý, ghi nhớ, tái hiện, động cơ</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>động cơ, chú ý, tái hiện, ghi nhớ</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>chú ý, động cơ, ghi nhớ, tái hiện</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>động cơ, chú ý, ghi nhớ, tái hiện</span></button></li></ol><p class="q-why" data-why="Bạn phải nhận thấy hành vi, nhớ nó, có khả năng thực hiện nó, và muốn thực hiện. &lt;a href=&quot;#s64-steps&quot;&gt;Ôn lại phần này&lt;/a&gt;." hidden></p></div><div class="q" data-answer="c"><p class="q-stem"><span class="q-no">16.</span>Ai đã đề xuất học tập qua quan sát?</p><ol class="opts"><li><button type="button" data-k="a"><span class="k">a</span><span>Ivan Pavlov</span></button></li><li><button type="button" data-k="b"><span class="k">b</span><span>John Watson</span></button></li><li><button type="button" data-k="c"><span class="k">c</span><span>Albert Bandura</span></button></li><li><button type="button" data-k="d"><span class="k">d</span><span>B. F. Skinner</span></button></li></ol><p class="q-why" data-why="Bandura đề xuất thuyết học tập xã hội và nghiên cứu sự bắt chước hình mẫu, bao gồm nghiên cứu búp bê Bobo. &lt;a href=&quot;#s64-bandura&quot;&gt;Ôn lại phần này&lt;/a&gt;." hidden></p></div>
+</div>
+</section>
+</section>
+<section class="part" id="key-terms" aria-label="Thuật ngữ chính">
+<header class="part-head"><p class="eyebrow">Chương 6 · Ôn tập</p><h2>Thuật ngữ chính</h2>
+<p class="lede">Toàn bộ 40 thuật ngữ chính của Chương 6 ở một chỗ, nhóm theo mục giới thiệu chúng.</p></header>
+<aside class="note" aria-label="Thuật ngữ chính">
+<details open>
+<summary>Thuật ngữ chính <span class="count">40 thuật ngữ</span></summary>
+<h3><a href="#s61">6.1 Học tập là gì?</a></h3><dl><div class="kt-row"><dt>học tập liên tưởng <span class="term-en" lang="en">(associative learning)</span></dt><dd>kết nối những kích thích hoặc sự kiện xảy ra cùng nhau trong môi trường (điều kiện hóa cổ điển và thao tác)</dd></div><div class="kt-row"><dt>bản năng <span class="term-en" lang="en">(instinct)</span></dt><dd>khuôn mẫu hành vi phức tạp, không do học; được cho là phổ biến ở động vật bậc thấp hơn ở con người</dd></div><div class="kt-row"><dt>học tập <span class="term-en" lang="en">(learning)</span></dt><dd>sự thay đổi trong hành vi hoặc kiến thức là kết quả của trải nghiệm</dd></div><div class="kt-row"><dt>phản xạ <span class="term-en" lang="en">(reflex)</span></dt><dd>phản ứng tự động, không do học, trước một kích thích trong môi trường</dd></div></dl><h3><a href="#s62">6.2 Điều kiện hóa cổ điển</a></h3><dl><div class="kt-row"><dt>thu nhận <span class="term-en" lang="en">(acquisition)</span></dt><dd>giai đoạn học ban đầu, khi một kích thích trung tính được kết nối với một kích thích không điều kiện cho đến khi nó gợi ra phản ứng có điều kiện</dd></div><div class="kt-row"><dt>điều kiện hóa cổ điển <span class="term-en" lang="en">(classical conditioning)</span></dt><dd>kiểu học trong đó kích thích hoặc trải nghiệm đến trước hành vi và được ghép với hành vi đó</dd></div><div class="kt-row"><dt>phản ứng có điều kiện (CR) <span class="term-en" lang="en">(conditioned response)</span></dt><dd>phản ứng do kích thích có điều kiện gây ra</dd></div><div class="kt-row"><dt>kích thích có điều kiện (CS) <span class="term-en" lang="en">(conditioned stimulus)</span></dt><dd>kích thích gợi ra phản ứng vì đã được ghép với một kích thích không điều kiện</dd></div><div class="kt-row"><dt>dập tắt <span class="term-en" lang="en">(extinction)</span></dt><dd>sự suy giảm phản ứng có điều kiện khi kích thích không điều kiện không còn theo sau kích thích có điều kiện</dd></div><div class="kt-row"><dt>điều kiện hóa bậc cao <span class="term-en" lang="en">(higher-order conditioning)</span></dt><dd>(còn gọi là điều kiện hóa bậc hai) dùng một kích thích có điều kiện để điều kiện hóa một kích thích trung tính</dd></div><div class="kt-row"><dt>kích thích trung tính (NS) <span class="term-en" lang="en">(neutral stimulus)</span></dt><dd>kích thích ban đầu không gợi ra phản ứng nào</dd></div><div class="kt-row"><dt>phục hồi tự phát <span class="term-en" lang="en">(spontaneous recovery)</span></dt><dd>sự quay lại của một phản ứng có điều kiện đã bị dập tắt</dd></div><div class="kt-row"><dt>phân biệt kích thích <span class="term-en" lang="en">(stimulus discrimination)</span></dt><dd>phản ứng khác nhau với những kích thích tương tự</dd></div><div class="kt-row"><dt>khái quát hóa kích thích <span class="term-en" lang="en">(stimulus generalization)</span></dt><dd>cho phản ứng có điều kiện trước những kích thích tương tự kích thích có điều kiện</dd></div><div class="kt-row"><dt>phản ứng không điều kiện (UCR) <span class="term-en" lang="en">(unconditioned response)</span></dt><dd>phản ứng tự nhiên, không do học, trước một kích thích nhất định</dd></div><div class="kt-row"><dt>kích thích không điều kiện (UCS) <span class="term-en" lang="en">(unconditioned stimulus)</span></dt><dd>kích thích gợi ra một phản ứng phản xạ</dd></div></dl><h3><a href="#s63">6.3 Điều kiện hóa thao tác</a></h3><dl><div class="kt-row"><dt>bản đồ nhận thức <span class="term-en" lang="en">(cognitive map)</span></dt><dd>hình ảnh trong tâm trí về bố cục của môi trường</dd></div><div class="kt-row"><dt>củng cố liên tục <span class="term-en" lang="en">(continuous reinforcement)</span></dt><dd>thưởng cho hành vi mỗi lần nó xảy ra</dd></div><div class="kt-row"><dt>lịch củng cố khoảng cố định <span class="term-en" lang="en">(fixed interval reinforcement schedule)</span></dt><dd>hành vi được thưởng sau một khoảng thời gian định sẵn</dd></div><div class="kt-row"><dt>lịch củng cố tỉ lệ cố định <span class="term-en" lang="en">(fixed ratio reinforcement schedule)</span></dt><dd>cần có một số phản ứng định sẵn trước khi hành vi được thưởng</dd></div><div class="kt-row"><dt>học tập tiềm ẩn <span class="term-en" lang="en">(latent learning)</span></dt><dd>việc học có diễn ra nhưng có thể không lộ ra cho đến khi có lý do để thể hiện</dd></div><div class="kt-row"><dt>quy luật hiệu ứng <span class="term-en" lang="en">(law of effect)</span></dt><dd>hành vi được theo sau bởi hệ quả thỏa mãn sẽ được lặp lại; hành vi được theo sau bởi hệ quả khó chịu sẽ bị hạn chế</dd></div><div class="kt-row"><dt>trừng phạt tiêu cực <span class="term-en" lang="en">(negative punishment)</span></dt><dd>lấy đi một kích thích dễ chịu để làm giảm hoặc chấm dứt một hành vi</dd></div><div class="kt-row"><dt>củng cố tiêu cực <span class="term-en" lang="en">(negative reinforcement)</span></dt><dd>lấy đi một kích thích không mong muốn để làm tăng một hành vi</dd></div><div class="kt-row"><dt>điều kiện hóa thao tác <span class="term-en" lang="en">(operant conditioning)</span></dt><dd>kiểu học trong đó kích thích hoặc trải nghiệm đến sau hành vi</dd></div><div class="kt-row"><dt>củng cố từng phần <span class="term-en" lang="en">(partial reinforcement)</span></dt><dd>chỉ thưởng cho hành vi một số lần</dd></div><div class="kt-row"><dt>trừng phạt tích cực <span class="term-en" lang="en">(positive punishment)</span></dt><dd>thêm một kích thích không mong muốn để chấm dứt hoặc làm giảm một hành vi</dd></div><div class="kt-row"><dt>củng cố tích cực <span class="term-en" lang="en">(positive reinforcement)</span></dt><dd>thêm một kích thích đáng mong muốn để làm tăng một hành vi</dd></div><div class="kt-row"><dt>tác nhân củng cố sơ cấp <span class="term-en" lang="en">(primary reinforcer)</span></dt><dd>có tính củng cố bẩm sinh (ví dụ: thức ăn, nước, chỗ ở, tình dục)</dd></div><div class="kt-row"><dt>trừng phạt <span class="term-en" lang="en">(punishment)</span></dt><dd>một hệ quả được áp dụng để làm giảm một hành vi</dd></div><div class="kt-row"><dt>chủ nghĩa hành vi cấp tiến <span class="term-en" lang="en">(radical behaviorism)</span></dt><dd>chủ nghĩa hành vi triệt để của Skinner: ngay cả những chức năng tâm trí phức tạp như ngôn ngữ cũng chỉ là những liên tưởng kích thích – kết quả</dd></div><div class="kt-row"><dt>củng cố <span class="term-en" lang="en">(reinforcement)</span></dt><dd>một hệ quả được áp dụng để làm tăng một hành vi</dd></div><div class="kt-row"><dt>tác nhân củng cố thứ cấp <span class="term-en" lang="en">(secondary reinforcer)</span></dt><dd>không có giá trị tự thân; chỉ có tác dụng củng cố khi gắn với một thứ khác (ví dụ: tiền, sao vàng, phỉnh poker)</dd></div><div class="kt-row"><dt>định hình hành vi <span class="term-en" lang="en">(shaping)</span></dt><dd>thưởng cho những bước tiệm cận liên tiếp tới một hành vi mục tiêu</dd></div><div class="kt-row"><dt>lịch củng cố khoảng biến đổi <span class="term-en" lang="en">(variable interval reinforcement schedule)</span></dt><dd>hành vi được thưởng sau những khoảng thời gian không đoán trước được</dd></div><div class="kt-row"><dt>lịch củng cố tỉ lệ biến đổi <span class="term-en" lang="en">(variable ratio reinforcement schedule)</span></dt><dd>số phản ứng cần có trước khi được thưởng thay đổi từ lần này sang lần khác</dd></div></dl><h3><a href="#s64">6.4 Học tập qua quan sát (bắt chước hình mẫu)</a></h3><dl><div class="kt-row"><dt>hình mẫu <span class="term-en" lang="en">(model)</span></dt><dd>người thực hiện một hành vi đóng vai trò làm gương (trong học tập qua quan sát)</dd></div><div class="kt-row"><dt>học tập qua quan sát <span class="term-en" lang="en">(observational learning)</span></dt><dd>học bằng cách quan sát người khác</dd></div><div class="kt-row"><dt>trừng phạt gián tiếp <span class="term-en" lang="en">(vicarious punishment)</span></dt><dd>thấy hình mẫu bị phạt khiến người quan sát ít bắt chước hơn</dd></div><div class="kt-row"><dt>củng cố gián tiếp <span class="term-en" lang="en">(vicarious reinforcement)</span></dt><dd>thấy hình mẫu được thưởng khiến người quan sát dễ bắt chước hơn</dd></div></dl>
+<p class="note-src">Rút gọn từ phần <a href="https://openstax.org/books/psychology-2e/pages/6-key-terms">Thuật ngữ chính Chương 6</a> trên OpenStax (tiếng Anh).</p>
+</details>
+</aside>
+</section>
+<section class="part" id="resources" aria-label="Tài liệu tham khảo">
+<header class="part-head"><p class="eyebrow">Chương 6 · Học thêm</p><h2>Tài liệu tham khảo</h2>
+<p class="lede">Các mục đầy đủ trên OpenStax, các video mà sách liên kết tới, và một vài nguồn bên ngoài đáng tin cậy, gồm cả những bài báo gốc của các nghiên cứu nổi tiếng. Các trang liên kết đều bằng tiếng Anh.</p></header>
+<div class="res-groups"><h3>Chương 6</h3><ul class="resources"><li><a href="https://openstax.org/books/psychology-2e/pages/6-summary">Tóm tắt Chương 6 (OpenStax)</a><span>Bản tóm tắt chính thức của từng mục.</span></li><li><a href="https://openstax.org/books/psychology-2e/pages/6-review-questions">Câu hỏi ôn tập Chương 6 (OpenStax)</a><span>Nguồn của bài ôn tập trong tài liệu này.</span></li><li><a href="https://openstax.org/books/psychology-2e/pages/6-critical-thinking-questions">Câu hỏi tư duy phản biện (OpenStax)</a><span>Các câu hỏi mở, như bạn sẽ dùng phương pháp định hình hành vi thế nào để dạy chó lăn tròn.</span></li><li><a href="https://openstax.org/books/psychology-2e/pages/6-personal-application-questions">Câu hỏi ứng dụng cá nhân (OpenStax)</a><span>Những câu hỏi nối nội dung chương với cuộc sống của chính bạn.</span></li></ul><h3>6.1 Học tập là gì?</h3><ul class="resources"><li><a href="https://openstax.org/books/psychology-2e/pages/6-1-what-is-learning">Mục 6.1 trên OpenStax</a><span>Toàn văn, kèm ảnh rùa biển và người lướt sóng (Hình 6.1) và phần thưởng của Hodor (Hình 6.2).</span></li></ul><h3>6.2 Điều kiện hóa cổ điển</h3><ul class="resources"><li><a href="https://openstax.org/books/psychology-2e/pages/6-2-classical-conditioning">Mục 6.2 trên OpenStax</a><span>Toàn văn, kèm quy trình của Pavlov (Hình 6.4), điều kiện hóa bậc cao (Hình 6.5), đường cong thu nhận – dập tắt (Hình 6.7) và bé Albert (Hình 6.9).</span></li><li><a href="https://openstax.org/l/pavlov2">Video: Pavlov và những chú chó của ông</a><span>Được liên kết từ phần “Link to Learning” của mục.</span></li><li><a href="https://openstax.org/l/theoffice">Video: điều kiện hóa trong phim The Office</a><span>Được liên kết từ phần “Link to Learning” của mục: Jim điều kiện hóa Dwight.</span></li><li><a href="https://openstax.org/l/Watson1">Video: thí nghiệm bé Albert của Watson</a><span>Được liên kết từ phần “Link to Learning” của mục. Hãy xem phản ứng của Albert và tự đánh giá các kết luận.</span></li><li><a href="https://www.nobelprize.org/prizes/medicine/1904/pavlov/facts/">Ivan Pavlov: Facts (NobelPrize.org)</a><span>Nguồn bên ngoài: Pavlov nhận Giải Nobel Sinh lý học hoặc Y học năm 1904 cho công trình về tiêu hóa, chính nghiên cứu đã dẫn ông đến điều kiện hóa.</span></li><li><a href="http://psychclassics.yorku.ca/Watson/views.htm">Watson (1913), Psychology as the Behaviorist Views It</a><span>Nguồn bên ngoài (Classics in the History of Psychology, Đại học York): tuyên ngôn gốc của chủ nghĩa hành vi.</span></li><li><a href="http://psychclassics.yorku.ca/Watson/emotion.htm">Watson &amp; Rayner (1920), Conditioned Emotional Reactions</a><span>Nguồn bên ngoài (Classics in the History of Psychology): bài báo gốc về bé Albert.</span></li></ul><h3>6.3 Điều kiện hóa thao tác</h3><ul class="resources"><li><a href="https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning">Mục 6.3 trên OpenStax</a><span>Toàn văn, kèm Skinner và hộp Skinner (Hình 6.10), bảng dán nhãn và phạt ngồi riêng (Hình 6.11–6.12), các đường cong lịch củng cố (Hình 6.13) và mê cung của Tolman (Hình 6.15).</span></li><li><a href="https://openstax.org/l/skinner1">Video: phỏng vấn Skinner và màn trình diễn với bồ câu</a><span>Được liên kết từ phần “Link to Learning” của mục.</span></li><li><a href="https://openstax.org/l/pingpong">Video: những chú bồ câu chơi bóng bàn của Skinner</a><span>Được liên kết từ phần “Link to Learning” của mục.</span></li><li><a href="https://openstax.org/l/sueyin">Video: bác sĩ Sophia Yin định hình hành vi của một chú chó</a><span>Được liên kết từ phần “Link to Learning” của mục.</span></li><li><a href="https://openstax.org/l/carlsonmaps">Video: Carlson nói về bản đồ nhận thức trong các tòa nhà</a><span>Được liên kết từ phần “Link to Learning” của mục.</span></li><li><a href="http://psychclassics.yorku.ca/Thorndike/Animal/">Thorndike (1911), Animal Intelligence</a><span>Nguồn bên ngoài (Classics in the History of Psychology): cuốn sách trong đó Thorndike trình bày quy luật hiệu ứng.</span></li><li><a href="http://psychclassics.yorku.ca/Tolman/Maps/maps.htm">Tolman (1948), Cognitive Maps in Rats and Men</a><span>Nguồn bên ngoài (Classics in the History of Psychology): chính Tolman trình bày về học tập tiềm ẩn và bản đồ nhận thức.</span></li><li><a href="https://www.bfskinner.org/archives/biographical-information/">B. F. Skinner: Biographical Information (B. F. Skinner Foundation)</a><span>Nguồn bên ngoài: tiểu sử ngắn về Skinner từ quỹ đang lưu giữ tư liệu của ông.</span></li><li><a href="https://www.apa.org/news/press/releases/2019/02/physical-discipline">Resolution on Physical Discipline of Children by Parents (American Psychological Association, 2019)</a><span>Nguồn bên ngoài: quan điểm của Hiệp hội Tâm lý học Hoa Kỳ (APA) rằng trừng phạt thể xác có thể gây hại cho trẻ và không cải thiện hành vi lâu dài, kèm những cách thay thế được đề xuất.</span></li></ul><h3>6.4 Học tập qua quan sát (bắt chước hình mẫu)</h3><ul class="resources"><li><a href="https://openstax.org/books/psychology-2e/pages/6-4-observational-learning-modeling">Mục 6.4 trên OpenStax</a><span>Toàn văn, kèm con khỉ nhện (Hình 6.16), hình mẫu trực tiếp và hình mẫu biểu tượng (Hình 6.17) và truyền thông bạo lực (Hình 6.18).</span></li><li><a href="https://openstax.org/l/chimpchildren">Video: tinh tinh và trẻ em thực hiện các nhiệm vụ</a><span>Được liên kết từ phần “Link to Learning” của mục.</span></li><li><a href="https://openstax.org/l/jeter">Video: quảng cáo Ford với Derek Jeter</a><span>Được liên kết từ phần “Link to Learning” của mục: sự bắt chước hình mẫu trong quảng cáo.</span></li><li><a href="https://openstax.org/l/bobodoll">Video: thí nghiệm búp bê Bobo</a><span>Được liên kết từ phần “Link to Learning” của mục, kèm cuộc phỏng vấn Albert Bandura.</span></li><li><a href="https://openstax.org/l/videogamevio">Video: trò chơi điện tử bạo lực và hành vi</a><span>Được liên kết từ phần “Link to Learning” của mục.</span></li><li><a href="http://psychclassics.yorku.ca/Bandura/bobo.htm">Bandura, Ross &amp; Ross (1961), Transmission of Aggression Through Imitation of Aggressive Models</a><span>Nguồn bên ngoài (Classics in the History of Psychology): bài báo gốc về búp bê Bobo.</span></li></ul></div>
+</section>
+
+<footer class="credit">
+<p>Nội dung được tóm tắt, chuyển thể và dịch sang tiếng Việt từ <a href="https://openstax.org/books/psychology-2e/pages/6-introduction"><em>Psychology 2e</em>, Chương 6</a> của Rose M. Spielman, William J. Jenkins và Marilyn D. Lovett (OpenStax, 2020), theo giấy phép <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Đọc miễn phí tại <a href="https://openstax.org/books/psychology-2e/pages/1-introduction">openstax.org/books/psychology-2e/pages/1-introduction</a>. Bản dịch này được thực hiện cho tài liệu ôn tập, không phải bản dịch chính thức của OpenStax. Các nguồn bên ngoài từ NobelPrize.org, Classics in the History of Psychology (Đại học York), Quỹ B. F. Skinner và Hiệp hội Tâm lý học Hoa Kỳ, như đã dẫn. Các sơ đồ và hình tương tác được vẽ cho tài liệu này dựa trên nội dung và hình của từng mục; các biểu đồ minh họa cho thấy hình dạng xu hướng, không phải dữ liệu. Tài liệu được chia sẻ theo cùng giấy phép.</p>
+</footer>
+</main>
+</div>
+<div class="ktw" id="ktWidget">
+<div class="ktw-panel" id="ktPanel" role="dialog" aria-label="Thuật ngữ chính" hidden>
+<div class="ktw-head"><b>Thuật ngữ chính</b><span class="ktw-scope" id="ktScope">Tất cả các mục</span><button type="button" class="ktw-close" id="ktClose" aria-label="Đóng bảng thuật ngữ">×</button></div>
+<div class="ktw-tabs" role="group" aria-label="Hiển thị thuật ngữ nào"><button type="button" data-scope="current" aria-pressed="true">Mục này</button><button type="button" data-scope="all" aria-pressed="false">Tất cả 40</button></div>
+<div class="ktw-body"><div class="ktw-group" data-part="s61"><p class="ktw-sec">6.1 Học tập là gì?</p><dl><div class="kt-row"><dt>học tập liên tưởng <span class="term-en" lang="en">(associative learning)</span></dt><dd>kết nối những kích thích hoặc sự kiện xảy ra cùng nhau trong môi trường (điều kiện hóa cổ điển và thao tác)</dd></div><div class="kt-row"><dt>bản năng <span class="term-en" lang="en">(instinct)</span></dt><dd>khuôn mẫu hành vi phức tạp, không do học; được cho là phổ biến ở động vật bậc thấp hơn ở con người</dd></div><div class="kt-row"><dt>học tập <span class="term-en" lang="en">(learning)</span></dt><dd>sự thay đổi trong hành vi hoặc kiến thức là kết quả của trải nghiệm</dd></div><div class="kt-row"><dt>phản xạ <span class="term-en" lang="en">(reflex)</span></dt><dd>phản ứng tự động, không do học, trước một kích thích trong môi trường</dd></div></dl></div><div class="ktw-group" data-part="s62"><p class="ktw-sec">6.2 Điều kiện hóa cổ điển</p><dl><div class="kt-row"><dt>thu nhận <span class="term-en" lang="en">(acquisition)</span></dt><dd>giai đoạn học ban đầu, khi một kích thích trung tính được kết nối với một kích thích không điều kiện cho đến khi nó gợi ra phản ứng có điều kiện</dd></div><div class="kt-row"><dt>điều kiện hóa cổ điển <span class="term-en" lang="en">(classical conditioning)</span></dt><dd>kiểu học trong đó kích thích hoặc trải nghiệm đến trước hành vi và được ghép với hành vi đó</dd></div><div class="kt-row"><dt>phản ứng có điều kiện (CR) <span class="term-en" lang="en">(conditioned response)</span></dt><dd>phản ứng do kích thích có điều kiện gây ra</dd></div><div class="kt-row"><dt>kích thích có điều kiện (CS) <span class="term-en" lang="en">(conditioned stimulus)</span></dt><dd>kích thích gợi ra phản ứng vì đã được ghép với một kích thích không điều kiện</dd></div><div class="kt-row"><dt>dập tắt <span class="term-en" lang="en">(extinction)</span></dt><dd>sự suy giảm phản ứng có điều kiện khi kích thích không điều kiện không còn theo sau kích thích có điều kiện</dd></div><div class="kt-row"><dt>điều kiện hóa bậc cao <span class="term-en" lang="en">(higher-order conditioning)</span></dt><dd>(còn gọi là điều kiện hóa bậc hai) dùng một kích thích có điều kiện để điều kiện hóa một kích thích trung tính</dd></div><div class="kt-row"><dt>kích thích trung tính (NS) <span class="term-en" lang="en">(neutral stimulus)</span></dt><dd>kích thích ban đầu không gợi ra phản ứng nào</dd></div><div class="kt-row"><dt>phục hồi tự phát <span class="term-en" lang="en">(spontaneous recovery)</span></dt><dd>sự quay lại của một phản ứng có điều kiện đã bị dập tắt</dd></div><div class="kt-row"><dt>phân biệt kích thích <span class="term-en" lang="en">(stimulus discrimination)</span></dt><dd>phản ứng khác nhau với những kích thích tương tự</dd></div><div class="kt-row"><dt>khái quát hóa kích thích <span class="term-en" lang="en">(stimulus generalization)</span></dt><dd>cho phản ứng có điều kiện trước những kích thích tương tự kích thích có điều kiện</dd></div><div class="kt-row"><dt>phản ứng không điều kiện (UCR) <span class="term-en" lang="en">(unconditioned response)</span></dt><dd>phản ứng tự nhiên, không do học, trước một kích thích nhất định</dd></div><div class="kt-row"><dt>kích thích không điều kiện (UCS) <span class="term-en" lang="en">(unconditioned stimulus)</span></dt><dd>kích thích gợi ra một phản ứng phản xạ</dd></div></dl></div><div class="ktw-group" data-part="s63"><p class="ktw-sec">6.3 Điều kiện hóa thao tác</p><dl><div class="kt-row"><dt>bản đồ nhận thức <span class="term-en" lang="en">(cognitive map)</span></dt><dd>hình ảnh trong tâm trí về bố cục của môi trường</dd></div><div class="kt-row"><dt>củng cố liên tục <span class="term-en" lang="en">(continuous reinforcement)</span></dt><dd>thưởng cho hành vi mỗi lần nó xảy ra</dd></div><div class="kt-row"><dt>lịch củng cố khoảng cố định <span class="term-en" lang="en">(fixed interval reinforcement schedule)</span></dt><dd>hành vi được thưởng sau một khoảng thời gian định sẵn</dd></div><div class="kt-row"><dt>lịch củng cố tỉ lệ cố định <span class="term-en" lang="en">(fixed ratio reinforcement schedule)</span></dt><dd>cần có một số phản ứng định sẵn trước khi hành vi được thưởng</dd></div><div class="kt-row"><dt>học tập tiềm ẩn <span class="term-en" lang="en">(latent learning)</span></dt><dd>việc học có diễn ra nhưng có thể không lộ ra cho đến khi có lý do để thể hiện</dd></div><div class="kt-row"><dt>quy luật hiệu ứng <span class="term-en" lang="en">(law of effect)</span></dt><dd>hành vi được theo sau bởi hệ quả thỏa mãn sẽ được lặp lại; hành vi được theo sau bởi hệ quả khó chịu sẽ bị hạn chế</dd></div><div class="kt-row"><dt>trừng phạt tiêu cực <span class="term-en" lang="en">(negative punishment)</span></dt><dd>lấy đi một kích thích dễ chịu để làm giảm hoặc chấm dứt một hành vi</dd></div><div class="kt-row"><dt>củng cố tiêu cực <span class="term-en" lang="en">(negative reinforcement)</span></dt><dd>lấy đi một kích thích không mong muốn để làm tăng một hành vi</dd></div><div class="kt-row"><dt>điều kiện hóa thao tác <span class="term-en" lang="en">(operant conditioning)</span></dt><dd>kiểu học trong đó kích thích hoặc trải nghiệm đến sau hành vi</dd></div><div class="kt-row"><dt>củng cố từng phần <span class="term-en" lang="en">(partial reinforcement)</span></dt><dd>chỉ thưởng cho hành vi một số lần</dd></div><div class="kt-row"><dt>trừng phạt tích cực <span class="term-en" lang="en">(positive punishment)</span></dt><dd>thêm một kích thích không mong muốn để chấm dứt hoặc làm giảm một hành vi</dd></div><div class="kt-row"><dt>củng cố tích cực <span class="term-en" lang="en">(positive reinforcement)</span></dt><dd>thêm một kích thích đáng mong muốn để làm tăng một hành vi</dd></div><div class="kt-row"><dt>tác nhân củng cố sơ cấp <span class="term-en" lang="en">(primary reinforcer)</span></dt><dd>có tính củng cố bẩm sinh (ví dụ: thức ăn, nước, chỗ ở, tình dục)</dd></div><div class="kt-row"><dt>trừng phạt <span class="term-en" lang="en">(punishment)</span></dt><dd>một hệ quả được áp dụng để làm giảm một hành vi</dd></div><div class="kt-row"><dt>chủ nghĩa hành vi cấp tiến <span class="term-en" lang="en">(radical behaviorism)</span></dt><dd>chủ nghĩa hành vi triệt để của Skinner: ngay cả những chức năng tâm trí phức tạp như ngôn ngữ cũng chỉ là những liên tưởng kích thích – kết quả</dd></div><div class="kt-row"><dt>củng cố <span class="term-en" lang="en">(reinforcement)</span></dt><dd>một hệ quả được áp dụng để làm tăng một hành vi</dd></div><div class="kt-row"><dt>tác nhân củng cố thứ cấp <span class="term-en" lang="en">(secondary reinforcer)</span></dt><dd>không có giá trị tự thân; chỉ có tác dụng củng cố khi gắn với một thứ khác (ví dụ: tiền, sao vàng, phỉnh poker)</dd></div><div class="kt-row"><dt>định hình hành vi <span class="term-en" lang="en">(shaping)</span></dt><dd>thưởng cho những bước tiệm cận liên tiếp tới một hành vi mục tiêu</dd></div><div class="kt-row"><dt>lịch củng cố khoảng biến đổi <span class="term-en" lang="en">(variable interval reinforcement schedule)</span></dt><dd>hành vi được thưởng sau những khoảng thời gian không đoán trước được</dd></div><div class="kt-row"><dt>lịch củng cố tỉ lệ biến đổi <span class="term-en" lang="en">(variable ratio reinforcement schedule)</span></dt><dd>số phản ứng cần có trước khi được thưởng thay đổi từ lần này sang lần khác</dd></div></dl></div><div class="ktw-group" data-part="s64"><p class="ktw-sec">6.4 Học tập qua quan sát (bắt chước hình mẫu)</p><dl><div class="kt-row"><dt>hình mẫu <span class="term-en" lang="en">(model)</span></dt><dd>người thực hiện một hành vi đóng vai trò làm gương (trong học tập qua quan sát)</dd></div><div class="kt-row"><dt>học tập qua quan sát <span class="term-en" lang="en">(observational learning)</span></dt><dd>học bằng cách quan sát người khác</dd></div><div class="kt-row"><dt>trừng phạt gián tiếp <span class="term-en" lang="en">(vicarious punishment)</span></dt><dd>thấy hình mẫu bị phạt khiến người quan sát ít bắt chước hơn</dd></div><div class="kt-row"><dt>củng cố gián tiếp <span class="term-en" lang="en">(vicarious reinforcement)</span></dt><dd>thấy hình mẫu được thưởng khiến người quan sát dễ bắt chước hơn</dd></div></dl></div></div>
+<a class="ktw-more" href="#key-terms">Mở thẻ thuật ngữ đầy đủ</a>
+</div>
+<button type="button" class="ktw-toggle" id="ktToggle" aria-expanded="false" aria-controls="ktPanel" aria-label="Thuật ngữ chính" title="Thuật ngữ chính"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h10l4 4v14H5z"/><path d="M15 3v4h4"/><path d="M8.5 11h7M8.5 14.5h7M8.5 18h4"/></svg></button>
+</div>
+<button id="toTop" class="to-top" type="button" aria-label="Về đầu trang" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script src="assets/unit.js"></script>
+</body>
+</html>

@@ -78,7 +78,94 @@ var PSY_I18N = {
       'Các thụ thể ở da phản ứng: tiểu thể Meissner và Pacini với áp lực và rung, đĩa Merkel với chạm nhẹ, tiểu thể Ruffini với căng giãn. Việc thụ thể phát hiện kích thích là <b>cảm giác</b>.',
       'Thụ thể biến năng lượng cơ học thành điện thế hoạt động. Việc biến đổi này là <b>sự chuyển đổi</b>.',
       'Tín hiệu đi lên tủy sống tới hành não và đồi thị.',
-      'Vỏ não cảm giác thân thể, ở thùy đỉnh, xử lý chúng, và bạn cảm thấy cái chạm. Đó là <b>tri giác</b>.']
+      'Vỏ não cảm giác thân thể, ở thùy đỉnh, xử lý chúng, và bạn cảm thấy cái chạm. Đó là <b>tri giác</b>.'],
+    /* Unit 6 */
+    "u6.hide": "Ẩn đáp án",
+    "u6.show": "Hiện đáp án",
+    "u6.strong": "Mạnh",
+    "u6.none": "Không",
+    "u6.crs": "Độ mạnh của CR",
+    "u6.trials": "Lượt thử →",
+    "u6.ph.acq": "Thu nhận (CS + UCS)",
+    "u6.ph.ext": "Dập tắt (chỉ CS)",
+    "u6.ph.rest": "Nghỉ",
+    "u6.ph.rec": "Phục hồi tự phát",
+    "u6.trial": "{ph}: lượt thử {n}",
+    "u6.n.acq": ["Thu nhận (CS + UCS)", "Thu nhận", "TN"],
+    "u6.n.ext": ["Dập tắt (chỉ CS)", "Dập tắt", "DT"],
+    "u6.n.rec": ["Phục hồi tự phát", "Phục hồi", "PH"],
+    "u6.n.rest": ["Nghỉ", "Nghỉ", ""],
+    "u6.say.ready": "<b>Sẵn sàng.</b> Ghép âm thanh với thức ăn vài lần, rồi thử chỉ phát âm thanh, rồi cho nghỉ.",
+    "u6.say.demo": "<b>Đường cong kinh điển:</b> CR tăng lên qua các lần ghép (thu nhận), giảm dần khi chỉ có âm thanh (dập tắt), rồi quay lại một phần sau thời gian nghỉ (phục hồi tự phát) trước khi lại giảm dần.",
+    "u6.say.rest": "<b>Nghỉ.</b> Không có lượt thử nào. Pavlov cho những con chó nghỉ vài giờ sau giai đoạn dập tắt. Giờ hãy chỉ phát âm thanh và quan sát phản ứng.",
+    "u6.say.pair": "<b>Âm thanh + thức ăn:</b> mỗi lần ghép làm CR mạnh lên, lúc đầu tăng nhanh, sau đó tăng từng chút một. Đây là thu nhận.",
+    "u6.say.rec": "<b>Phục hồi tự phát:</b> sau thời gian nghỉ, chỉ riêng âm thanh đã gợi lại một phần phản ứng đã bị dập tắt. Tiếp tục chỉ phát âm thanh, phản ứng sẽ lại giảm dần.",
+    "u6.say.alone": "<b>Chỉ âm thanh:</b> không có UCS, CR yếu dần qua từng lượt thử. Đây là dập tắt.",
+    "u6.say.full": " Biểu đồ đã đầy; bấm Xóa để bắt đầu lại.",
+    "u6.g.likely": "Dễ xảy ra",
+    "u6.g.unlikely": "Khó xảy ra",
+    "u6.g.y": "Tiger chạy đến",
+    "u6.g.far": "Âm thanh rất khác",
+    "u6.g.same": "Giống hệt máy mở hộp",
+    "u6.g.x": "Mức độ giống kích thích có điều kiện →",
+    "u6.g.cs": "Máy mở hộp (CS)",
+    "u6.g.mixer": "Máy đánh trứng",
+    "u6.o.self": "Chính máy mở hộp",
+    "u6.o.vsim": "Rất giống",
+    "u6.o.sim": "Khá giống",
+    "u6.o.diff": "Rất khác",
+    "u6.l.vl": "rất có thể sẽ",
+    "u6.l.fl": "khá có thể sẽ",
+    "u6.l.ul": "ít có khả năng",
+    "u6.l.vul": "gần như không",
+    "u6.g.gen": "<b>Khái quát hóa:</b> phản ứng lan sang những âm thanh tương tự. Với âm thanh này, Tiger <b>{lik}</b> chạy đến.",
+    "u6.g.disc": "<b>Phân biệt:</b> chỉ tiếng máy mở hộp mới được theo sau bởi thức ăn, nên phản ứng thu hẹp lại vào nó. Với âm thanh này, Tiger <b>{lik}</b> chạy đến.",
+    "u6.s.fi": "Khoảng cố định",
+    "u6.s.fi.p": "Tốc độ vừa phải, có những quãng dừng đáng kể sau mỗi lần củng cố (dạng “vỏ sò”)",
+    "u6.s.fi.e": "Thuốc giảm đau mỗi giờ một liều của June",
+    "u6.s.fi.x": "Năng suất thấp nhất; dễ dập tắt nhất",
+    "u6.s.vi": "Khoảng biến đổi",
+    "u6.s.vi.p": "Tốc độ vừa phải nhưng đều đặn",
+    "u6.s.vi.e": "Kiểm tra mạng xã hội; những đợt kiểm tra bất ngờ ở nhà hàng của Manuel",
+    "u6.s.vi.x": "Có thể xảy ra nhanh khi ngừng củng cố",
+    "u6.s.fr": "Tỉ lệ cố định",
+    "u6.s.fr.p": "Tốc độ cao, có quãng dừng ngắn sau mỗi lần củng cố",
+    "u6.s.fr.e": "Làm khoán theo sản phẩm; tiền hoa hồng của Carla",
+    "u6.s.fr.x": "Có thể xảy ra nhanh khi ngừng củng cố",
+    "u6.s.vr": "Tỉ lệ biến đổi",
+    "u6.s.vr.p": "Tốc độ cao và đều đặn, hầu như không có quãng dừng",
+    "u6.s.vr.e": "Cờ bạc; máy đánh bạc của Sarah",
+    "u6.s.vr.x": "Năng suất cao nhất; khó dập tắt nhất",
+    "u6.and": " và ",
+    "u6.time": "Thời gian (phút)",
+    "u6.cum": "Số phản ứng tích lũy",
+    "u6.min": " phút",
+    "u6.v.fi": "Quãng thời gian đều nhau → khoảng cố định",
+    "u6.v.vi": "Quãng thời gian không đều → khoảng biến đổi",
+    "u6.v.fr": "Quãng phản ứng đều nhau → tỉ lệ cố định",
+    "u6.v.vr": "Quãng phản ứng không đều → tỉ lệ biến đổi",
+    "u6.rf": "Củng cố",
+    "u6.proj.i": "Chiếu lên trục thời gian, trục mà lịch khoảng đếm",
+    "u6.proj.r": "Chiếu lên trục phản ứng, trục mà lịch tỉ lệ đếm",
+    "u6.m.fi": "Củng cố sau {t} phút: luôn <b>cách nhau 5 phút</b>. Phản ứng sớm chẳng được gì, nên có một quãng dừng đáng kể sau mỗi lần củng cố.",
+    "u6.m.vi": "Củng cố sau {t} phút: các quãng <b>{g} phút</b>. Lần tiếp theo có thể đến bất cứ lúc nào, nên phản ứng vừa phải và đều đặn.",
+    "u6.m.fr": "Củng cố sau <b>mỗi {n} phản ứng</b>. Phản ứng nhanh, có quãng dừng ngắn sau mỗi lần củng cố.",
+    "u6.m.vr": "Củng cố sau các quãng <b>{g}…</b> phản ứng (trung bình khoảng {avg}). Lần thắng tiếp theo không bao giờ đoán trước được, nên phản ứng cao và đều đặn.",
+    "u6.i.pat": "Kiểu phản ứng",
+    "u6.i.ex": "Ví dụ",
+    "u6.i.ext": "Dập tắt",
+    "u6.t.session": "Buổi",
+    "u6.t.y": "Thời gian đến đích",
+    "u6.t.slow": "Chậm",
+    "u6.t.fast": "Nhanh",
+    "u6.t.rew": "Được thưởng",
+    "u6.t.rew2": "từ đầu",
+    "u6.t.food": "Thêm thức ăn vào hộp đích",
+    "u6.t.unrew2": "không thưởng",
+    "u6.t.unrewA": "Lúc đầu",
+    "u6.t.unrew": "Không được thưởng",
+    "u6.t.on": "<b>Thức ăn xuất hiện:</b> ngay khi những con chuột không được thưởng có lý do để đến đích, chúng chạy qua mê cung nhanh như những con được thưởng từ đầu. Suốt thời gian đó chúng đã học bố cục, một <b>bản đồ nhận thức</b>.",
+    "u6.t.off": "<b>Buổi 1–10:</b> không có phần thưởng, những con chuột không được thưởng hầu như không có dấu hiệu học được mê cung. Nếu chỉ xét theo hành vi, bạn có thể nghĩ chúng chẳng học được gì."
   }
 };
 function psyT(key, en, vars) {
@@ -1127,7 +1214,7 @@ function psyT(key, en, vars) {
       var on = !box.classList.contains('show');
       box.classList.toggle('show', on);
       btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-      btn.textContent = on ? 'Hide answers' : 'Show answers';
+      btn.textContent = on ? psyT('u6.hide', 'Hide answers') : psyT('u6.show', 'Show answers');
     });
   });
 
@@ -1145,13 +1232,13 @@ function psyT(key, en, vars) {
       mk('line', { x1: X0, x2: X1, y1: y, y2: y }, gGrid);
     });
     mk('path', { d: 'M' + X0 + ' ' + (Y0 - 6) + 'V' + Y1 + 'H' + X1 }, gAxes);
-    mk('text', { x: X0 - 8, y: Y0 + 4, 'text-anchor': 'end' }, gAxes, 'Strong');
-    mk('text', { x: X0 - 8, y: Y1, 'text-anchor': 'end' }, gAxes, 'None');
-    mk('text', { x: 14, y: (Y0 + Y1) / 2, transform: 'rotate(-90 14 ' + (Y0 + Y1) / 2 + ')', 'text-anchor': 'middle' }, gAxes, 'Strength of CR');
-    mk('text', { x: X1, y: Y1 + 22, 'text-anchor': 'end' }, gAxes, 'Trials →');
+    mk('text', { x: X0 - 8, y: Y0 + 4, 'text-anchor': 'end' }, gAxes, psyT('u6.strong', 'Strong'));
+    mk('text', { x: X0 - 8, y: Y1, 'text-anchor': 'end' }, gAxes, psyT('u6.none', 'None'));
+    mk('text', { x: 14, y: (Y0 + Y1) / 2, transform: 'rotate(-90 14 ' + (Y0 + Y1) / 2 + ')', 'text-anchor': 'middle' }, gAxes, psyT('u6.crs', 'Strength of CR'));
+    mk('text', { x: X1, y: Y1 + 22, 'text-anchor': 'end' }, gAxes, psyT('u6.trials', 'Trials →'));
 
     var ev, V, peak, used, last;
-    var PH = { acq: 'Acquisition (CS + UCS)', ext: 'Extinction (CS alone)', rest: 'Pause', rec: 'Spontaneous recovery' };
+    var PH = { acq: psyT('u6.ph.acq', 'Acquisition (CS + UCS)'), ext: psyT('u6.ph.ext', 'Extinction (CS alone)'), rest: psyT('u6.ph.rest', 'Pause'), rec: psyT('u6.ph.rec', 'Spontaneous recovery') };
     function reset() { ev = []; V = 0; peak = 0; used = 0; last = null; }
     function add(type) {
       if (type === 'rest') {
@@ -1181,11 +1268,11 @@ function psyT(key, en, vars) {
         } else {
           var hh = Math.max(1.5, e.h * (Y1 - Y0));
           var rc = mk('rect', { x: x + w * .14, y: Y1 - hh, width: w * .72, height: hh, rx: 2, 'class': 'ph-' + e.ph + (fresh && i === ev.length - 1 ? ' ph-new' : '') }, gBars);
-          mk('title', {}, rc, PH[e.ph] + ': trial ' + (i + 1));
+          mk('title', {}, rc, psyT('u6.trial', '{ph}: trial {n}', { ph: PH[e.ph], n: i + 1 }));
           x += w; r.w += w;
         }
       });
-      var NAMES = { acq: ['Acquisition (CS + UCS)', 'Acquisition', 'Acq.'], ext: ['Extinction (CS alone)', 'Extinction', 'Ext.'], rec: ['Spontaneous recovery', 'Recovery', 'Rec.'], rest: ['Pause', 'Rest', ''] };
+      var NAMES = { acq: psyT('u6.n.acq', ['Acquisition (CS + UCS)', 'Acquisition', 'Acq.']), ext: psyT('u6.n.ext', ['Extinction (CS alone)', 'Extinction', 'Ext.']), rec: psyT('u6.n.rec', ['Spontaneous recovery', 'Recovery', 'Rec.']), rest: psyT('u6.n.rest', ['Pause', 'Rest', '']) };
       runs.forEach(function (r) {
         var opts = NAMES[r.rec ? 'rec' : r.cls], name = '';
         for (var i = 0; i < opts.length; i++) { if (opts[i].length * 6.4 <= r.w) { name = opts[i]; break; } }
@@ -1200,13 +1287,13 @@ function psyT(key, en, vars) {
     }
     function say(type) {
       var e = ev[ev.length - 1], msg;
-      if (!ev.length) msg = '<b>Ready.</b> Pair the tone with food a few times, then try the tone alone, then rest.';
-      else if (type === 'demo') msg = '<b>The classic curve:</b> the CR rises with pairings (acquisition), fades when the tone comes alone (extinction), then partly returns after a pause (spontaneous recovery) before fading again.';
-      else if (type === 'rest') msg = '<b>Pause.</b> No trials. Pavlov rested his dogs for a couple of hours after extinction. Now present the tone alone and watch the response.';
-      else if (type === 'pair') msg = '<b>Tone + food:</b> each pairing strengthens the CR, quickly at first, then by smaller steps. This is acquisition.';
-      else if (e.ph === 'rec') msg = '<b>Spontaneous recovery:</b> after the pause the tone alone brings back part of the extinguished response. Keep presenting it alone and it fades again.';
-      else msg = '<b>Tone alone:</b> without the UCS the CR weakens trial by trial. This is extinction.';
-      if (used + 1 > UNITS && type !== 'demo') msg += ' The chart is full; press Clear to start again.';
+      if (!ev.length) msg = psyT('u6.say.ready', '<b>Ready.</b> Pair the tone with food a few times, then try the tone alone, then rest.');
+      else if (type === 'demo') msg = psyT('u6.say.demo', '<b>The classic curve:</b> the CR rises with pairings (acquisition), fades when the tone comes alone (extinction), then partly returns after a pause (spontaneous recovery) before fading again.');
+      else if (type === 'rest') msg = psyT('u6.say.rest', '<b>Pause.</b> No trials. Pavlov rested his dogs for a couple of hours after extinction. Now present the tone alone and watch the response.');
+      else if (type === 'pair') msg = psyT('u6.say.pair', '<b>Tone + food:</b> each pairing strengthens the CR, quickly at first, then by smaller steps. This is acquisition.');
+      else if (e.ph === 'rec') msg = psyT('u6.say.rec', '<b>Spontaneous recovery:</b> after the pause the tone alone brings back part of the extinguished response. Keep presenting it alone and it fades again.');
+      else msg = psyT('u6.say.alone', '<b>Tone alone:</b> without the UCS the CR weakens trial by trial. This is extinction.');
+      if (used + 1 > UNITS && type !== 'demo') msg += psyT('u6.say.full', ' The chart is full; press Clear to start again.');
       read.innerHTML = msg;
     }
     function demo() {
@@ -1238,13 +1325,13 @@ function psyT(key, en, vars) {
     function sy(v) { return Y1 - v * (Y1 - Y0); }
     function f(s) { var sd = mode === 'gen' ? 34 : 7; var d = 100 - s; return Math.exp(-(d * d) / (2 * sd * sd)); }
     mk('path', { d: 'M' + X0 + ' ' + (Y0 - 8) + 'V' + Y1 + 'H' + (X1 + 10) }, axes);
-    mk('text', { x: X0 - 8, y: Y0 + 4, 'text-anchor': 'end' }, axes, 'Likely');
-    mk('text', { x: X0 - 8, y: Y1, 'text-anchor': 'end' }, axes, 'Unlikely');
-    mk('text', { x: 16, y: (Y0 + Y1) / 2, transform: 'rotate(-90 16 ' + (Y0 + Y1) / 2 + ')', 'text-anchor': 'middle' }, axes, 'Tiger comes running');
-    mk('text', { x: X0, y: Y1 + 20 }, axes, 'Very different sound');
-    mk('text', { x: X1, y: Y1 + 20, 'text-anchor': 'end' }, axes, 'Identical to the can opener');
-    mk('text', { x: (X0 + X1) / 2, y: Y1 + 38, 'text-anchor': 'middle' }, axes, 'Similarity to the conditioned stimulus →');
-    [[100, 'Can opener (CS)'], [78, 'Electric mixer']].forEach(function (m) {
+    mk('text', { x: X0 - 8, y: Y0 + 4, 'text-anchor': 'end' }, axes, psyT('u6.g.likely', 'Likely'));
+    mk('text', { x: X0 - 8, y: Y1, 'text-anchor': 'end' }, axes, psyT('u6.g.unlikely', 'Unlikely'));
+    mk('text', { x: 16, y: (Y0 + Y1) / 2, transform: 'rotate(-90 16 ' + (Y0 + Y1) / 2 + ')', 'text-anchor': 'middle' }, axes, psyT('u6.g.y', 'Tiger comes running'));
+    mk('text', { x: X0, y: Y1 + 20 }, axes, psyT('u6.g.far', 'Very different sound'));
+    mk('text', { x: X1, y: Y1 + 20, 'text-anchor': 'end' }, axes, psyT('u6.g.same', 'Identical to the can opener'));
+    mk('text', { x: (X0 + X1) / 2, y: Y1 + 38, 'text-anchor': 'middle' }, axes, psyT('u6.g.x', 'Similarity to the conditioned stimulus →'));
+    [[100, psyT('u6.g.cs', 'Can opener (CS)')], [78, psyT('u6.g.mixer', 'Electric mixer')]].forEach(function (m) {
       mk('line', { x1: sx(m[0]), x2: sx(m[0]), y1: Y0 - 6, y2: Y1 }, marks);
       mk('text', { x: sx(m[0]) - 4, y: Y0 - 10, 'text-anchor': 'end' }, marks, m[1]);
     });
@@ -1256,11 +1343,11 @@ function psyT(key, en, vars) {
       var s = +input.value, v = f(s) * .92, px = sx(s), py = sy(v);
       probeL.setAttribute('x1', px); probeL.setAttribute('x2', px); probeL.setAttribute('y1', Y1); probeL.setAttribute('y2', py);
       probeC.setAttribute('cx', px); probeC.setAttribute('cy', py);
-      out.textContent = s >= 97 ? 'The can opener itself' : s >= 65 ? 'Very similar' : s >= 35 ? 'Somewhat similar' : 'Very different';
-      var lik = v > .7 ? 'very likely' : v > .4 ? 'fairly likely' : v > .12 ? 'unlikely' : 'very unlikely';
+      out.textContent = s >= 97 ? psyT('u6.o.self', 'The can opener itself') : s >= 65 ? psyT('u6.o.vsim', 'Very similar') : s >= 35 ? psyT('u6.o.sim', 'Somewhat similar') : psyT('u6.o.diff', 'Very different');
+      var lik = v > .7 ? psyT('u6.l.vl', 'very likely') : v > .4 ? psyT('u6.l.fl', 'fairly likely') : v > .12 ? psyT('u6.l.ul', 'unlikely') : psyT('u6.l.vul', 'very unlikely');
       read.innerHTML = (mode === 'gen'
-        ? '<b>Generalization:</b> the response spreads to similar sounds. For this sound, coming running is <b>' + lik + '</b>.'
-        : '<b>Discrimination:</b> only the can opener is followed by food, so the response narrows to it. For this sound, coming running is <b>' + lik + '</b>.');
+        ? psyT('u6.g.gen', '<b>Generalization:</b> the response spreads to similar sounds. For this sound, coming running is <b>{lik}</b>.', { lik: lik })
+        : psyT('u6.g.disc', '<b>Discrimination:</b> only the can opener is followed by food, so the response narrows to it. For this sound, coming running is <b>{lik}</b>.', { lik: lik }));
     }
     btns.forEach(function (b) {
       b.addEventListener('click', function () { mode = b.getAttribute('data-g'); box.setAttribute('data-mode', mode); setPressed(btns, 'data-g', mode); paint(); });
@@ -1277,10 +1364,10 @@ function psyT(key, en, vars) {
     var btns = $$('.sched-pick button', box);
     var T = 24, X0 = 104, X1 = 560, Y0 = 62, Y1 = 286;
     var INFO = {
-      fi: ['Fixed interval', 'interval', true, 'Moderate rate, significant pauses after each reinforcement (a “scallop”)', 'June’s hourly pain relief', 'Least productive; easiest to extinguish'],
-      vi: ['Variable interval', 'interval', false, 'Moderate yet steady rate', 'Checking social media; Manuel’s surprise inspections', 'May come quickly once reinforcement stops'],
-      fr: ['Fixed ratio', 'ratio', true, 'High rate, with a short pause after reinforcement', 'Piecework; Carla’s commission', 'May come quickly once reinforcement stops'],
-      vr: ['Variable ratio', 'ratio', false, 'High and steady rate, little if any pause', 'Gambling; Sarah’s slot machine', 'Most productive; most resistant to extinction']
+      fi: [psyT('u6.s.fi', 'Fixed interval'), 'interval', true, psyT('u6.s.fi.p', 'Moderate rate, significant pauses after each reinforcement (a “scallop”)'), psyT('u6.s.fi.e', 'June’s hourly pain relief'), psyT('u6.s.fi.x', 'Least productive; easiest to extinguish')],
+      vi: [psyT('u6.s.vi', 'Variable interval'), 'interval', false, psyT('u6.s.vi.p', 'Moderate yet steady rate'), psyT('u6.s.vi.e', 'Checking social media; Manuel’s surprise inspections'), psyT('u6.s.vi.x', 'May come quickly once reinforcement stops')],
+      fr: [psyT('u6.s.fr', 'Fixed ratio'), 'ratio', true, psyT('u6.s.fr.p', 'High rate, with a short pause after reinforcement'), psyT('u6.s.fr.e', 'Piecework; Carla’s commission'), psyT('u6.s.fr.x', 'May come quickly once reinforcement stops')],
+      vr: [psyT('u6.s.vr', 'Variable ratio'), 'ratio', false, psyT('u6.s.vr.p', 'High and steady rate, little if any pause'), psyT('u6.s.vr.e', 'Gambling; Sarah’s slot machine'), psyT('u6.s.vr.x', 'Most productive; most resistant to extinction')]
     };
     /* each curve: pts = [minutes, cumulative responses]; rf = reinforcement points */
     function build() {
@@ -1309,7 +1396,7 @@ function psyT(key, en, vars) {
     function px(t) { return X0 + t / T * (X1 - X0); }
     function py(v) { return Y1 - v / YMAX * (Y1 - Y0); }
     function r1(v) { return Math.round(v); }
-    function list(a) { return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; }
+    function list(a) { return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + psyT('u6.and', ' and ') + a[a.length - 1]; }
 
     function draw(k) {
       clear(plot);
@@ -1324,9 +1411,9 @@ function psyT(key, en, vars) {
         mk('text', { x: px(m), y: tickY, 'text-anchor': 'middle' }, plot, String(m));
       });
       if (interval) [50, 100, 150, 200].forEach(function (v) { if (v < YMAX) mk('text', { x: X0 - 6, y: py(v) + 4, 'text-anchor': 'end' }, plot, String(v)); });
-      mk('text', { x: (X0 + X1) / 2, y: tickY + 20, 'text-anchor': 'middle', 'class': 'ax-t' + (interval ? ' def' : '') }, plot, 'Time (minutes)');
+      mk('text', { x: (X0 + X1) / 2, y: tickY + 20, 'text-anchor': 'middle', 'class': 'ax-t' + (interval ? ' def' : '') }, plot, psyT('u6.time', 'Time (minutes)'));
       var ty = (Y0 + Y1) / 2;
-      mk('text', { x: 16, y: ty, transform: 'rotate(-90 16 ' + ty + ')', 'text-anchor': 'middle', 'class': 'ax-t' + (interval ? '' : ' def') }, plot, 'Cumulative responses');
+      mk('text', { x: 16, y: ty, transform: 'rotate(-90 16 ' + ty + ')', 'text-anchor': 'middle', 'class': 'ax-t' + (interval ? '' : ' def') }, plot, psyT('u6.cum', 'Cumulative responses'));
 
       /* projections and the gap ruler on the counted axis */
       var gaps = [], prev = 0;
@@ -1336,7 +1423,7 @@ function psyT(key, en, vars) {
           mk('line', { x1: x, x2: x, y1: y, y2: Y1 + 6, 'class': 'proj' }, plot);
           var g = p[0] - prev, x0 = px(prev);
           mk('rect', { x: x0, y: Y1 + 6, width: x - x0, height: 16, 'class': 'seg ' + (i % 2 ? 'b' : 'a') }, plot);
-          mk('text', { x: (x0 + x) / 2, y: Y1 + 18, 'text-anchor': 'middle', 'class': 'seg-l' }, plot, r1(g) + (x - x0 > 60 ? ' min' : ''));
+          mk('text', { x: (x0 + x) / 2, y: Y1 + 18, 'text-anchor': 'middle', 'class': 'seg-l' }, plot, r1(g) + (x - x0 > 60 ? psyT('u6.min', ' min') : ''));
           gaps.push(r1(g)); prev = p[0];
         } else {
           mk('line', { x1: X0 - 18, x2: x, y1: y, y2: y, 'class': 'proj' }, plot);
@@ -1355,21 +1442,22 @@ function psyT(key, en, vars) {
 
       /* legend and verdict, top left of the plot */
       var lx = X0 - 16;
-      mk('text', { x: lx, y: 20, 'class': 'verdict' }, plot, (fixed ? 'Equal' : 'Uneven') + ' gaps in ' + (interval ? 'time' : 'responses') + ' → ' + (fixed ? 'fixed' : 'variable') + ' ' + (interval ? 'interval' : 'ratio'));
+      mk('text', { x: lx, y: 20, 'class': 'verdict' }, plot, psyT('u6.v.' + k, (fixed ? 'Equal' : 'Uneven') + ' gaps in ' + (interval ? 'time' : 'responses') + ' → ' + (fixed ? 'fixed' : 'variable') + ' ' + (interval ? 'interval' : 'ratio')));
       mk('circle', { cx: lx + 5, cy: 38, r: 5, 'class': 'rf' }, plot);
-      mk('text', { x: lx + 15, y: 42, 'class': 'lg' }, plot, 'Reinforcement');
+      mk('text', { x: lx + 15, y: 42, 'class': 'lg' }, plot, psyT('u6.rf', 'Reinforcement'));
       mk('line', { x1: lx + 118, x2: lx + 142, y1: 38, y2: 38, 'class': 'proj' }, plot);
-      mk('text', { x: lx + 148, y: 42, 'class': 'lg' }, plot, 'Projected onto the ' + (interval ? 'time' : 'response') + ' axis, the one ' + (interval ? 'interval' : 'ratio') + ' schedules count');
+      mk('text', { x: lx + 148, y: 42, 'class': 'lg' }, plot, interval ? psyT('u6.proj.i', 'Projected onto the time axis, the one interval schedules count') : psyT('u6.proj.r', 'Projected onto the response axis, the one ratio schedules count'));
 
       /* read-out */
       var unit = interval ? 'minutes' : 'responses', msg;
-      if (k === 'fi') msg = 'Reinforcement after ' + list(c.rf.map(function (p) { return r1(p[0]); })) + ' minutes: always <b>5 minutes apart</b>. Responding early earns nothing, so there is a significant pause after each reinforcement.';
-      else if (k === 'vi') msg = 'Reinforcement after ' + list(c.rf.map(function (p) { return r1(p[0]); })) + ' minutes: gaps of <b>' + list(gaps) + ' minutes</b>. The next one could come at any time, so responding stays moderate and steady.';
-      else if (k === 'fr') msg = 'Reinforcement after <b>every ' + gaps[0] + ' responses</b>. Responding is fast, with a short pause after each reinforcement.';
+      var times = list(c.rf.map(function (p) { return r1(p[0]); }));
+      if (k === 'fi') msg = psyT('u6.m.fi', 'Reinforcement after {t} minutes: always <b>5 minutes apart</b>. Responding early earns nothing, so there is a significant pause after each reinforcement.', { t: times });
+      else if (k === 'vi') msg = psyT('u6.m.vi', 'Reinforcement after {t} minutes: gaps of <b>{g} minutes</b>. The next one could come at any time, so responding stays moderate and steady.', { t: times, g: list(gaps) });
+      else if (k === 'fr') msg = psyT('u6.m.fr', 'Reinforcement after <b>every {n} responses</b>. Responding is fast, with a short pause after each reinforcement.', { n: gaps[0] });
       else { var avg = Math.round(gaps.reduce(function (a, b) { return a + b; }, 0) / gaps.length);
-        msg = 'Reinforcement after gaps of <b>' + gaps.slice(0, 6).join(', ') + '…</b> responses (about ' + avg + ' on average). The next win is never predictable, so responding stays high and steady.'; }
+        msg = psyT('u6.m.vr', 'Reinforcement after gaps of <b>{g}…</b> responses (about {avg} on average). The next win is never predictable, so responding stays high and steady.', { g: gaps.slice(0, 6).join(', '), avg: avg }); }
       read.innerHTML = '<b>' + I[0] + ':</b> ' + msg;
-      info.innerHTML = '<div><small>Response pattern</small><span>' + I[3] + '</span></div><div><small>Example</small><span>' + I[4] + '</span></div><div><small>Extinction</small><span>' + I[5] + '</span></div>';
+      info.innerHTML = '<div><small>' + psyT('u6.i.pat', 'Response pattern') + '</small><span>' + I[3] + '</span></div><div><small>' + psyT('u6.i.ex', 'Example') + '</small><span>' + I[4] + '</span></div><div><small>' + psyT('u6.i.ext', 'Extinction') + '</small><span>' + I[5] + '</span></div>';
     }
     function pick(k) { box.setAttribute('data-s', k); setPressed(btns, 'data-s', k); draw(k); }
     btns.forEach(function (b) { b.addEventListener('click', function () { pick(b.getAttribute('data-s')); }); });
@@ -1387,10 +1475,10 @@ function psyT(key, en, vars) {
     function unrew(s) { if (s <= 10) return 100 - 2.4 * (s - 1); if (s === 11) return 52; return rew(s) + 1; }
     mk('path', { d: 'M' + X0 + ' ' + (Y0 - 6) + 'V' + Y1 + 'H' + (X1 + 6) }, axes);
     for (var s = 1; s <= N; s += 2) { mk('text', { x: px(s), y: Y1 + 18, 'text-anchor': 'middle' }, axes, String(s)); }
-    mk('text', { x: (X0 + X1) / 2, y: Y1 + 38, 'text-anchor': 'middle' }, axes, 'Session');
-    mk('text', { x: 18, y: (Y0 + Y1) / 2, transform: 'rotate(-90 18 ' + (Y0 + Y1) / 2 + ')', 'text-anchor': 'middle' }, axes, 'Time to reach the goal');
-    mk('text', { x: X0 - 8, y: Y0 + 6, 'text-anchor': 'end' }, axes, 'Slow');
-    mk('text', { x: X0 - 8, y: Y1, 'text-anchor': 'end' }, axes, 'Fast');
+    mk('text', { x: (X0 + X1) / 2, y: Y1 + 38, 'text-anchor': 'middle' }, axes, psyT('u6.t.session', 'Session'));
+    mk('text', { x: 18, y: (Y0 + Y1) / 2, transform: 'rotate(-90 18 ' + (Y0 + Y1) / 2 + ')', 'text-anchor': 'middle' }, axes, psyT('u6.t.y', 'Time to reach the goal'));
+    mk('text', { x: X0 - 8, y: Y0 + 6, 'text-anchor': 'end' }, axes, psyT('u6.t.slow', 'Slow'));
+    mk('text', { x: X0 - 8, y: Y1, 'text-anchor': 'end' }, axes, psyT('u6.t.fast', 'Fast'));
     function series(fn, from, to, cls) {
       var d = '', g = mk('g', {}, lines);
       for (var s = from; s <= to; s++) d += (s === from ? 'M' : 'L') + px(s).toFixed(1) + ' ' + py(fn(s)).toFixed(1);
@@ -1402,18 +1490,18 @@ function psyT(key, en, vars) {
       clear(lines);
       series(rew, 1, N, 'rew');
       series(unrew, 1, food ? N : 10, 'unrew');
-      mk('text', { x: X1 + 10, y: py(rew(N)) - 4, 'class': 'lbl rew' }, lines, 'Rewarded');
-      mk('text', { x: X1 + 10, y: py(rew(N)) + 12, 'class': 'lbl rew' }, lines, 'from the start');
+      mk('text', { x: X1 + 10, y: py(rew(N)) - 4, 'class': 'lbl rew' }, lines, psyT('u6.t.rew', 'Rewarded'));
+      mk('text', { x: X1 + 10, y: py(rew(N)) + 12, 'class': 'lbl rew' }, lines, psyT('u6.t.rew2', 'from the start'));
       if (food) {
         var fx = (px(10) + px(11)) / 2, g = mk('g', { 'class': 'food' }, lines);
         mk('line', { x1: fx, x2: fx, y1: Y0 - 4, y2: Y1 }, g);
-        mk('text', { x: fx + 6, y: Y0 + 4 }, g, 'Food added to the goal box');
-        mk('text', { x: X1 + 10, y: py(unrew(N)) + 30, 'class': 'lbl unrew' }, lines, 'Unrewarded');
-        mk('text', { x: X1 + 10, y: py(unrew(N)) + 46, 'class': 'lbl unrew' }, lines, 'at first');
-        read.innerHTML = '<b>Food appears:</b> the moment the unrewarded rats have a reason to reach the goal, they run the maze as fast as the rats rewarded all along. They had been learning the layout, a <b>cognitive map</b>, the whole time.';
+        mk('text', { x: fx + 6, y: Y0 + 4 }, g, psyT('u6.t.food', 'Food added to the goal box'));
+        mk('text', { x: X1 + 10, y: py(unrew(N)) + 30, 'class': 'lbl unrew' }, lines, psyT('u6.t.unrewA', 'Unrewarded'));
+        mk('text', { x: X1 + 10, y: py(unrew(N)) + 46, 'class': 'lbl unrew' }, lines, psyT('u6.t.unrew2', 'at first'));
+        read.innerHTML = psyT('u6.t.on', '<b>Food appears:</b> the moment the unrewarded rats have a reason to reach the goal, they run the maze as fast as the rats rewarded all along. They had been learning the layout, a <b>cognitive map</b>, the whole time.');
       } else {
-        mk('text', { x: px(10) + 8, y: py(unrew(10)) + 4, 'class': 'lbl unrew' }, lines, 'Unrewarded');
-        read.innerHTML = '<b>Sessions 1–10:</b> without a reward, the unrewarded rats show little sign of learning the maze. Judged by behavior alone, you might think they learned nothing.';
+        mk('text', { x: px(10) + 8, y: py(unrew(10)) + 4, 'class': 'lbl unrew' }, lines, psyT('u6.t.unrew', 'Unrewarded'));
+        read.innerHTML = psyT('u6.t.off', '<b>Sessions 1–10:</b> without a reward, the unrewarded rats show little sign of learning the maze. Judged by behavior alone, you might think they learned nothing.');
       }
     }
     function set(v) { box.setAttribute('data-food', v); setPressed(btns, 'data-food', v); draw(v === 'on'); }
