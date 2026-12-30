@@ -165,7 +165,29 @@ var PSY_I18N = {
     "u6.t.unrewA": "Lúc đầu",
     "u6.t.unrew": "Không được thưởng",
     "u6.t.on": "<b>Thức ăn xuất hiện:</b> ngay khi những con chuột không được thưởng có lý do để đến đích, chúng chạy qua mê cung nhanh như những con được thưởng từ đầu. Suốt thời gian đó chúng đã học bố cục, một <b>bản đồ nhận thức</b>.",
-    "u6.t.off": "<b>Buổi 1–10:</b> không có phần thưởng, những con chuột không được thưởng hầu như không có dấu hiệu học được mê cung. Nếu chỉ xét theo hành vi, bạn có thể nghĩ chúng chẳng học được gì."
+    "u6.t.off": "<b>Buổi 1–10:</b> không có phần thưởng, những con chuột không được thưởng hầu như không có dấu hiệu học được mê cung. Nếu chỉ xét theo hành vi, bạn có thể nghĩ chúng chẳng học được gì.",
+    /* Unit 7 */
+    "u7.clock24": "1",
+    "u7.none": "không có",
+    "u7.min": "{b} phút",
+    "u7.leave0": "Đi mà không có thời gian dự phòng: chỉ cần kẹt xe trên I-95 là bạn sẽ đến muộn.",
+    "u7.leave": "Đi sớm hơn {b} phút để bù cho kẹt xe quanh Washington, D.C.",
+    "u7.timer": "Thời gian: <b>{t}</b>",
+    "u7.solvedIn": "<b>Đã giải xong trong {t}.</b>",
+    "u7.solved": "<b>Đã giải xong.</b>",
+    "u7.solvedTail": " Mỗi hàng, mỗi cột và mỗi ô đều có tổng bằng 10.",
+    "u7.wrong": "<b>{w} ô sai</b>, {e} ô còn trống. Mỗi chữ số từ 1 đến 4 xuất hiện đúng một lần trong mỗi hàng, mỗi cột và mỗi ô in đậm.",
+    "u7.shown": "Đã hiện lời giải (Hình 7.11 của OpenStax).",
+    "u7.timerStart": "Đồng hồ bắt đầu chạy khi bạn điền chữ số đầu tiên.",
+    "u7.avgRange": "Khoảng trung bình 85–115 · khoảng 68%",
+    "u7.mean": "trung bình",
+    "u7.sd": "ĐLC",
+    "u7.b1": "Thấp hơn trung bình hơn hai độ lệch chuẩn. IQ khoảng 70 trở xuống là một trong ba tiêu chí của <strong>khuyết tật trí tuệ</strong>, cùng với suy giảm đáng kể về chức năng thích ứng và khởi phát trước 18 tuổi. Chỉ khoảng 2,2% số người có điểm dưới 70.",
+    "u7.b2": "Thấp hơn trung bình từ một đến hai độ lệch chuẩn: dưới khoảng trung bình.",
+    "u7.b3": "Trong phạm vi một độ lệch chuẩn quanh trung bình: <strong>khoảng trung bình</strong>, nơi khoảng 68% số người đạt điểm.",
+    "u7.b4": "Cao hơn trung bình từ một đến hai độ lệch chuẩn: trên khoảng trung bình.",
+    "u7.b5": "Cao hơn trung bình từ hai độ lệch chuẩn trở lên: nhóm <strong>vượt trội</strong> (khoảng 2% số người). Nhà trường có thể dùng mốc 130 trở lên để xếp học sinh vào diện năng khiếu, và Mensa nhận những người thuộc nhóm 2% cao nhất.",
+    "u7.sentence": "Con chó chạy về nhà rất nhanh."
   }
 };
 function psyT(key, en, vars) {
@@ -1531,16 +1553,17 @@ function psyT(key, en, vars) {
     var ARRIVE = 15 * 60 + 30, DRIVE = 150;
     function fmt(m) {
       var h = Math.floor(m / 60), mm = m % 60, ap = h >= 12 ? 'PM' : 'AM';
+      if (psyT('u7.clock24', '')) return h + ':' + (mm < 10 ? '0' : '') + mm;
       h = h % 12 || 12;
       return h + ':' + (mm < 10 ? '0' : '') + mm + ' ' + ap;
     }
     function draw() {
       var b = +slider.value;
-      out.textContent = b === 0 ? 'none' : b + ' min';
+      out.textContent = b === 0 ? psyT('u7.none', 'none') : psyT('u7.min', '{b} min', { b: b });
       var road = ARRIVE - DRIVE;
       tRoad.textContent = fmt(road);
       tLeave.textContent = fmt(road - b);
-      sayLeave.textContent = b === 0 ? 'Leave with no room for traffic: any backup on I-95 makes you late.' : 'Leave ' + b + ' minutes early to absorb traffic around Washington, D.C.';
+      sayLeave.textContent = b === 0 ? psyT('u7.leave0', 'Leave with no room for traffic: any backup on I-95 makes you late.') : psyT('u7.leave', 'Leave {b} minutes early to absorb traffic around Washington, D.C.', { b: b });
     }
     slider.addEventListener('input', draw);
     draw();
@@ -1560,7 +1583,7 @@ function psyT(key, en, vars) {
       inp.addEventListener('input', function () {
         inp.value = inp.value.replace(/[^1-4]/g, '').slice(-1);
         inp.classList.remove('bad', 'ok');
-        if (!t0) { t0 = Date.now(); timer = setInterval(function () { msg.innerHTML = 'Timer: <b>' + clock() + '</b>'; }, 1000); }
+        if (!t0) { t0 = Date.now(); timer = setInterval(function () { msg.innerHTML = psyT('u7.timer', 'Timer: <b>{t}</b>', { t: clock() }); }, 1000); }
         var done = inputs.every(function (x) { return x.value; });
         if (done) check(true);
       });
@@ -1573,19 +1596,19 @@ function psyT(key, en, vars) {
         if (!x.value) { empty++; return; }
         if (x.value === want) x.classList.add('ok'); else { x.classList.add('bad'); wrong++; }
       });
-      if (!wrong && !empty) { clearInterval(timer); msg.innerHTML = '<b>Solved' + (t0 ? ' in ' + clock() : '') + '.</b> Every row, column and box sums to 10.'; }
-      else if (!auto || wrong) msg.innerHTML = '<b>' + wrong + ' wrong</b>, ' + empty + ' still empty. Each digit 1–4 appears once per row, column and bold box.';
+      if (!wrong && !empty) { clearInterval(timer); msg.innerHTML = (t0 ? psyT('u7.solvedIn', '<b>Solved in {t}.</b>', { t: clock() }) : psyT('u7.solved', '<b>Solved.</b>')) + psyT('u7.solvedTail', ' Every row, column and box sums to 10.'); }
+      else if (!auto || wrong) msg.innerHTML = psyT('u7.wrong', '<b>{w} wrong</b>, {e} still empty. Each digit 1–4 appears once per row, column and bold box.', { w: wrong, e: empty });
     }
     $('.sud-check', box).addEventListener('click', function () { check(false); });
     $('.sud-show', box).addEventListener('click', function () {
       clearInterval(timer);
       inputs.forEach(function (x) { x.value = sol.charAt(+x.getAttribute('data-i')); x.classList.remove('bad'); x.classList.add('ok'); });
-      msg.innerHTML = 'Solution shown (OpenStax Figure 7.11).';
+      msg.innerHTML = psyT('u7.shown', 'Solution shown (OpenStax Figure 7.11).');
     });
     $('.sud-reset', box).addEventListener('click', function () {
       clearInterval(timer); t0 = null;
       inputs.forEach(function (x) { x.value = ''; x.classList.remove('bad', 'ok'); });
-      msg.textContent = 'The timer starts with your first digit.';
+      msg.textContent = psyT('u7.timerStart', 'The timer starts with your first digit.');
     });
   });
 
@@ -1618,7 +1641,7 @@ function psyT(key, en, vars) {
     function Y(v) { return BASE - pdf(v) * (BASE - TOP); }
     var gBand = mk('g', {}, svg), gArea = mk('g', {}, svg), gCurve = mk('g', {}, svg), gAx = mk('g', {}, svg), gMark = mk('g', {}, svg);
     mk('rect', { x: X(85), y: TOP - 14, width: X(115) - X(85), height: BASE - TOP + 14, 'class': 'band' }, gBand);
-    mk('text', { x: X(100), y: TOP - 20, 'text-anchor': 'middle', 'class': 'blab' }, gBand, 'Average range 85–115 · about 68%');
+    mk('text', { x: X(100), y: TOP - 20, 'text-anchor': 'middle', 'class': 'blab' }, gBand, psyT('u7.avgRange', 'Average range 85–115 · about 68%'));
     var d = '';
     for (var v = LO; v <= HI; v += 1) d += (v === LO ? 'M' : 'L') + X(v).toFixed(1) + ' ' + Y(v).toFixed(1);
     mk('path', { d: d, 'class': 'curve' }, gCurve);
@@ -1627,18 +1650,18 @@ function psyT(key, en, vars) {
       mk('line', { x1: X(v), x2: X(v), y1: BASE, y2: BASE + 6, 'class': 'tick' }, gAx);
       mk('text', { x: X(v), y: BASE + 22, 'text-anchor': 'middle', 'class': 'tlab' }, gAx, v);
       var sd = (v - 100) / 15;
-      mk('text', { x: X(v), y: BASE + 38, 'text-anchor': 'middle', 'class': 'tlab' }, gAx, sd === 0 ? 'mean' : (sd > 0 ? '+' : '−') + Math.abs(sd) + ' SD');
+      mk('text', { x: X(v), y: BASE + 38, 'text-anchor': 'middle', 'class': 'tlab' }, gAx, sd === 0 ? psyT('u7.mean', 'mean') : (sd > 0 ? '+' : '−') + Math.abs(sd) + ' ' + psyT('u7.sd', 'SD'));
     });
     var area = mk('path', { 'class': 'area' }, gArea);
     var line = mk('line', { y2: BASE, 'class': 'mark' }, gMark);
     var dot = mk('circle', { r: 5, 'class': 'mdot' }, gMark);
     var rScore = $('.r-score', box), rSd = $('.r-sd', box), rPct = $('.r-pct', box), say = $('.u7-bell-say', box), out = $('.score-out', box);
     function band(v) {
-      if (v < 70) return 'More than two standard deviations below the mean. An IQ around 70 or below is one of the three criteria for an <strong>intellectual disability</strong>, together with major deficits in adaptive functioning and onset before age 18. Only about 2.2% of people score below 70.';
-      if (v < 85) return 'Between one and two standard deviations below the mean: below the average range.';
-      if (v <= 115) return 'Within one standard deviation of the mean: the <strong>average range</strong>, where about 68% of people score.';
-      if (v < 130) return 'Between one and two standard deviations above the mean: above the average range.';
-      return 'Two or more standard deviations above the mean: the <strong>superior</strong> range (about 2% of people). Schools may use 130 or higher to classify a student as gifted, and Mensa admits people in the top 2%.';
+      if (v < 70) return psyT('u7.b1', 'More than two standard deviations below the mean. An IQ around 70 or below is one of the three criteria for an <strong>intellectual disability</strong>, together with major deficits in adaptive functioning and onset before age 18. Only about 2.2% of people score below 70.');
+      if (v < 85) return psyT('u7.b2', 'Between one and two standard deviations below the mean: below the average range.');
+      if (v <= 115) return psyT('u7.b3', 'Within one standard deviation of the mean: the <strong>average range</strong>, where about 68% of people score.');
+      if (v < 130) return psyT('u7.b4', 'Between one and two standard deviations above the mean: above the average range.');
+      return psyT('u7.b5', 'Two or more standard deviations above the mean: the <strong>superior</strong> range (about 2% of people). Schools may use 130 or higher to classify a student as gifted, and Mensa admits people in the top 2%.');
     }
     function draw() {
       var s = +slider.value;
@@ -1684,8 +1707,8 @@ function psyT(key, en, vars) {
       w.setAttribute('aria-label', V[i].map(function (L) { return L[0]; }).join(''));
     }
     var btn = $('.btn', box);
-    function stop() { clearInterval(timer); timer = null; btn.textContent = 'Play'; }
-    function play() { stop(); timer = setInterval(function () { i = (i + 1) % V.length; paint(); }, 1400); btn.textContent = 'Pause'; }
+    function stop() { clearInterval(timer); timer = null; btn.textContent = psyT('ch.play', 'Play'); }
+    function play() { stop(); timer = setInterval(function () { i = (i + 1) % V.length; paint(); }, 1400); btn.textContent = psyT('ch.pause', 'Pause'); }
     btn.addEventListener('click', function () { timer ? stop() : play(); });
     paint();
     if (!reduce) play();
@@ -1693,7 +1716,7 @@ function psyT(key, en, vars) {
 
   /* Dysgraphia (.u7-gr): a sentence "written" letter by letter with uneven size, slant and spacing */
   $$('.u7-gr').forEach(function (box) {
-    var svg = $('svg', box), btn = $('.btn', box), TXT = 'The dog ran home fast.';
+    var svg = $('svg', box), btn = $('.btn', box), TXT = psyT('u7.sentence', 'The dog ran home fast.');
     var timer = null, k = 0, rnd = (function (s) { return function () { s = (s * 16807) % 2147483647; return s / 2147483647; }; })(7);
     var glyphs = [], x = 6;
     TXT.split('').forEach(function (ch) {
@@ -1714,11 +1737,11 @@ function psyT(key, en, vars) {
       if (n < glyphs.length) { pen.setAttribute('cx', g.x + 4); pen.setAttribute('cy', g.y + 4); svg.appendChild(pen); }
     }
     function tick() { k = k >= glyphs.length + 8 ? 0 : k + 1; draw(Math.min(k, glyphs.length)); }
-    function stop() { clearInterval(timer); timer = null; btn.textContent = 'Play'; }
-    function play() { stop(); timer = setInterval(tick, 260); btn.textContent = 'Pause'; }
+    function stop() { clearInterval(timer); timer = null; btn.textContent = psyT('ch.play', 'Play'); }
+    function play() { stop(); timer = setInterval(tick, 260); btn.textContent = psyT('ch.pause', 'Pause'); }
     btn.addEventListener('click', function () { timer ? stop() : play(); });
     draw(glyphs.length);
-    if (!reduce) play(); else btn.textContent = 'Play';
+    if (!reduce) play(); else btn.textContent = psyT('ch.play', 'Play');
     /* restart from the first letter whenever this tab is opened */
     var fig = box.closest('figure');
     if (fig) $$('.pill-row button[data-k="graph"]', fig).forEach(function (t) {
@@ -1758,12 +1781,12 @@ function psyT(key, en, vars) {
       else if (step < n + 3) step++;
       else { si = (si + 1) % seq.length; build(); }
     }
-    function stop() { clearInterval(timer); timer = null; btn.textContent = 'Play'; }
-    function play() { stop(); timer = setInterval(tick, 750); btn.textContent = 'Pause'; }
+    function stop() { clearInterval(timer); timer = null; btn.textContent = psyT('ch.play', 'Play'); }
+    function play() { stop(); timer = setInterval(tick, 750); btn.textContent = psyT('ch.pause', 'Pause'); }
     btn.addEventListener('click', function () { timer ? stop() : play(); });
     build();
     if (!reduce) play();
-    else { while (step <= n) tick(); btn.textContent = 'Play'; }
+    else { while (step <= n) tick(); btn.textContent = psyT('ch.play', 'Play'); }
     var fig = box.closest('figure');
     if (fig) $$('.pill-row button[data-k="calc"]', fig).forEach(function (t) {
       t.addEventListener('click', function () { si = 0; build(); if (!reduce) play(); });
