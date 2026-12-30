@@ -16,7 +16,69 @@ var PSY_I18N = {
     'debt.ok': 'Không thiếu hụt: mức này nằm trong khoảng khuyến nghị {lo}–{hi} giờ.',
     'eeg.spindle': 'thoi ngủ', 'eeg.kcomplex': 'phức hợp K', 'eeg.alpha': 'alpha', 'eeg.theta': '→ theta',
     'hyp.W': 'Thức', 'hyp.R': 'Giấc ngủ REM', 'hyp.1': 'NREM giai đoạn 1', 'hyp.2': 'NREM giai đoạn 2', 'hyp.3': 'NREM giai đoạn 3 (sóng chậm)',
-    'hyp.at': '<b>{h} giờ {m} phút</b> vào đêm: {stage}.'
+    'hyp.at': '<b>{h} giờ {m} phút</b> vào đêm: {stage}.',
+    /* Unit 5 */
+    'u5.locale': 'vi-VN',
+    'col.violet': 'Tím', 'col.blue': 'Lam', 'col.bluegreen': 'Lam lục', 'col.green': 'Lục', 'col.yellowgreen': 'Vàng lục',
+    'col.yellow': 'Vàng', 'col.orange': 'Cam', 'col.red': 'Đỏ',
+    'ch.step': '<b>Bước {i} trên {n}:</b> ', 'ch.play': 'Phát', 'ch.pause': 'Tạm dừng',
+    'ib.up': 'Hết giờ',
+    'ib.ask': '<b>Bạn đếm được bao nhiêu lần nảy?</b> Trước khi kiểm tra, hãy trả lời thêm một câu hỏi:',
+    'ib.again': 'Chạy lại',
+    'ib.saw': '<b>Bạn đã nhận ra.</b> ', 'ib.missed': '<b>Bạn đã bỏ lỡ, như nhiều người khác.</b> ',
+    'ib.result': 'Một dấu thập đỏ đã lướt qua giữa màn hình trong khoảng năm giây. Các hình trắng đã nảy khoảng {b} lần. Trong nghiên cứu của Most và cộng sự, khoảng một phần ba người tham gia đang đếm đã không nhận ra dấu thập.',
+    'ib.go': '<b>Đếm mỗi lần một hình trắng nảy khỏi cạnh.</b> Bỏ qua các hình đen.',
+    'wx.small': 'Nhỏ', 'wx.medium': 'Vừa', 'wx.large': 'Lớn', 'wx.short': 'Ngắn', 'wx.long': 'Dài',
+    'wx.fit': '<b>{w} sóng</b> vừa ngang khung. ',
+    'wx.hi': 'Bước sóng ngắn, nên mỗi giây có nhiều sóng đi qua một điểm hơn: <b>tần số cao</b>.',
+    'wx.mid': 'Bước sóng ở giữa cho <b>tần số ở mức giữa</b>.',
+    'wx.lo': 'Bước sóng dài, nên mỗi giây có ít sóng đi qua một điểm hơn: <b>tần số thấp</b>.',
+    'lx.low': 'Thấp', 'lx.medium': 'Vừa', 'lx.high': 'Cao',
+    'lx.dim': 'mờ', 'lx.mod': 'sáng vừa', 'lx.bright': 'sáng',
+    'lx.short': 'bước sóng ngắn hơn', 'lx.mid': 'bước sóng ở giữa', 'lx.long': 'bước sóng dài hơn',
+    'tn.soft': 'Nhỏ', 'tn.medium': 'Vừa', 'tn.loud': 'To hơn',
+    'tn.low': '<b>Tần số thấp:</b> nghe thành âm trầm.',
+    'tn.mid': '<b>Tần số ở giữa:</b> cao độ trung bình, nơi thính giác nhạy nhất.',
+    'tn.high': '<b>Tần số cao:</b> nghe thành âm cao.',
+    'tn.vhigh': '<b>Tần số rất cao:</b> gần giới hạn trên của dải nghe ở người; một số người nghe và nhiều loa không tái tạo được.',
+    'tn.play': ' Phát âm', 'tn.stop': ' Dừng', 'tn.noaudio': 'Trình duyệt này không phát được âm thanh.',
+    'af.look': 'Nhìn ngay',
+    'af.what': '<b>Bạn thấy gì?</b> Giữ mắt ở đúng chỗ cũ. <button type="button" class="btn af-show">Xem đáp án</button>',
+    'af.answer': '<b>Dư ảnh dự kiến:</b> chỗ màu lục sẽ thành một mảng đỏ nhạt; chỗ màu vàng thành một đĩa xanh lam nhạt; và chỗ vòng đen thành một vòng sáng. Mỗi màu được thay bằng màu đối lập của nó (lục – đỏ, vàng – lam, đen – trắng).',
+    'af.stare': 'Nhìn chằm chằm vào chấm trắng nhỏ ở giữa và giữ mắt yên.',
+    'af.reset': 'Bấm Bắt đầu, rồi nhìn chằm chằm vào chấm trắng cho đến khi hết giờ.',
+    'bm.rateyes': 'Tốc độ phóng điện: góp phần mã hóa', 'bm.rateno': 'Tốc độ phóng điện: quá nhanh để theo kịp',
+    'bm.place': 'Vị trí: mã hóa được',
+    'bm.base': 'gần <b>đáy</b>', 'bm.middle': 'ở <b>giữa</b>', 'bm.tip': 'gần <b>đỉnh</b>',
+    'bm.read': 'Phản ứng mạnh nhất {where} của màng đáy. ',
+    'bm.both': 'Tới khoảng 4.000 Hz, cả tốc độ điện thế hoạt động lẫn vị trí kích hoạt đều góp phần vào cao độ.',
+    'bm.placeonly': 'Trên khoảng 4.000 Hz, cao độ chỉ có thể được mã hóa theo vị trí.',
+    'phi.slow': '<b>Chậm:</b> phần lớn mọi người thấy hai ngọn đèn riêng biệt sáng lần lượt.',
+    'phi.mid': '<b>Tốc độ vừa:</b> ánh sáng bắt đầu có vẻ nhảy qua khoảng trống.',
+    'phi.fast': '<b>Nhanh:</b> nhiều người lúc này thấy một ngọn đèn duy nhất chuyển động qua lại, dù không có gì di chuyển.',
+    'px.block': 'Cách đều nhau: bạn thấy <b>một khối</b> chấm.', 'px.pair': 'Các cột bắt đầu ghép thành cặp.',
+    'px.cols': 'Các cặp cột nằm sát nhau: bạn thấy <b>ba cột</b>.',
+    's2p.names': ['Năng lượng kích thích', 'Thụ thể cảm giác', 'Sự chuyển đổi', 'Điện thế hoạt động', 'Não'],
+    's2p.vision': ['Ánh sáng từ môi trường đi vào mắt.',
+      'Các tế bào cảm quang trong võng mạc, tế bào que và tế bào nón, phát hiện ánh sáng. Việc thụ thể phát hiện kích thích là <b>cảm giác</b>.',
+      'Ánh sáng gây biến đổi hóa học trong tế bào cảm quang, biến năng lượng của nó thành điện thế hoạt động. Việc biến đổi này là <b>sự chuyển đổi</b>.',
+      'Điện thế hoạt động đi dọc dây thần kinh thị giác lên não.',
+      'Thùy chẩm tổ chức và diễn giải các tín hiệu, và bạn nhìn thấy một cách có ý thức. Đó là <b>tri giác</b>.'],
+    's2p.hearing': ['Sóng âm đi vào ống tai và làm màng nhĩ cùng chuỗi xương con rung lên.',
+      'Dịch chuyển động trong ốc tai kích thích các tế bào lông trên màng đáy. Việc thụ thể phát hiện kích thích là <b>cảm giác</b>.',
+      'Việc kích hoạt tế bào lông mang tính cơ học: tế bào lông được kích hoạt tạo ra xung thần kinh. Việc biến đổi này là <b>sự chuyển đổi</b>.',
+      'Xung thần kinh đi dọc dây thần kinh thính giác, qua gò dưới và đồi thị.',
+      'Vỏ não thính giác ở thùy thái dương xử lý chúng, và bạn nghe thấy một âm thanh có ý nghĩa. Đó là <b>tri giác</b>.'],
+    's2p.smell': ['Phân tử mùi trong không khí tới lớp màng nhầy ở đỉnh mũi và tan trong chất nhầy.',
+      'Các phân tử gắn vào thụ thể trên phần kéo dài dạng lông của tế bào thụ cảm khứu giác. Việc thụ thể phát hiện kích thích là <b>cảm giác</b>.',
+      'Sự gắn kết gây biến đổi hóa học trong tế bào, tạo ra tín hiệu thần kinh. Việc biến đổi này là <b>sự chuyển đổi</b>.',
+      'Tín hiệu đi tới hành khứu, ở đầu thùy trán, nơi các dây thần kinh khứu giác bắt đầu.',
+      'Từ hành khứu, thông tin tới hệ viền và vỏ não khứu giác sơ cấp, và bạn nhận ra mùi. Đó là <b>tri giác</b>.'],
+    's2p.touch': ['Áp lực, rung hoặc căng giãn tác động lên da.',
+      'Các thụ thể ở da phản ứng: tiểu thể Meissner và Pacini với áp lực và rung, đĩa Merkel với chạm nhẹ, tiểu thể Ruffini với căng giãn. Việc thụ thể phát hiện kích thích là <b>cảm giác</b>.',
+      'Thụ thể biến năng lượng cơ học thành điện thế hoạt động. Việc biến đổi này là <b>sự chuyển đổi</b>.',
+      'Tín hiệu đi lên tủy sống tới hành não và đồi thị.',
+      'Vỏ não cảm giác thân thể, ở thùy đỉnh, xử lý chúng, và bạn cảm thấy cái chạm. Đó là <b>tri giác</b>.']
   }
 };
 function psyT(key, en, vars) {
@@ -694,14 +756,14 @@ function psyT(key, en, vars) {
   }
   function rgbCss(c, k) { k = k == null ? 1 : k; return 'rgb(' + c.map(function (v) { return Math.round(255 * Math.pow(Math.max(0, v * k), .8)); }).join(',') + ')'; }
   function colourName(w) {
-    if (w < 450) return 'Violet';
-    if (w < 485) return 'Blue';
-    if (w < 500) return 'Blue-green';
-    if (w < 550) return 'Green';
-    if (w < 570) return 'Yellow-green';
-    if (w < 590) return 'Yellow';
-    if (w < 625) return 'Orange';
-    return 'Red';
+    if (w < 450) return psyT('col.violet', 'Violet');
+    if (w < 485) return psyT('col.blue', 'Blue');
+    if (w < 500) return psyT('col.bluegreen', 'Blue-green');
+    if (w < 550) return psyT('col.green', 'Green');
+    if (w < 570) return psyT('col.yellowgreen', 'Yellow-green');
+    if (w < 590) return psyT('col.yellow', 'Yellow');
+    if (w < 625) return psyT('col.orange', 'Orange');
+    return psyT('col.red', 'Red');
   }
 
   /* Step chain (.chain-fig): one step lit at a time, with play / pause / step */
@@ -712,10 +774,10 @@ function psyT(key, en, vars) {
     function show(k) {
       i = (k + items.length) % items.length;
       items.forEach(function (li, n) { li.classList.toggle('on', n === i); li.classList.toggle('done', n < i); });
-      if (say) say.innerHTML = '<b>Step ' + (i + 1) + ' of ' + items.length + ':</b> ' + items[i].getAttribute('data-say');
+      if (say) say.innerHTML = psyT('ch.step', '<b>Step {i} of {n}:</b> ', { i: i + 1, n: items.length }) + items[i].getAttribute('data-say');
     }
-    function stop() { clearInterval(timer); timer = null; if (btnPlay) btnPlay.textContent = 'Play'; }
-    function play() { stop(); timer = setInterval(function () { show(i + 1); }, 2600); if (btnPlay) btnPlay.textContent = 'Pause'; }
+    function stop() { clearInterval(timer); timer = null; if (btnPlay) btnPlay.textContent = psyT('ch.play', 'Play'); }
+    function play() { stop(); timer = setInterval(function () { show(i + 1); }, 2600); if (btnPlay) btnPlay.textContent = psyT('ch.pause', 'Pause'); }
     if (btnPlay) btnPlay.addEventListener('click', function () { timer ? stop() : play(); });
     if (btnPrev) btnPrev.addEventListener('click', function () { stop(); show(i - 1); });
     if (btnNext) btnNext.addEventListener('click', function () { stop(); show(i + 1); });
@@ -765,23 +827,22 @@ function psyT(key, en, vars) {
     }
     function finish() {
       raf = null; layer.innerHTML = ''; cover.style.display = '';
-      $('text', cover).textContent = 'Time is up';
-      msg.innerHTML = '<b>How many bounces did you count?</b> Before checking, answer one more question:';
-      askRow.hidden = false; startBtn.disabled = false; startBtn.textContent = 'Run it again';
+      $('text', cover).textContent = psyT('ib.up', 'Time is up');
+      msg.innerHTML = psyT('ib.ask', '<b>How many bounces did you count?</b> Before checking, answer one more question:');
+      askRow.hidden = false; startBtn.disabled = false; startBtn.textContent = psyT('ib.again', 'Run it again');
     }
     $$('button[data-saw]', box).forEach(function (b) {
       b.addEventListener('click', function () {
         var saw = b.getAttribute('data-saw') === 'yes';
         askRow.hidden = true;
-        msg.innerHTML = (saw ? '<b>You spotted it.</b> ' : '<b>You missed it, like many people do.</b> ') +
-          'A red cross slid across the middle of the screen for about five seconds. The white shapes bounced about ' + bounces +
-          ' times. In Most and colleagues’ study, about one third of participants who were counting did not notice the cross.';
+        msg.innerHTML = (saw ? psyT('ib.saw', '<b>You spotted it.</b> ') : psyT('ib.missed', '<b>You missed it, like many people do.</b> ')) +
+          psyT('ib.result', 'A red cross slid across the middle of the screen for about five seconds. The white shapes bounced about {b} times. In Most and colleagues’ study, about one third of participants who were counting did not notice the cross.', { b: bounces });
       });
     });
     startBtn.addEventListener('click', function () {
       if (raf) return;
       build(); cover.style.display = 'none'; askRow.hidden = true; startBtn.disabled = true;
-      msg.innerHTML = '<b>Count every time a white shape bounces off an edge.</b> Ignore the black shapes.';
+      msg.innerHTML = psyT('ib.go', '<b>Count every time a white shape bounces off an edge.</b> Ignore the black shapes.');
       t0 = 0; raf = requestAnimationFrame(frame);
     });
   });
@@ -809,11 +870,11 @@ function psyT(key, en, vars) {
       set('.g-wl', { d: 'M' + c1 + ' ' + wy + 'H' + (c1 + L) + 'M' + c1 + ' ' + (wy - 6) + 'v12M' + (c1 + L) + ' ' + (wy - 6) + 'v12' });
       set('.t-wl', { x: c1 + L / 2, y: wy - 9 });
       var waves = (X1 - X0) / L;
-      oA.textContent = A <= 45 ? 'Small' : A <= 70 ? 'Medium' : 'Large';
-      oW.textContent = L <= 120 ? 'Short' : L <= 220 ? 'Medium' : 'Long';
-      read.innerHTML = '<b>' + waves.toFixed(1) + ' waves</b> fit across the box. ' +
-        (L <= 120 ? 'Short wavelength, so more waves pass a point each second: <b>high frequency</b>.' :
-          L <= 220 ? 'A middle wavelength gives a <b>middle frequency</b>.' : 'Long wavelength, so fewer waves pass a point each second: <b>low frequency</b>.');
+      oA.textContent = A <= 45 ? psyT('wx.small', 'Small') : A <= 70 ? psyT('wx.medium', 'Medium') : psyT('wx.large', 'Large');
+      oW.textContent = L <= 120 ? psyT('wx.short', 'Short') : L <= 220 ? psyT('wx.medium', 'Medium') : psyT('wx.long', 'Long');
+      read.innerHTML = psyT('wx.fit', '<b>{w} waves</b> fit across the box. ', { w: waves.toLocaleString(psyT('u5.locale', 'en-US'), { minimumFractionDigits: 1, maximumFractionDigits: 1 }) }) +
+        (L <= 120 ? psyT('wx.hi', 'Short wavelength, so more waves pass a point each second: <b>high frequency</b>.') :
+          L <= 220 ? psyT('wx.mid', 'A middle wavelength gives a <b>middle frequency</b>.') : psyT('wx.lo', 'Long wavelength, so fewer waves pass a point each second: <b>low frequency</b>.'));
     }
     amp.addEventListener('input', draw); wl.addEventListener('input', draw); draw();
   });
@@ -831,8 +892,8 @@ function psyT(key, en, vars) {
       }
       path.setAttribute('d', d); path.style.stroke = rgbCss(c, 1);
       sw.style.background = rgbCss(c, k);
-      oN.textContent = w + ' nm'; oA.textContent = A < 35 ? 'Low' : A < 70 ? 'Medium' : 'High';
-      name.innerHTML = colourName(w) + '<small>' + (A < 35 ? 'dim' : A < 70 ? 'moderately bright' : 'bright') + ' · ' + (w < 500 ? 'shorter wavelength' : w < 600 ? 'middle wavelength' : 'longer wavelength') + '</small>';
+      oN.textContent = w + ' nm'; oA.textContent = A < 35 ? psyT('lx.low', 'Low') : A < 70 ? psyT('lx.medium', 'Medium') : psyT('lx.high', 'High');
+      name.innerHTML = colourName(w) + '<small>' + (A < 35 ? psyT('lx.dim', 'dim') : A < 70 ? psyT('lx.mod', 'moderately bright') : psyT('lx.bright', 'bright')) + ' · ' + (w < 500 ? psyT('lx.short', 'shorter wavelength') : w < 600 ? psyT('lx.mid', 'middle wavelength') : psyT('lx.long', 'longer wavelength')) + '</small>';
     }
     nm.addEventListener('input', draw); am.addEventListener('input', draw); draw();
   });
@@ -845,9 +906,9 @@ function psyT(key, en, vars) {
     function hz() { return Math.round(20 * Math.pow(1000, +f.value / 1000)); }
     function paint() {
       var h = hz();
-      oF.textContent = h.toLocaleString('en-US') + ' Hz';
-      oV.textContent = +v.value < 34 ? 'Soft' : +v.value < 67 ? 'Medium' : 'Louder';
-      read.innerHTML = h < 250 ? '<b>Low frequency:</b> heard as a low pitch.' : h < 2000 ? '<b>Middle frequency:</b> a middle pitch, where hearing is most sensitive.' : h < 12000 ? '<b>High frequency:</b> heard as a high pitch.' : '<b>Very high frequency:</b> near the top of the human range; some listeners and many speakers cannot reproduce it.';
+      oF.textContent = h.toLocaleString(psyT('u5.locale', 'en-US')) + ' Hz';
+      oV.textContent = +v.value < 34 ? psyT('tn.soft', 'Soft') : +v.value < 67 ? psyT('tn.medium', 'Medium') : psyT('tn.loud', 'Louder');
+      read.innerHTML = h < 250 ? psyT('tn.low', '<b>Low frequency:</b> heard as a low pitch.') : h < 2000 ? psyT('tn.mid', '<b>Middle frequency:</b> a middle pitch, where hearing is most sensitive.') : h < 12000 ? psyT('tn.high', '<b>High frequency:</b> heard as a high pitch.') : psyT('tn.vhigh', '<b>Very high frequency:</b> near the top of the human range; some listeners and many speakers cannot reproduce it.');
       if (osc) { osc.frequency.setValueAtTime(h, ctx.currentTime); gain.gain.setTargetAtTime(level(), ctx.currentTime, .02); }
     }
     function level() { return .02 + .1 * (+v.value / 100); }
@@ -855,17 +916,17 @@ function psyT(key, en, vars) {
       if (!osc) return;
       var o = osc, g = gain; osc = null;
       g.gain.setTargetAtTime(0, ctx.currentTime, .03); setTimeout(function () { try { o.stop(); } catch (e) {} }, 200);
-      btn.lastChild.textContent = ' Play tone';
+      btn.lastChild.textContent = psyT('tn.play', ' Play tone');
     }
     btn.addEventListener('click', function () {
       if (osc) { stop(); return; }
-      try { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { read.textContent = 'This browser cannot play audio.'; return; }
+      try { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { read.textContent = psyT('tn.noaudio', 'This browser cannot play audio.'); return; }
       if (ctx.state === 'suspended') ctx.resume();
       osc = ctx.createOscillator(); gain = ctx.createGain();
       osc.type = shape; osc.frequency.value = hz(); gain.gain.value = 0;
       osc.connect(gain); gain.connect(ctx.destination); osc.start();
       gain.gain.setTargetAtTime(level(), ctx.currentTime, .03);
-      btn.lastChild.textContent = ' Stop';
+      btn.lastChild.textContent = psyT('tn.stop', ' Stop');
       setTimeout(function () { if (osc) stop(); }, 4000);
     });
     shapeBtns.forEach(function (b) {
@@ -910,19 +971,19 @@ function psyT(key, en, vars) {
     var timer = null, left = 0;
     function blank() {
       clearInterval(timer); timer = null; box.classList.add('is-blank');
-      count.textContent = 'Look now';
-      ans.innerHTML = '<b>What do you see?</b> Keep your eyes on the same spot. <button type="button" class="btn af-show">Show the answer</button>';
+      count.textContent = psyT('af.look', 'Look now');
+      ans.innerHTML = psyT('af.what', '<b>What do you see?</b> Keep your eyes on the same spot. <button type="button" class="btn af-show">Show the answer</button>');
       $('.af-show', box).addEventListener('click', function () {
-        ans.innerHTML = '<b>Expected afterimage:</b> where the green was, a reddish patch; where the yellow was, a bluish disc; and where the black ring was, a light ring. Each color is replaced by its opponent partner (green–red, yellow–blue, black–white).';
+        ans.innerHTML = psyT('af.answer', '<b>Expected afterimage:</b> where the green was, a reddish patch; where the yellow was, a bluish disc; and where the black ring was, a light ring. Each color is replaced by its opponent partner (green–red, yellow–blue, black–white).');
       });
     }
     go.addEventListener('click', function () {
       clearInterval(timer); box.classList.remove('is-blank'); left = 30; count.textContent = left + ' s';
-      ans.textContent = 'Stare at the small white dot in the centre and keep your eyes still.';
+      ans.textContent = psyT('af.stare', 'Stare at the small white dot in the centre and keep your eyes still.');
       timer = setInterval(function () { left--; count.textContent = left + ' s'; if (left <= 0) blank(); }, 1000);
     });
     now.addEventListener('click', blank);
-    reset.addEventListener('click', function () { clearInterval(timer); timer = null; box.classList.remove('is-blank'); count.textContent = '30 s'; ans.textContent = 'Press Start, then stare at the white dot until the timer ends.'; });
+    reset.addEventListener('click', function () { clearInterval(timer); timer = null; box.classList.remove('is-blank'); count.textContent = '30 s'; ans.textContent = psyT('af.reset', 'Press Start, then stare at the white dot until the timer ends.'); });
   });
 
   /* Basilar membrane explorer (.bmx): place along the membrane by frequency */
@@ -936,12 +997,12 @@ function psyT(key, en, vars) {
       var x = XB + p * (XT - XB);
       peak.setAttribute('d', 'M' + (x - 70) + ' 100 C ' + (x - 30) + ' 100 ' + (x - 18) + ' 58 ' + x + ' 58 C ' + (x + 18) + ' 58 ' + (x + 30) + ' 100 ' + (x + 70) + ' 100 Z');
       dot.setAttribute('cx', x);
-      out.textContent = h.toLocaleString('en-US') + ' Hz';
+      out.textContent = h.toLocaleString(psyT('u5.locale', 'en-US')) + ' Hz';
       var rate = h <= 4000;
-      bRate.className = 'badge ' + (rate ? 'yes' : 'no'); bRate.textContent = rate ? 'Firing rate: helps code it' : 'Firing rate: too fast to follow';
-      bPlace.className = 'badge yes'; bPlace.textContent = 'Place: codes it';
-      read.innerHTML = 'Strongest response ' + (p < .33 ? 'near the <b>base</b>' : p < .66 ? 'in the <b>middle</b>' : 'near the <b>tip</b>') + ' of the basilar membrane. ' +
-        (rate ? 'Up to about 4,000 Hz, both the rate of action potentials and the place of activation contribute to pitch.' : 'Above about 4,000 Hz, pitch can only be encoded by place.');
+      bRate.className = 'badge ' + (rate ? 'yes' : 'no'); bRate.textContent = rate ? psyT('bm.rateyes', 'Firing rate: helps code it') : psyT('bm.rateno', 'Firing rate: too fast to follow');
+      bPlace.className = 'badge yes'; bPlace.textContent = psyT('bm.place', 'Place: codes it');
+      read.innerHTML = psyT('bm.read', 'Strongest response {where} of the basilar membrane. ', { where: p < .33 ? psyT('bm.base', 'near the <b>base</b>') : p < .66 ? psyT('bm.middle', 'in the <b>middle</b>') : psyT('bm.tip', 'near the <b>tip</b>') }) +
+        (rate ? psyT('bm.both', 'Up to about 4,000 Hz, both the rate of action potentials and the place of activation contribute to pitch.') : psyT('bm.placeonly', 'Above about 4,000 Hz, pitch can only be encoded by place.'));
     }
     f.addEventListener('input', draw); draw();
   });
@@ -954,7 +1015,7 @@ function psyT(key, en, vars) {
     function run() {
       clearInterval(timer);
       var ms = +s.value; out.textContent = ms + ' ms';
-      read.innerHTML = ms >= 500 ? '<b>Slow:</b> most people see two separate lights taking turns.' : ms >= 200 ? '<b>Middle speeds:</b> the light starts to seem to jump across the gap.' : '<b>Fast:</b> many people now see a single light moving back and forth, although nothing moves.';
+      read.innerHTML = ms >= 500 ? psyT('phi.slow', '<b>Slow:</b> most people see two separate lights taking turns.') : ms >= 200 ? psyT('phi.mid', '<b>Middle speeds:</b> the light starts to seem to jump across the gap.') : psyT('phi.fast', '<b>Fast:</b> many people now see a single light moving back and forth, although nothing moves.');
       if (reduce) { a.style.opacity = 1; b.style.opacity = .35; return; }
       timer = setInterval(tick, ms);
     }
@@ -971,7 +1032,7 @@ function psyT(key, en, vars) {
         var shift = (pair - 1) * g * 1.6 + side * -g * .55;
         d.style.transform = 'translateX(' + shift.toFixed(1) + 'px)';
       });
-      read.innerHTML = g < 4 ? 'Evenly spaced: you see <b>one block</b> of dots.' : g < 10 ? 'The columns start to pair up.' : 'Pairs of columns sit close together: you see <b>three columns</b>.';
+      read.innerHTML = g < 4 ? psyT('px.block', 'Evenly spaced: you see <b>one block</b> of dots.') : g < 10 ? psyT('px.pair', 'The columns start to pair up.') : psyT('px.cols', 'Pairs of columns sit close together: you see <b>three columns</b>.');
     }
     s.addEventListener('input', draw); draw();
   });
@@ -1002,7 +1063,8 @@ function psyT(key, en, vars) {
       'Signals travel up the spinal cord to the medulla and the thalamus.',
       'The somatosensory cortex, in the parietal lobe, processes them, and you feel the touch. This is <b>perception</b>.']
   };
-  var NAMES = ['Stimulus energy', 'Sensory receptor', 'Transduction', 'Action potentials', 'Brain'];
+  var NAMES = psyT('s2p.names', ['Stimulus energy', 'Sensory receptor', 'Transduction', 'Action potentials', 'Brain']);
+  ['vision', 'hearing', 'smell', 'touch'].forEach(function (k) { TEXT[k] = psyT('s2p.' + k, TEXT[k]); });
   Array.prototype.forEach.call(document.querySelectorAll('.s2p'), function (box) {
     var items = Array.prototype.slice.call(box.querySelectorAll('.s2p-track li'));
     var say = box.querySelector('.s2p-say'), fill = box.querySelector('.s2p-rail');
@@ -1019,8 +1081,8 @@ function psyT(key, en, vars) {
       say.classList.toggle('last', i === items.length - 1);
       say.innerHTML = '<b>' + (i + 1) + ' · ' + NAMES[i] + '.</b> ' + TEXT[box.getAttribute('data-sense')][i];
     }
-    function stop() { clearInterval(timer); timer = null; btnPlay.textContent = 'Play'; }
-    function play() { stop(); timer = setInterval(function () { show(i + 1); }, 3200); btnPlay.textContent = 'Pause'; }
+    function stop() { clearInterval(timer); timer = null; btnPlay.textContent = psyT('ch.play', 'Play'); }
+    function play() { stop(); timer = setInterval(function () { show(i + 1); }, 3200); btnPlay.textContent = psyT('ch.pause', 'Pause'); }
     btnPlay.addEventListener('click', function () { timer ? stop() : play(); });
     btnPrev.addEventListener('click', function () { stop(); show(i - 1); });
     btnNext.addEventListener('click', function () { stop(); show(i + 1); });
