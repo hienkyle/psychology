@@ -187,7 +187,34 @@ var PSY_I18N = {
     "u7.b3": "Trong phạm vi một độ lệch chuẩn quanh trung bình: <strong>khoảng trung bình</strong>, nơi khoảng 68% số người đạt điểm.",
     "u7.b4": "Cao hơn trung bình từ một đến hai độ lệch chuẩn: trên khoảng trung bình.",
     "u7.b5": "Cao hơn trung bình từ hai độ lệch chuẩn trở lên: nhóm <strong>vượt trội</strong> (khoảng 2% số người). Nhà trường có thể dùng mốc 130 trở lên để xếp học sinh vào diện năng khiếu, và Mensa nhận những người thuộc nhóm 2% cao nhất.",
-    "u7.sentence": "Con chó chạy về nhà rất nhanh."
+    "u7.sentence": "Con chó chạy về nhà rất nhanh.",
+    /* Unit 8 */
+    "u8.press": "Bấm Bắt đầu",
+    "u8.ready": "Sẵn sàng?",
+    "u8.recall": "Nhớ lại",
+    "u8.stopped": "Đã dừng",
+    "u8.start": "Bắt đầu",
+    "u8.again": "Bắt đầu lại",
+    "u8.retry": "Làm lại",
+    "u8.intro": "Các dãy dài từ 4 đến 9 chữ số. Mỗi dãy hiện khoảng một giây cho mỗi chữ số.",
+    "u8.digits": "{n} chữ số",
+    "u8.none": "chưa có",
+    "u8.stopMsg": "<b>Đã dừng.</b> Dãy dài nhất nhớ đúng: {best}.",
+    "u8.ok": "<b>Đúng.</b> ",
+    "u8.no": "<b>Chưa đúng</b>, dãy số đã hiện ở trên. ",
+    "u8.next": "Tiếp theo: {n} chữ số.",
+    "u8.done": "<b>Xong.</b> Dãy dài nhất nhớ đúng: {best}. Con số 7 ± 2 của Miller dự đoán từ 5 đến 9; Cowan cho rằng dung lượng trí nhớ làm việc gần 4 ± 1 hơn.",
+    "u8.n.peanut butter": "bơ đậu phộng", "u8.n.jelly": "mứt", "u8.n.picnic": "dã ngoại", "u8.n.plate": "cái đĩa",
+    "u8.n.blanket": "tấm chăn", "u8.n.meal": "bữa ăn", "u8.n.nature": "thiên nhiên", "u8.n.flower": "hoa",
+    "u8.n.petal": "cánh hoa", "u8.n.garden": "khu vườn", "u8.n.plants": "cây trồng",
+    "u8.net.one": "<b>{k}</b> được kích hoạt hoàn toàn; {near} được kích hoạt một phần, nên lần sau sẽ dễ nhớ lại hơn.",
+    "u8.net.many": "<b>{k}</b> được kích hoạt hoàn toàn; {near} được kích hoạt một phần, nên lần sau sẽ dễ nhớ lại hơn.",
+    "u8.and": ", ",
+    "u8.p0": "ngay sau khi học", "u8.p1": "20 phút", "u8.p2": "60 phút", "u8.p3": "9 giờ", "u8.p4": "24 giờ",
+    "u8.p5": "48 giờ", "u8.p6": "6 ngày", "u8.p7": "31 ngày",
+    "u8.ptLabel": "{t}: còn giữ khoảng {p}%",
+    "u8.pt0": "<b>{t}</b>: còn giữ khoảng {p}%.",
+    "u8.pt": "<b>{t}</b>: còn giữ khoảng {p}%, tức là đã quên khoảng {f}%."
   }
 };
 function psyT(key, en, vars) {
@@ -1818,8 +1845,9 @@ function psyT(key, en, vars) {
     var row = 0, idx = 0, timer = null, best = 0;
     var show = $('.u8-span-show', box), form = $('.u8-span-form', box), input = $('input', form), msg = $('.u8-span-msg', box), start = $('.u8-span-start', box), stop = $('.u8-span-stop', box);
     var log = document.createElement('div'); log.className = 'u8-span-log'; msg.after(log);
+    function bestTxt() { return best ? psyT('u8.digits', '{n} digits', { n: best }) : psyT('u8.none', 'none yet'); }
     function idle(t) { show.textContent = t; show.classList.add('idle'); }
-    idle('Press Start');
+    idle(psyT('u8.press', 'Press Start'));
     $$('.pill-row button', box).forEach(function (b) {
       b.addEventListener('click', function () {
         row = +b.getAttribute('data-row');
@@ -1827,38 +1855,38 @@ function psyT(key, en, vars) {
         reset();
       });
     });
-    function reset() { clearTimeout(timer); idx = 0; best = 0; log.innerHTML = ''; form.hidden = true; start.hidden = false; start.textContent = 'Start'; stop.hidden = true; idle('Press Start'); msg.textContent = 'Strings run from 4 to 9 digits. Each is shown for about one second per digit.'; }
+    function reset() { clearTimeout(timer); idx = 0; best = 0; log.innerHTML = ''; form.hidden = true; start.hidden = false; start.textContent = psyT('u8.start', 'Start'); stop.hidden = true; idle(psyT('u8.press', 'Press Start')); msg.textContent = psyT('u8.intro', 'Strings run from 4 to 9 digits. Each is shown for about one second per digit.'); }
     function flash() {
       var s = ROWS[row][idx];
       form.hidden = true; input.value = '';
-      idle('Ready?');
+      idle(psyT('u8.ready', 'Ready?'));
       timer = setTimeout(function () {
         show.classList.remove('idle'); show.textContent = s;
-        timer = setTimeout(function () { idle('Recall'); form.hidden = false; input.focus(); }, s.length * 1000);
+        timer = setTimeout(function () { idle(psyT('u8.recall', 'Recall')); form.hidden = false; input.focus(); }, s.length * 1000);
       }, 900);
     }
     function go() { reset(); start.hidden = true; stop.hidden = false; flash(); }
     start.addEventListener('click', go);
     stop.addEventListener('click', function () {
-      clearTimeout(timer); form.hidden = true; stop.hidden = true; start.hidden = false; start.textContent = 'Start again';
-      idle('Stopped');
-      msg.innerHTML = '<b>Stopped.</b> Longest string recalled: ' + (best ? best + ' digits' : 'none yet') + '.';
+      clearTimeout(timer); form.hidden = true; stop.hidden = true; start.hidden = false; start.textContent = psyT('u8.again', 'Start again');
+      idle(psyT('u8.stopped', 'Stopped'));
+      msg.innerHTML = psyT('u8.stopMsg', '<b>Stopped.</b> Longest string recalled: {best}.', { best: bestTxt() });
     });
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var s = ROWS[row][idx], ok = input.value.replace(/\D/g, '') === s;
       if (ok) best = s.length;
-      var chip = document.createElement('span'); chip.className = ok ? 'ok' : 'no'; chip.textContent = s.length + ' digits ' + (ok ? '✓' : '✗'); log.appendChild(chip);
+      var chip = document.createElement('span'); chip.className = ok ? 'ok' : 'no'; chip.textContent = psyT('u8.digits', '{n} digits', { n: s.length }) + ' ' + (ok ? '✓' : '✗'); log.appendChild(chip);
       show.classList.remove('idle'); show.textContent = s;
       idx++;
       if (idx < ROWS[row].length) {
-        msg.innerHTML = (ok ? '<b>Correct.</b> ' : '<b>Not quite</b>, the string was shown above. ') + 'Next: ' + ROWS[row][idx].length + ' digits.';
+        msg.innerHTML = (ok ? psyT('u8.ok', '<b>Correct.</b> ') : psyT('u8.no', '<b>Not quite</b>, the string was shown above. ')) + psyT('u8.next', 'Next: {n} digits.', { n: ROWS[row][idx].length });
         form.hidden = true;
         timer = setTimeout(flash, 1600);
       } else {
         form.hidden = true;
-        msg.innerHTML = '<b>Done.</b> Longest string recalled: ' + (best ? best + ' digits' : 'none yet') + '. Miller’s 7 ± 2 predicts 5 to 9; Cowan puts working-memory capacity nearer 4 ± 1.';
-        stop.hidden = true; start.hidden = false; start.textContent = 'Try again';
+        msg.innerHTML = psyT('u8.done', '<b>Done.</b> Longest string recalled: {best}. Miller’s 7 ± 2 predicts 5 to 9; Cowan puts working-memory capacity nearer 4 ± 1.', { best: bestTxt() });
+        stop.hidden = true; start.hidden = false; start.textContent = psyT('u8.retry', 'Try again');
       }
     });
   });
@@ -1873,16 +1901,17 @@ function psyT(key, en, vars) {
     var E = [['peanut butter', 'jelly', 5],
       ['picnic', 'plate', 4], ['picnic', 'blanket', 3], ['picnic', 'meal', 3], ['picnic', 'nature', 3],
       ['flower', 'petal', 4], ['flower', 'garden', 3], ['flower', 'plants', 3], ['garden', 'plants', 3], ['garden', 'nature', 1.5]];
+    function L(k) { return psyT('u8.n.' + k, k); }
     var eg = $('.u8-edges', box), ng = $('.u8-nodes', box), read = $('.u8-net-read', box), nodes = {}, edges = [];
     E.forEach(function (e) {
       var a = N[e[0]], b = N[e[1]];
       edges.push({ a: e[0], b: e[1], el: mk('line', { x1: a[0], y1: a[1], x2: b[0], y2: b[1], class: 'e', 'stroke-width': e[2] }, eg) });
     });
     Object.keys(N).forEach(function (k) {
-      var p = N[k], w = k.length * 7.6 + 22;
-      var g = mk('g', { class: 'n', tabindex: 0, role: 'button', 'aria-label': k }, ng);
+      var p = N[k], lab = L(k), w = lab.length * 7.6 + 22;
+      var g = mk('g', { class: 'n', tabindex: 0, role: 'button', 'aria-label': lab }, ng);
       mk('rect', { x: p[0] - w / 2, y: p[1] - 15, width: w, height: 30, rx: 15 }, g);
-      mk('text', { x: p[0], y: p[1] + 4.5, 'text-anchor': 'middle' }, g, k);
+      mk('text', { x: p[0], y: p[1] + 4.5, 'text-anchor': 'middle' }, g, lab);
       nodes[k] = g;
       keyable(g, function () { pick(k); });
     });
@@ -1896,7 +1925,9 @@ function psyT(key, en, vars) {
       });
       nodes[k].classList.add('on');
       near.forEach(function (n) { nodes[n].classList.add('half'); });
-      read.innerHTML = '<b>' + k + '</b> is fully active; ' + near.join(', ') + (near.length > 1 ? ' are' : ' is') + ' partly active, so ' + (near.length > 1 ? 'they are' : 'it is') + ' easier to recall next.';
+      var many = near.length > 1, nm = near.map(L).join(psyT('u8.and', ', '));
+      read.innerHTML = many ? psyT('u8.net.many', '<b>{k}</b> is fully active; {near} are partly active, so they are easier to recall next.', { k: L(k), near: nm })
+        : psyT('u8.net.one', '<b>{k}</b> is fully active; {near} is partly active, so it is easier to recall next.', { k: L(k), near: nm });
     }
     pick('peanut butter');
   });
@@ -1906,10 +1937,11 @@ function psyT(key, en, vars) {
     var line = $('.u8-cline', box);
     try { line.style.setProperty('--len', Math.ceil(line.getTotalLength())); } catch (e) {}
     var P = [['right after learning', 100], ['20 minutes', 55], ['60 minutes', 40], ['9 hours', 37], ['24 hours', 30], ['48 hours', 25], ['6 days', 20], ['31 days', 10]];
+    function T(i) { return psyT('u8.p' + i, P[i][0]); }
     var g = $('.u8-pts', box), read = $('.u8-curve-read', box), pts = [];
     P.forEach(function (p, i) {
       var x = 70 + i * 70.71, y = 250 - p[1] * 2.2;
-      var el = mk('g', { class: 'u8-pt', tabindex: 0, role: 'button', 'aria-label': p[0] + ': about ' + p[1] + '% retained' }, g);
+      var el = mk('g', { class: 'u8-pt', tabindex: 0, role: 'button', 'aria-label': psyT('u8.ptLabel', '{t}: about {p}% retained', { t: T(i), p: p[1] }) }, g);
       mk('circle', { cx: x, cy: y, r: 6.5 }, el);
       mk('text', { x: x, y: y - 13, 'text-anchor': 'middle' }, el, '≈' + p[1] + '%');
       pts.push(el);
@@ -1917,7 +1949,8 @@ function psyT(key, en, vars) {
     });
     function pick(i) {
       pts.forEach(function (p, j) { p.classList.toggle('on', j === i); });
-      read.innerHTML = '<b>' + P[i][0] + '</b>: about ' + P[i][1] + '% retained' + (i ? ', so about ' + (100 - P[i][1]) + '% forgotten.' : '.');
+      read.innerHTML = i ? psyT('u8.pt', '<b>{t}</b>: about {p}% retained, so about {f}% forgotten.', { t: T(i), p: P[i][1], f: 100 - P[i][1] })
+        : psyT('u8.pt0', '<b>{t}</b>: about {p}% retained.', { t: T(i), p: P[i][1] });
     }
     pick(4);
   });
