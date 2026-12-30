@@ -8,7 +8,15 @@ var PSY_I18N = {
     'quiz.score': 'Điểm: {r} / {a} câu đã trả lời (trên tổng {n})',
     'quiz.ok': 'Đúng.', 'quiz.no': 'Chưa đúng.',
     'kt.all': 'Tất cả các mục',
-    'pn.note': 'Kiểu gen: {list}. Mỗi ô là một tổ hợp có khả năng như nhau (25%).'
+    'pn.note': 'Kiểu gen: {list}. Mỗi ô là một tổ hợp có khả năng như nhau (25%).',
+    'debt.hrs': 'giờ', 'debt.valuetext': '{h} giờ mỗi đêm',
+    'debt.rec': 'Khuyến nghị', 'debt.may': 'Có thể phù hợp', 'debt.no': 'Không khuyến nghị',
+    'debt.short': 'Mỗi đêm thiếu {s} giờ so với mức thấp nhất của khoảng khuyến nghị {lo}–{hi} giờ. Đêm này qua đêm khác, phần thiếu hụt tích lũy thành nợ ngủ.',
+    'debt.over': 'Không thiếu hụt, dù mức này nhiều hơn khoảng khuyến nghị {lo}–{hi} giờ.',
+    'debt.ok': 'Không thiếu hụt: mức này nằm trong khoảng khuyến nghị {lo}–{hi} giờ.',
+    'eeg.spindle': 'thoi ngủ', 'eeg.kcomplex': 'phức hợp K', 'eeg.alpha': 'alpha', 'eeg.theta': '→ theta',
+    'hyp.W': 'Thức', 'hyp.R': 'Giấc ngủ REM', 'hyp.1': 'NREM giai đoạn 1', 'hyp.2': 'NREM giai đoạn 2', 'hyp.3': 'NREM giai đoạn 3 (sóng chậm)',
+    'hyp.at': '<b>{h} giờ {m} phút</b> vào đêm: {stage}.'
   }
 };
 function psyT(key, en, vars) {
@@ -507,23 +515,23 @@ function psyT(key, en, vars) {
       var ml = parseFloat(o.getAttribute('data-ml')), mh = parseFloat(o.getAttribute('data-mh'));
       var h = parseFloat(range.value);
       hrs.textContent = fmt(h);
-      range.setAttribute('aria-valuetext', fmt(h) + ' hours a night');
+      range.setAttribute('aria-valuetext', psyT('debt.valuetext', '{h} hours a night', { h: fmt(h) }));
       may.style.left = pct(ml); may.style.width = 'calc(' + pct(mh) + ' - ' + pct(ml) + ')';
       rec.style.left = pct(rl); rec.style.width = 'calc(' + pct(rh) + ' - ' + pct(rl) + ')';
       pin.style.left = pct(h);
       var v, cls;
-      if (h >= rl && h <= rh) { v = 'Recommended'; cls = 'yes'; }
-      else if (h >= ml && h <= mh) { v = 'May be appropriate'; cls = 'may'; }
-      else { v = 'Not recommended'; cls = 'no'; }
+      if (h >= rl && h <= rh) { v = psyT('debt.rec', 'Recommended'); cls = 'yes'; }
+      else if (h >= ml && h <= mh) { v = psyT('debt.may', 'May be appropriate'); cls = 'may'; }
+      else { v = psyT('debt.no', 'Not recommended'); cls = 'no'; }
       verdict.textContent = v;
       verdict.className = 'verdict debt-verdict ' + (cls === 'may' ? '' : cls);
       if (cls === 'may') { verdict.style.background = 'var(--note-bg)'; verdict.style.color = 'var(--note)'; }
       else { verdict.style.background = ''; verdict.style.color = ''; }
       var short = Math.max(0, rl - h);
-      week.textContent = fmt(short * 7) + ' h';
+      week.textContent = fmt(short * 7) + ' ' + psyT('debt.hrs', 'h');
       note.textContent = short > 0
-        ? 'That is ' + fmt(short) + ' h a night below the low end of the recommended ' + fmt(rl) + '–' + fmt(rh) + ' h. Night after night, the shortfall builds into a sleep debt.'
-        : (h > rh ? 'No shortfall, though this is more than the recommended ' + fmt(rl) + '–' + fmt(rh) + ' h.' : 'No shortfall: this is inside the recommended ' + fmt(rl) + '–' + fmt(rh) + ' h.');
+        ? psyT('debt.short', 'That is {s} h a night below the low end of the recommended {lo}–{hi} h. Night after night, the shortfall builds into a sleep debt.', { s: fmt(short), lo: fmt(rl), hi: fmt(rh) })
+        : (h > rh ? psyT('debt.over', 'No shortfall, though this is more than the recommended {lo}–{hi} h.', { lo: fmt(rl), hi: fmt(rh) }) : psyT('debt.ok', 'No shortfall: this is inside the recommended {lo}–{hi} h.', { lo: fmt(rl), hi: fmt(rh) }));
     }
     sel.addEventListener('change', function () {
       var o = sel.options[sel.selectedIndex];
@@ -584,9 +592,11 @@ function psyT(key, en, vars) {
       hz.textContent = b.getAttribute('data-hz');
       ampM.style.setProperty('--w', b.getAttribute('data-amp') + '%');
       frqM.style.setProperty('--w', b.getAttribute('data-frq') + '%');
-      marks.innerHTML = k === 'stage2'
-        ? '<g><line class="mark-l" x1="135" y1="8" x2="135" y2="132"/><text class="mark" x="141" y="20">sleep spindle</text><line class="mark-l" x1="405" y1="8" x2="405" y2="132"/><text class="mark" x="411" y="20">K-complex</text></g><g transform="translate(600 0)"><line class="mark-l" x1="135" y1="8" x2="135" y2="132"/><text class="mark" x="141" y="20">sleep spindle</text><line class="mark-l" x1="405" y1="8" x2="405" y2="132"/><text class="mark" x="411" y="20">K-complex</text></g>'
-        : k === 'stage1' ? '<g><text class="mark" x="8" y="20">alpha</text><text class="mark" x="390" y="20">→ theta</text></g><g transform="translate(600 0)"><text class="mark" x="8" y="20">alpha</text><text class="mark" x="390" y="20">→ theta</text></g>' : '';
+      var sp = psyT('eeg.spindle', 'sleep spindle'), kc = psyT('eeg.kcomplex', 'K-complex');
+      var m2 = '<line class="mark-l" x1="135" y1="8" x2="135" y2="132"/><text class="mark" x="141" y="20">' + sp + '</text><line class="mark-l" x1="405" y1="8" x2="405" y2="132"/><text class="mark" x="411" y="20">' + kc + '</text>';
+      var m1 = '<text class="mark" x="8" y="20">' + psyT('eeg.alpha', 'alpha') + '</text><text class="mark" x="390" y="20">' + psyT('eeg.theta', '→ theta') + '</text>';
+      var mk = k === 'stage2' ? m2 : k === 'stage1' ? m1 : '';
+      marks.innerHTML = mk ? '<g>' + mk + '</g><g transform="translate(600 0)">' + mk + '</g>' : '';
     }
     btns.forEach(function (b) { b.addEventListener('click', function () { show(b.getAttribute('data-k')); }); });
     show((btns.filter(function (b) { return b.getAttribute('aria-pressed') === 'true'; })[0] || btns[0]).getAttribute('data-k'));
@@ -601,7 +611,7 @@ function psyT(key, en, vars) {
     var seq = box.getAttribute('data-seq').split(',').map(function (s) { var p = s.split(':'); return { s: p[0], m: parseFloat(p[1]) }; });
     var X0 = 70, X1 = 590, Ytop = 24, step = 34;
     var LV = { W: 0, R: 1, '1': 2, '2': 3, '3': 4 };
-    var NAMES = { W: 'Awake', R: 'REM sleep', '1': 'NREM stage 1', '2': 'NREM stage 2', '3': 'NREM stage 3 (slow-wave)' };
+    var NAMES = { W: psyT('hyp.W', 'Awake'), R: psyT('hyp.R', 'REM sleep'), '1': psyT('hyp.1', 'NREM stage 1'), '2': psyT('hyp.2', 'NREM stage 2'), '3': psyT('hyp.3', 'NREM stage 3 (slow-wave)') };
     var total = seq.reduce(function (a, b) { return a + b.m; }, 0);
     function X(min) { return X0 + min / total * (X1 - X0); }
     function Y(s) { return Ytop + LV[s] * step; }
@@ -625,7 +635,7 @@ function psyT(key, en, vars) {
       head.setAttribute('transform', 'translate(' + X(min).toFixed(1) + ' 0)');
       dot.setAttribute('cy', Y(seg.s));
       var h = Math.floor(min / 60), m = Math.floor(min % 60);
-      read.innerHTML = '<b>' + h + ' h ' + (m < 10 ? '0' : '') + m + ' min</b> into the night: ' + NAMES[seg.s] + '.';
+      read.innerHTML = psyT('hyp.at', '<b>{h} h {m} min</b> into the night: {stage}.', { h: h, m: (m < 10 ? '0' : '') + m, stage: NAMES[seg.s] });
     }
     var raf = null;
     function play() {
