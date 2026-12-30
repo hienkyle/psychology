@@ -3603,3 +3603,14 @@ tr.u13-row-hl th,tr.u13-row-hl td{background:var(--accent-soft)}
 .u16-meds th[scope="row"]{min-width:8.5rem}
 .u16-meds th small{display:block;font-weight:500;color:var(--muted)}
 @media (max-width:640px){.table-wrap.u16-meds table{min-width:720px}}
+
+/* ---- Language switch and bilingual terms (shared) ---- */
+.lang-btn{text-decoration:none;white-space:nowrap}
+.lang-btn .code{display:none;font-weight:700;letter-spacing:.04em}
+@media (max-width:520px){.lang-btn .code{display:inline}}
+/* English term shown after a translated key term */
+.term-en{font-family:var(--font-ui);font-size:.82em;font-weight:500;color:var(--muted)}
+.note dt .term-en,.ktw dt .term-en{display:block;font-size:.8rem;margin-top:.05rem}
+th .term-en{display:block;font-weight:500}
+/* Phones: pages with a language button drop the brand's second word so the header stays on one line */
+@media (max-width:520px){.head-row:has(.lang-btn) .brand span{display:none}}

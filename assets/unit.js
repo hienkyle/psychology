@@ -1,4 +1,23 @@
 /* Psychology 2e study guide: shared behaviour (theme toggle, return to top, scroll spy, quizzes). */
+/* Language: <html lang> picks the interface text; English is the default and the fallback.
+   To add a language, add its strings here and give the page lang="xx". */
+var PSY_I18N = {
+  vi: {
+    'theme.toLight': 'Chuyển sang chế độ sáng', 'theme.toDark': 'Chuyển sang chế độ tối',
+    'theme.light': 'Chế độ sáng', 'theme.dark': 'Chế độ tối',
+    'quiz.score': 'Điểm: {r} / {a} câu đã trả lời (trên tổng {n})',
+    'quiz.ok': 'Đúng.', 'quiz.no': 'Chưa đúng.',
+    'kt.all': 'Tất cả các mục',
+    'pn.note': 'Kiểu gen: {list}. Mỗi ô là một tổ hợp có khả năng như nhau (25%).'
+  }
+};
+function psyT(key, en, vars) {
+  var lang = (document.documentElement.getAttribute('lang') || 'en').slice(0, 2).toLowerCase();
+  var s = (PSY_I18N[lang] && PSY_I18N[lang][key]) || en;
+  if (vars) s = s.replace(/\{(\w+)\}/g, function (m, k) { return k in vars ? vars[k] : m; });
+  return s;
+}
+
 (function () {
   var root = document.documentElement;
   var KEY = 'psych2e-theme';
@@ -15,9 +34,9 @@
     if (!themeBtn) return;
     var dark = currentTheme() === 'dark';
     themeBtn.setAttribute('aria-pressed', dark ? 'true' : 'false');
-    themeBtn.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
+    themeBtn.title = dark ? psyT('theme.toLight', 'Switch to light mode') : psyT('theme.toDark', 'Switch to dark mode');
     var lbl = themeBtn.querySelector('.lbl');
-    if (lbl) lbl.textContent = dark ? 'Light mode' : 'Dark mode';
+    if (lbl) lbl.textContent = dark ? psyT('theme.light', 'Light mode') : psyT('theme.dark', 'Dark mode');
   }
   if (themeBtn) {
     themeBtn.addEventListener('click', function () {
@@ -116,7 +135,7 @@
     var scoreEl = quiz.querySelector('.score');
     var right = 0, answered = 0;
     function paintScore() {
-      if (scoreEl) scoreEl.textContent = 'Score: ' + right + ' / ' + answered + ' answered (of ' + qs.length + ')';
+      if (scoreEl) scoreEl.textContent = psyT('quiz.score', 'Score: {r} / {a} answered (of {n})', { r: right, a: answered, n: qs.length });
     }
     qs.forEach(function (q) {
       var ans = q.getAttribute('data-answer');
@@ -135,7 +154,7 @@
           });
           if (!ok) b.classList.add('wrong');
           if (why) {
-            why.innerHTML = (ok ? '<b class="ok">Correct.</b> ' : '<b class="no">Not quite.</b> ') + why.getAttribute('data-why');
+            why.innerHTML = (ok ? '<b class="ok">' + psyT('quiz.ok', 'Correct.') + '</b> ' : '<b class="no">' + psyT('quiz.no', 'Not quite.') + '</b> ') + why.getAttribute('data-why');
             why.hidden = false;
           }
           paintScore();
@@ -178,7 +197,7 @@
     var match = groups.filter(function (g) { return g.getAttribute('data-part') === part; })[0];
     var showAll = mode === 'all' || !match;
     groups.forEach(function (g) { g.hidden = !(showAll || g === match); });
-    if (scopeEl && !box.hasAttribute('data-static')) scopeEl.textContent = showAll ? 'All sections' : match.querySelector('.ktw-sec').textContent;
+    if (scopeEl && !box.hasAttribute('data-static')) scopeEl.textContent = showAll ? psyT('kt.all', 'All sections') : match.querySelector('.ktw-sec').textContent;
     box.classList.toggle('ktw-single', !showAll);
     tabs.forEach(function (t) { t.setAttribute('aria-pressed', t.getAttribute('data-scope') === mode ? 'true' : 'false'); });
   }
@@ -336,7 +355,7 @@
         '<div class="row"><span>' + cfg.dn + '</span><span class="track"><span class="fill" style="--w:' + pD + '%"></span></span><span class="pct">' + pD + '%</span></div>' +
         '<div class="row rec"><span>' + cfg.rn + '</span><span class="track"><span class="fill" style="--w:' + pR + '%"></span></span><span class="pct">' + pR + '%</span></div>';
       var parts = Object.keys(counts).map(function (g) { return g + ' ' + counts[g] * 25 + '%'; });
-      if (note) note.textContent = 'Genotypes: ' + parts.join(', ') + '. Each box is one equally likely combination (25%).';
+      if (note) note.textContent = psyT('pn.note', 'Genotypes: {list}. Each box is one equally likely combination (25%).', { list: parts.join(', ') });
     }
     function load(p) {
       presets.forEach(function (o) { o.setAttribute('aria-pressed', o === p ? 'true' : 'false'); });
@@ -2316,5 +2335,17 @@
       var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { play(); io.disconnect(); } }, { threshold: .4 });
       io.observe(box);
     }
+  });
+})();
+
+/* Language switch (a.lang-btn): opens the same page in the other language, at the section being read */
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('a.lang-btn'), function (a) {
+    a.addEventListener('click', function () {
+      var base = a.getAttribute('href').split('#')[0];
+      var cur = document.querySelector('.toc a.active');
+      var hash = cur ? cur.getAttribute('href') : location.hash;
+      if (hash && hash.charAt(0) === '#') a.setAttribute('href', base + hash);
+    });
   });
 })();

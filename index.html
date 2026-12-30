@@ -197,6 +197,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.85em;bac
 /* ==============================================================
    UNIT LIST — the single place to register a unit guide.
    When unit{n}.html is exported, set `ready: true` on that unit.
+   When a Vietnamese page unit{n}-vi.html is exported too, add `vi: true`.
    Section titles mirror the OpenStax table of contents.
    ============================================================== */
 var UNITS = [
@@ -204,7 +205,7 @@ var UNITS = [
     sections: ["What Is Psychology?", "History of Psychology", "Contemporary Psychology", "Careers in Psychology"] },
   { n: 2,  ready: true,  title: "Psychological Research",
     sections: ["Why Is Research Important?", "Approaches to Research", "Analyzing Findings", "Ethics"] },
-  { n: 3,  ready: true,  title: "Biopsychology",
+  { n: 3,  ready: true,  vi: true,  title: "Biopsychology",
     sections: ["Human Genetics", "Cells of the Nervous System", "Parts of the Nervous System", "The Brain and Spinal Cord", "The Endocrine System"] },
   { n: 4,  ready: true,  title: "States of Consciousness",
     sections: ["What Is Consciousness?", "Sleep and Why We Sleep", "Stages of Sleep", "Sleep Problems and Disorders", "Substance Use and Abuse", "Other States of Consciousness"] },
@@ -254,6 +255,7 @@ var UNITS = [
     var open = u.ready
       ? '<a class="btn btn-primary" href="unit' + u.n + '.html">Open study guide</a>'
       : '<span class="btn btn-disabled" aria-disabled="true">Guide not built yet</span>';
+    if (u.ready && u.vi) open += '<a class="btn" href="unit' + u.n + '-vi.html" hreflang="vi" lang="vi">Tiếng Việt</a>';
     card.innerHTML =
       '<div class="unit-num" aria-hidden="true">' + u.n + '</div>' +
       '<div class="unit-body">' +
